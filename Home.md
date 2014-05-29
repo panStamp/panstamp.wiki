@@ -2,28 +2,28 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 ## Index
 
-Technical details
-panStamp AVR (compatible with Arduino IDE)
-panStamp NRG (compatible with Energia IDE)
-Working with panStamps: first steps
-Antenna lengths
-Simple Wireless Abstract Protocol in detail
-Standard SWAP registers
-Device Definition Files
-Serial protocol for gateways
-How the panStamp firmware stack works
-Arduino library. Main classes and methods
-How to develop your own SWAP device using panStamps
-Make a wireless node work as repeater
-SWAPmaker: source code generation wizard for developers
-Existing SWAP devices
-Python SWAP library
-SWAP Device Management Tool
-SWAP-enabled Chronos watch
-Lagarto: open automation platform for SWAP and other networks
-Lagarto-SWAP: connecting SWAP networks to the IP world
-Lagarto-MAX: extended automation client with event manager
-Lagarto on the RaspberryPI
+* Technical details
+* panStamp AVR (compatible with Arduino IDE)
+* panStamp NRG (compatible with Energia IDE)
+* Working with panStamps: first steps
+* Antenna lengths
+* Simple Wireless Abstract Protocol in detail
+* Standard SWAP registers
+* Device Definition Files
+* Serial protocol for gateways
+* How the panStamp firmware stack works
+* Arduino library. Main classes and methods
+* How to develop your own SWAP device using panStamps
+* Make a wireless node work as repeater
+* SWAPmaker: source code generation wizard for developers
+* Existing SWAP devices
+* Python SWAP library
+* SWAP Device Management Tool
+* SWAP-enabled Chronos watch
+* Lagarto: open automation platform for SWAP and other networks
+* Lagarto-SWAP: connecting SWAP networks to the IP world
+* Lagarto-MAX: extended automation client with event manager
+* Lagarto on the RaspberryPI
 
 ## Links
 * [Commercial websites](http://www.panstamp.com/)
