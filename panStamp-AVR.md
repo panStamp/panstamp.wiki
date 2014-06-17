@@ -20,6 +20,7 @@ panStamps AVR are small wireless modules programmable from the Arduino IDE. Each
 
 ## Pin mapping
 Sample sketches and libraries use either the Arduino pin naming, panStamp pin numbers or Atmega's port register/masks. Depending on the library being used and the degree of control to be achieved over the microcontroller I/O's, you'll find any of the mentioned conventions.
+![panStamp AVR pin mapping](http://www.panstamp.org/avr_pinmap.png)
 
 ## Programming panStamps
 panStamps can be programmed in two ways:
@@ -29,10 +30,17 @@ This is the recommended way for programming panStamps, Like Arduinos, panStamps 
 
 ### In-Circuit programming (ICP)
 Here programming is done through the SPI port. This kind of programming requires you to use an ICP programmer for Atmega's (STK500 or similar). This programming method is not recommended since it erases the pre-installed bootloader.
+![panStamp AVR programming ports](http://www.panstamp.org/pictures/avr_programports.png)
+
+## Stack and wireless protocol
+In order to guarantee connectivity and interoperability between panStamps, the open source stack implements SWAP, an open source protocol specially designed for TI CC11XX radios. The resulting stack typically takes around 7 KB of Flash and less than 1 KB of RAM.
 
 ## Bootloader
 panStamps come with the Arduino bootloader preinstalled. Fuse values are listed here:
 
-Extended = 0x07
-High = 0xD8
-Low = 0xE2
+* Extended = 0x07
+* High = 0xD8
+* Low = 0xE2
+
+## Files
+* [http://www.panstamp.org/schematics/panstamp_avr_schematic.zip](panStamp AVR - Schematic circuits) (pdf)
