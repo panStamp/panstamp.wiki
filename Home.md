@@ -2,6 +2,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 ## Index
 
+* [Introduction](Introduction)
 * Technical details
 * panStamp AVR (compatible with Arduino IDE)
 * panStamp NRG (compatible with Energia IDE)
