@@ -1,3 +1,7 @@
+## Introduction
+panStamps AVR are small wireless modules programmable from the Arduino IDE. Each module contains an Atmega328p MCU and a Texas Instruments CC1101 RF interface, providing the necessary connectivity and processing power to create autonomous low-power wireless motes. Everything contained into a compact DIP-24 module.
+![panStamps: miniaturized wireless modules](http://www.panstamp.org/pictures/panstamps.png)
+
 ## Specifications
 * Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
 * MCU: Atmega328p
