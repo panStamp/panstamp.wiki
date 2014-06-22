@@ -1,6 +1,6 @@
 ## Introduction
 
-[panStamps](http://www.panstamp.com) are autonomous low-power wireless modules made for telemetry and control projects. These modules communicate over the free 868-900-915 MHz bands available worldwide and are designed to last for months and even years when powered from simple alcalyne batteries, depending on the duty cycle and transmission interval programmed.
+[panStamps](http://www.panstamp.com) are autonomous low-power wireless modules made for telemetry and control projects. These modules communicate over the free 868-900-915 MHz bands available worldwide and are designed to last for months and even years when powered from simple alkaline batteries, depending on the duty cycle and transmission interval programmed.
 
 ![panStamp NRG module](http://www.panstamp.com/images/panstamp_nrg_04.png)
 
