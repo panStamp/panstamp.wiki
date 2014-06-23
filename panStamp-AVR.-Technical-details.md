@@ -1,13 +1,13 @@
-[Introduction](#introduction)
-[Specifications](#specifications)
-[Pin mapping](#pin-mapping)
-[Programming panStamps](#programming-panStamps)
-[Serial programming](#serial-programming)
-[In-Circuit programming (ICP)](#introduction)
-[In-Circuit programming (ICP)](#In-Circuit-programming-(ICP))
-[Stack and wireless protocol](#stack-and-wireless-protocol)
-[Bootloader](#bootloader)
-[Files](#files)
+* [Introduction](#introduction)
+* [Specifications](#specifications)
+* [Pin mapping](#pin-mapping)
+* [Programming panStamps](#programming-panStamps)
+* [Serial programming](#serial-programming)
+* [In-Circuit programming (ICP)](#introduction)
+* [In-Circuit programming (ICP)](#In-Circuit-programming-(ICP))
+* [Stack and wireless protocol](#stack-and-wireless-protocol)
+* [Bootloader](#bootloader)
+* [Files](#files)
 
 ## Introduction
 panStamps AVR are small wireless modules programmable from the Arduino IDE. Each module contains an Atmega328p MCU and a Texas Instruments CC1101 RF interface, providing the necessary connectivity and processing power to create autonomous low-power wireless motes. Everything contained into a compact DIP-24 module.
