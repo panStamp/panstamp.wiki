@@ -1,4 +1,4 @@
-[panStamp-NRG.-Technical-details#specifications](Specifications)
+[Specifications](panStamp-NRG.-Technical-details#specifications)
 
 ## Specifications
 * Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
