@@ -1,3 +1,4 @@
+* [Introduction](#introduction)
 * [Specifications](#specifications)
 * [Pin mapping](#pin-mapping)
 * [Memory Organization](#memory-organization)
@@ -6,7 +7,10 @@
 * [Memory Organization](#memory-organization)
 * [Serial programming. Booting sequence](#serial-programming.-booting-sequence)
 * [Energia IDE](#energia-ide)
-* [Documents](#documents)
+* [Files](#files)
+
+## Introduction
+NRG modules share the same footprint and similar pinout as the AVR model but use a MCP430 core instead of an Atmega MCU. These modules were specially designed to be programmed from Energia, a programming environment similar to Arduino's but compatible with with Texas Instruments' microcontrollers. Optionally, panStamp can include an on-board 3-axis accelerometer and a temperature-humidity sensor.
 
 ## Specifications
 * Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
@@ -67,5 +71,5 @@ Energia is a variation of Processing, the original IDE used by Arduino, for MSP4
 
 Like the AVR version of panStamp with the Arduino IDE, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and only generic functions like UART, SPI, I2C and I/O management are delegated to Energia in order to guarantee compatibility with other libraries.
 
-## Documents
+## Files
 [Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
