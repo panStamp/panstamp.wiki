@@ -43,4 +43,4 @@ panStamps come with the Arduino bootloader preinstalled. Fuse values are listed 
 * Low = 0xE2
 
 ## Files
-* [Schematic circuits](http://www.panstamp.org/schematics/panstamp_avr_schematic.zip) (pdf)
+* [Schematics](http://www.panstamp.org/schematics/panstamp_avr_schematic.zip) (pdf)
