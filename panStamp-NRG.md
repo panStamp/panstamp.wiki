@@ -58,4 +58,4 @@ Energia is a variation of Processing, the original IDE used by Arduino, for MSP4
 Like the AVR version of panStamp with the Arduino IDE, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and only generic functions like UART, SPI, I2C and I/O management are delegated to Energia in order to guarantee compatibility with other libraries.
 
 ## Documents
-[Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf)
+[Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
