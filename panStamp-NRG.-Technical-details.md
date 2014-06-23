@@ -1,3 +1,5 @@
+[panStamp-NRG.-Technical-details#specifications](Specifications)
+
 ## Specifications
 * Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
 * MCU: CC430F5137 (MSP430 core + CC11XX radio SOC)
