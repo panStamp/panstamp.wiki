@@ -4,8 +4,8 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 * [Introduction](Introduction)
 * Technical details
-  * [panStamp AVR (compatible with Arduino IDE)](panStamp AVR.-Technical details)
-  * [panStamp NRG (compatible with Energia IDE)](panStamp NRG.-Technical details)
+  * [panStamp AVR](panStamp AVR.-Technical details)
+  * [panStamp NRG](panStamp NRG.-Technical details)
 * Working with panStamps: first steps
 * Antenna lengths
 * Simple Wireless Abstract Protocol in detail
