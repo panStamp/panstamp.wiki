@@ -6,11 +6,10 @@
 * [Programming methods](#programming-methods)
 * [Memory Organization](#memory-organization)
 * [Serial programming. Booting sequence](#serial-programming.-booting-sequence)
-* [Energia IDE](#energia-ide)
 * [Files](#files)
 
 ## Introduction
-NRG modules share the same footprint and similar pinout as the AVR model but use a MCP430 core instead of an Atmega MCU. These modules were specially designed to be programmed from Energia, a programming environment similar to Arduino's but compatible with with Texas Instruments' microcontrollers. Optionally, panStamp can include an on-board 3-axis accelerometer and a temperature-humidity sensor.
+NRG modules share the same footprint and similar pinout as the AVR model but use a MCP430 core instead of an Atmega MCU. Optionally, panStamp can include an on-board 3-axis accelerometer and a temperature-humidity sensor.
 
 ## Specifications
 * Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
@@ -55,7 +54,7 @@ CC430 processors do not include EEPROM space. Instead, they provide a special re
 ## Programming methods
 panStamp NRG can be programmed in two different ways. The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
 
-On the other hand, panStamp NRG can also be programmed serially from GDB, the popular open source debugging software. Any kind of USB-UART converter can be used for this task. Serial programming is the method used when loading firmware images from the Energia IDE.
+On the other hand, panStamp NRG can also be programmed serially from GDB, the popular open source debugging software. Any kind of USB-UART converter can be used for this task. Serial programming is the method used when loading firmware images from the Arduino 1.5 IDE.
 
 The following is the necessary wiring diagram according of the programming method being used:
 
@@ -66,10 +65,7 @@ panStamp's serial firmware loader, developed by Rick Kimball, is a compact imple
 
 In order to load a new firmware, the panStamp NRG board has to enter the bootloading mode. This is achieved by connecting P2.0 to ground before rebooting the board. Once the board has been programmed and in order to exit from bootloading mode, P2.0 has to be unconnected from ground and then a new reset or power-cycle has to be applied to the board.
 
-## Energia IDE
-Energia is a variation of Processing, the original IDE used by Arduino, for MSP430's and Stellaris processors. Energia now provides support for panStamp NRG as well so that users switching from panStamp AVR to panStamp NRG will notice very few differences on the programming side.
-
-Like the AVR version of panStamp with the Arduino IDE, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and only generic functions like UART, SPI, I2C and I/O management are delegated to Energia in order to guarantee compatibility with other libraries.
+Like the AVR version of panStamp, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
 
 ## Files
 [Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
