@@ -1,6 +1,6 @@
-* [Before anything else](#Before-anything-else)
-* [Differences between Arduino and panStamp boards](#Differences-between-Arduino-and-panStamp-boards)
-* [Differences between current and old panStamp API](#Differences-between-current-and-old-panStamp-API)
+* [Before anything else](#before-anything-else)
+* [Differences between Arduino and panStamp boards](#differences-between-arduino-and-panstamp-boards)
+* [Differences between current and old panStamp API](#differences-between-current-and-old-panstamp-apis)
 
 ## Before anything else
 
@@ -30,7 +30,7 @@ Like Arduinos, panStamps include a programmable microcontroller. You can program
 
 `#include "HardwareSerial.h"`
 
-## Differences between current and old panStamp API
+## Differences between current and old panStamp APIs
 
 Users of panStamp's old library for Arduino 1.0.x will notice some changes in the current API. This changes have been introduced in order to match the current separation between core functions and libraries. This separation lets us, for example, share a common SWAP (Simle Abstract Wireless Protocol) library for both the AVR and NRG architectures. The following are the main differences introduced:
 
