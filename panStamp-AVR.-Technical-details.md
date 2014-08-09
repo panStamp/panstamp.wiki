@@ -4,7 +4,7 @@
 * [Programming panStamps](#programming-panStamps)
 * [Serial programming](#serial-programming)
 * [In-Circuit programming (ICP)](#introduction)
-* [In-Circuit programming (ICP)](#In-Circuit-programming-(ICP))
+* [In-Circuit programming (ICP)](#in-circuit-programming-(icp))
 * [Stack and wireless protocol](#stack-and-wireless-protocol)
 * [Bootloader](#bootloader)
 * [Files](#files)
