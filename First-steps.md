@@ -1,3 +1,7 @@
+* [Before anything else](#Before-anything-else)
+* [Differences between Arduino and panStamp boards](#Differences-between-Arduino-and-panStamp-boards)
+* [Differences between current and old panStamp API](#Differences-between-current-and-old-panStamp-API)
+
 ## Before anything else
 
 These are some important steps to follow before you start using your panStamps:
@@ -22,8 +26,25 @@ Like Arduinos, panStamps include a programmable microcontroller. You can program
 
 ![panStick with panStamp NRG](http://www.panstamp.org/pictures/panstick_nrg_02_s.png)
 
-4. panStamp doesn't load HardwareSerial by default so the Serial object used to print (print, println) our packets throuch the UART is not available unless you include HardwareSerial.h in your sketch.
+4. panStamp doesn't load HardwareSerial by default so the Serial object used to print (print, println) our packets throuch the UART is not available unless you include HardwareSerial.h in your sketch. This technique prevents panStamps from wasting resources when Serial communications are not needed.
 
 `#include "HardwareSerial.h"`
 
-This technique prevents panStamps from wasting resources when Serial communications are not needed.
+## Differences between current and old panStamp API
+
+Users of panStamp's old library for Arduino 1.0.x will notice some changes in the current API. This changes have been introduced in order to match the current separation between core functions and libraries. This separation lets us, for example, share a common SWAP (Simle Abstract Wireless Protocol) library for both the AVR and NRG architectures. The following are the main differences introduced:
+
+1. The _panstamp_ object now has access to all the low-level functions and disassociates itself from the SWAP protocol. "basicradio" is the perfect sample sketch to discover how to use this object to do simple RF communications using your own packet format and protocol.
+
+2. There is no need to include "panstamp.h" in your project or even call panstamp.init(), unless you want to configure a different frequency than 868 MHz. In such a case, you should run one of the following options from setup():
+
+`panstamp.init(CFREQ_868);`
+`panstamp.init(CFREQ_915);`
+`panstamp.init(CFREQ_918);`
+`panstamp.init(CFREQ_433);`
+
+3. SWAP is now implemented as a separate library. You can load it by including "swap.h" in your project. This will automatically create an object called swap, which owns all the SWAP-related functionality.
+
+`#include "swap.h"`
+
+4. The _swap_ object, only necessary if you want to use SWAP in your project, owns some of the methods before owned by the _panstamp_ object. These methods were transferred to _swap_ from _panstamp_ given their close relationship with the SWAP protocol. Any of the sample sketches using SWAP will provide a rapid insight into these changes.
