@@ -1,6 +1,6 @@
 * [Before anything else](#before-anything-else)
 * [Differences between Arduino and panStamp boards](#differences-between-arduino-and-panstamp-boards)
-* [Differences between current and old panStamp API](#differences-between-current-and-old-panstamp-apis)
+* [Differences between current and old panStamp APIs](#differences-between-current-and-old-panstamp-apis)
 
 ## Before anything else
 
