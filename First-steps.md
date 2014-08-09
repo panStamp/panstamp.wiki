@@ -24,8 +24,6 @@ Like Arduinos, panStamps include a programmable microcontroller. You can program
 
 4. panStamp doesn't load HardwareSerial by default so the Serial object used to print (print, println) our packets throuch the UART is not available unless you include HardwareSerial.h in your sketch.
 
-``
-#include "HardwareSerial.h"
-``
+`#include "HardwareSerial.h"`
 
 This technique prevents panStamps from wasting resources when Serial communications are not needed.
