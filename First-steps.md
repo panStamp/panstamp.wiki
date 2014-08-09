@@ -14,7 +14,7 @@ These are some important steps to follow before you start using your panStamps:
 
 Like Arduinos, panStamps include a programmable microcontroller. You can program Arduinos and panStamps from the same IDE but you still have to know the basic differences between these two architectures:
 
-1. Arduinos are usually generic boards with a well-known pin-socket format and compatible with a long list of shields and child boards. panStamps are OEM modules with integrated low-power radio and designed to be used stand-alone or assembled onto mother boards with other sensors and/or actuators.
+4. Arduinos are usually generic boards with a well-known pin-socket format and compatible with a long list of shields and child boards. panStamps are OEM modules with integrated low-power radio and designed to be used stand-alone or assembled onto mother boards with other sensors and/or actuators.
 
 2. Arduinos and panStamps don't necessarily share the same position and amount of pins. There are even some differences between panStamp [AVR](panStamp-AVR.-Technical-details) and [NRG](panStamp-NRG.-Technical-details), due to the inherent differences between microcontrollers (Atmega328p vs CC430F5137).
 
@@ -24,8 +24,8 @@ Like Arduinos, panStamps include a programmable microcontroller. You can program
 
 4. panStamp doesn't load HardwareSerial by default so the Serial object used to print (print, println) our packets throuch the UART is not available unless you include HardwareSerial.h in your sketch.
 
-`
+``
 #include "HardwareSerial.h"
-`
+``
 
 This technique prevents panStamps from wasting resources when Serial communications are not needed.
