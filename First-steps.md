@@ -39,8 +39,11 @@ Users of panStamp's old library for Arduino 1.0.x will notice some changes in th
 2. There is no need to include "panstamp.h" in your project or even call panstamp.init(), unless you want to configure a different frequency than 868 MHz. In such a case, you should run one of the following options from setup():
 
 `panstamp.init(CFREQ_868);`
+
 `panstamp.init(CFREQ_915);`
+
 `panstamp.init(CFREQ_918);`
+
 `panstamp.init(CFREQ_433);`
 
 3. SWAP is now implemented as a separate library. You can load it by including "swap.h" in your project. This will automatically create an object called swap, which owns all the SWAP-related functionality.
