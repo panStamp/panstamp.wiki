@@ -16,4 +16,16 @@ Like Arduinos, panStamps include a programmable microcontroller. You can program
 
 1. Arduinos are usually generic boards with a well-known pin-socket format and compatible with a long list of shields and child boards. panStamps are OEM modules with integrated low-power radio and designed to be used stand-alone or assembled onto mother boards with other sensors and/or actuators.
 
-2. Arduinos and panStamps don't necessarily share the same position and amount of pins. There are even some differences between panStamp [AVR](panStamp-AVR.-Technical-details) and NRG, due to the inherent differences between microcontrollers (Atmega328p vs CC430F5137).
+2. Arduinos and panStamps don't necessarily share the same position and amount of pins. There are even some differences between panStamp [AVR](panStamp-AVR.-Technical-details) and [NRG](panStamp-NRG.-Technical-details), due to the inherent differences between microcontrollers (Atmega328p vs CC430F5137).
+
+3. panStamps are low-current consumption boards made to last for years from simple batteries. They don't include an on-board USB front-end to save power and costs but they can be connected to panSticks or any other USB-(3.3V)UART converter.
+
+![panStick with panStamp NRG](http://www.panstamp.org/pictures/panstick_nrg_02_s.png)
+
+4. panStamp doesn't load HardwareSerial by default so the Serial object used to print (print, println) our packets throuch the UART is not available unless you include HardwareSerial.h in your sketch.
+
+`
+#include "HardwareSerial.h"
+`
+
+This technique prevents panStamps from wasting resources when Serial communications are not needed.
