@@ -1,0 +1,19 @@
+## Before anything else
+
+These are some important steps to follow before you start using your panStamps:
+
+1. Install [Arduino 1.5 IDE](http://arduino.cc/en/Main/Software). This is the only IDE compatible with our latest libraries and core files. It is also the only IDE compatible with both panStamp AVR and panStamp NRG. If you want to use your old Arduino 1.0.x IDE you can still do it but only with panStamp AVR and our older "all-in-one" Arduino library documented in our [old wiki](https://code.google.com/p/panstamp/).
+
+2. Download panStamp's Arduino files, containing sample sketches and a patch for the Arduino 1.5 IDE. This patch will add the necessary board definitions, core files and libraries to the standard IDE in order to make it compatible with panStamp's family of boards.
+
+3. Uncompress the zip file and move the "arduino-1.5_patch" folder to the directory where Arduino-1.5 is installed. Then navigate to _arduino-1.5.XX/arduino-1.5_patch/_ from a terminal (console) and run install.sh or install.bat, depending whether your OS is Linux/MacOS or Windows. Your Arduino IDE is now _panStamp-enabled_.
+
+4. Depending on your model of panStamp (AVR or NRG), you have to select the correct board from Tools->Boards. Then open any of the sample sketches and program your module. Each sketch is designed to provide different functionality. Some of them use the SWAP protocol and other don't. Before starting a new development, try to identify which of the available sample sketches better fits your project and try to understand the code. This wiki will try to help you along this process but you can also read our [forums](http://forum.panstamp.com) and post your questions to them.
+
+## Differences between Arduino and panStamp boards
+
+Like Arduinos, panStamps include a programmable microcontroller. You can program Arduinos and panStamps from the same IDE but you still have to know the basic differences between these two architectures:
+
+1. Arduinos are usually generic boards with a well-known pin-socket format and compatible with a long list of shields and child boards. panStamps are OEM modules with integrated low-power radio and designed to be used stand-alone or assembled onto mother boards with other sensors and/or actuators.
+
+2. Arduinos and panStamps don't necessarily share the same position and amount of pins. There are even some differences between panStamp [AVR](panStamp-AVR.-Technical-details) and NRG, due to the inherent differences between microcontrollers (Atmega328p vs CC430F5137).
