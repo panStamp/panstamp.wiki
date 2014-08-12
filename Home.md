@@ -3,7 +3,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 ## Index
 
 * [Introduction](Introduction)
-* Technical details
+* [Technical details](Technical-details)
   * [panStamp AVR](panStamp AVR.-Technical details)
   * [panStamp NRG](panStamp NRG.-Technical details)
 * [Working with panStamps: first steps](First steps)
