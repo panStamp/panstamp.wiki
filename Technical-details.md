@@ -7,4 +7,4 @@ panStamps are autonomous low-power wireless modules designed for telemetry and c
 * Modulation methods : GFSK by default in the panStamp library. Also supporting 2-FSK, 4-FSK, MSK as well as OOK and flexible ASK via modification of RF registers.
 * Ultra-low power current consumptions (under 1 uA)
 
-There are two flavours of panStamps: [AVR]( AVR.-Technical details) and [NRG]( NRG.-Technical details). Depending on your needs and preferences, 
+There are two flavours of panStamps: [AVR](panStamp AVR.-Technical details) and [NRG](panStamp NRG.-Technical details). Depending on your needs and preferences, 
