@@ -7,7 +7,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
   * [panStamp AVR](panStamp AVR.-Technical details)
   * [panStamp NRG](panStamp NRG.-Technical details)
 * [Working with panStamps: first steps](First steps)
-* Antenna lengths
+* [Antennae](Antennae)
 * Simple Wireless Abstract Protocol in detail
 * Standard SWAP registers
 * Device Definition Files
