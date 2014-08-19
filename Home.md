@@ -10,10 +10,10 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
   * [panStamp NRG](panStamp NRG.-Technical details)
 * [Working with panStamps: first steps](First steps)
 * [Antennae](Antennae)
+* [Modem and serial protocol](Modem and serial protocol)
 * Simple Wireless Abstract Protocol in detail
 * Standard SWAP registers
 * Device Definition Files
-* Serial protocol for gateways
 * How the panStamp firmware stack works
 * Arduino library. Main classes and methods
 * How to develop your own SWAP device using panStamps
