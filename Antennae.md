@@ -1,6 +1,6 @@
 panStamps can be equipped with simple wire antennae, which are often the best option for enclosed circuits and space constrained applications. SMA antennae can also be attached by soldering a 50 Ohm edge SMA connector to the module.
 
-![panStamps with different antenna options](http://www.panstamp.com/images/panstamps_01_s.png)
+![panStamps with different antenna options](http://www.panstamp.com/images/panstamps_01_s.jpg)
 
 ## Antenna lengths
 If you decide to use your panStamps with a wire stub as an antenna, you will have to use one of the following lengths, depending on your carrier frequency:
