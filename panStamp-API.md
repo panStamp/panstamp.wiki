@@ -1,4 +1,4 @@
-This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. The following list shows the methods provided by this object:
+This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. We need to point out that this API, the PANSTAMP class and the panstamp object do not implement SWAP or any other wireless protocol. The following list shows the methods provided by this object:
 
 * [init](#init)
 * [reset](#reset)
@@ -8,6 +8,8 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 * [sleepSec](#sleepsec)
 * [wakeUp](#wakeup)
 * [attachInterrupt](#attachinterrupt)
+
+[basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good example showing the use of the panstamp API.
 
 ***
 ## init
