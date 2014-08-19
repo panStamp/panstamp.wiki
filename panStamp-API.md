@@ -8,7 +8,7 @@ void init(uint8_t freq)
 
 ### Description
 
-Initialize board and peripherals
+Initialize board and peripherals. This method is automatically called by Arduino so you don't have to do it unless you want to set a center frequency different than 868 MHz.
 
 ### Parameters
 
