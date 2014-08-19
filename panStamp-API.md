@@ -1,13 +1,138 @@
 This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. The following list shows the methods provided by this object:
 
-Method:
+## init
 
-void init(uint8_t freq)
+`void init(uint8_t freq)`
 
-Description:
+### Description
 
 Initialize board and peripherals
 
-Parameters:
+### Parameters
 
-freq : carrier frequency (CFREQ_868, CFREQ_915, CFREQ_433, CFREQ_918). Default frequency is CFREQ_868 if the value is omitted.
+**freq** : carrier frequency (CFREQ_868, CFREQ_915, CFREQ_433, CFREQ_918). Default frequency is CFREQ_868 if the value is omitted.
+
+### Example
+
+`panstamp.init(CFREQ_915);  // Init panStamp at 915 MHz as the center frequency`
+
+## reset
+
+`void reset(void)`
+
+### Description
+
+Restart panStamp board
+
+### Parameters
+
+None
+
+### Example
+
+`panstamp.reset();  // Restart module`
+
+## rxOn
+
+`void rxOn(void)`
+
+### Description
+
+Enable RF reception. Reception is enabled by default.
+
+### Parameters
+
+None
+
+### Example
+
+`panstamp.rxOn();  // RF reception enabled`
+
+## rxOff
+
+`void rxOff(void)`
+
+### Description
+
+Disable RF reception. This will avoid the MCU being interrupted on each wireless packet received.
+
+### Parameters
+
+None
+
+### Example
+
+`panstamp.rxOff();  // RF reception disabled`
+
+## sleep
+
+`void sleep(void)`
+
+### Description
+
+Enter sleep mode forever. Only a pin interrupt can wake-up the module. This mode is the one with the lowest current consumption (under 1 uA).
+
+### Parameters
+
+None
+
+### Example
+
+`panstamp.sleep();  // Enter sleep mode`
+
+## sleepSec
+
+`void sleepSec(uint16_t time)`
+
+### Description
+
+Enter sleep mode for a given period of time. This mode is the one with the lowest current consumption (under 1 uA). After this period has elapsed, the module will automatically wake-up and continue with the following instruction.
+
+### Parameters
+
+**time** : Sleep time in seconds
+
+### Example
+
+`panstamp.sleepSec(5);  // Sleep 5 seconds`
+
+## wakeUp
+
+`void wakeUp(void)`
+
+### Description
+
+Wake-up from the sleep mode. This function needs to be called from the ISR (Interrupt Service Routine) having interrupted the module from its sleeping state.
+
+### Example
+
+`void myISR()`
+`{`
+  `panstamp.wakeUp();`
+`}`
+
+## attachInterrupt
+
+`inline void attachInterrupt(void (*funct)(CCPACKET*))`
+
+### Description
+
+Specifies a named Interrupt Service Routine (ISR) to call when a wireless packet is received. Replaces any previous function that was attached to the interrupt. This instruction allows declaring custom callback functions where to parse incoming packets from.
+
+## Parameters
+
+funct : callback function with the follosing prototype: void myISR(CCPACKET *packet), where _packet_ is the wireless packet received.
+
+## Example
+
+`void myISR(CCPACKET *packet)`
+`{`
+  `// Do whatever we need with packet->data[], packet->length, packet->crc, packet->rssi and packet->lqi`
+`}`
+
+`void setup()`
+`{`
+  `...`
+  `panstamp.attachInterrupt(myISR);  // Declare custom ISR`
+  `...`
+`}`
