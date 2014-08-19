@@ -288,7 +288,7 @@ void setDevAddress(uint8_t addr)
 
 **Description**
 
-Set physical 1-byte device address for RF communications. If address filtering is enabled in the device then only packets addressed to our device or broadcasted (destination address = 0) will be received.
+Set physical 1-byte device address for RF communications. If [address check](#enableaddresscheck) is enabled in the device then only packets addressed to our device or broadcasted (destination address = 0) will be received.
 
 **Parameters**
 
