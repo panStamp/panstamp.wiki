@@ -21,10 +21,11 @@ Incoming wireless packets are passed to the host with the following structure:
 
 **(RR,QQ)DDpayload**
 
-RR (1 byte) : RSSI value calculated by the serial gateway
-QQ (1 byte) : LQI value calculated by the serial gateway
-DD (1 byte) : Destination address
-payload (n byte) : Data payload
+* RR (1 byte) : RSSI value calculated by the serial gateway
+* QQ (1 byte) : LQI value calculated by the serial gateway
+* DD (1 byte) : Destination address
+* payload (n byte) : Data payload
+
 Bytes are represented in HEX format. All ASCII packets are terminated by carriage return (\r = 0x0D).
 
 Outgoing packets are passed to the serial gateway following the same structure shown above without the (RSSI,LQI) pair:
@@ -41,20 +42,20 @@ At least 1 second of silence
 Command mode entered
 Once in command mode, the modem application accepts the following set of AT commands (followed by carriage return):
 
-AT Command    Description
-AT            Basic Attention command
-ATZ           Reset modem
-ATO           Go to data mode
-ATCH?         Return frequency channel
-ATCH=XX       Set frequency channel to XX (HEX)
-ATSW?         Return synchronization word
-ATSW=XXXX     Set synchronization word to XXXX (HEX)
-ATDA?         Return device address
-ATDA=XX       Set device address to XX (HEX)
-ATAC?         Return address check. 1 = enabled, 0 = disabled
-ATAC=XX       Set address check to XX. 01 = enabled, 00 = disabled
-ATHV?         Return Hardware version
-ATFV?         Return Firmware version
+* AT Command    Description
+* AT            Basic Attention command
+* ATZ           Reset modem
+* ATO           Go to data mode
+* ATCH?         Return frequency channel
+* ATCH=XX       Set frequency channel to XX (HEX)
+* ATSW?         Return synchronization word
+* ATSW=XXXX     Set synchronization word to XXXX (HEX)
+* ATDA?         Return device address
+* ATDA=XX       Set device address to XX (HEX)
+* ATAC?         Return address check. 1 = enabled, 0 = disabled
+* ATAC=XX       Set address check to XX. 01 = enabled, 00 = disabled
+* ATHV?         Return Hardware version
+* ATFV?         Return Firmware version
 
 ## Existing software libraries
 pyswap is the official library created to interface the modem application. Written using Python, this library is the basis of SWAPdmt and other plugins currently being developed.
