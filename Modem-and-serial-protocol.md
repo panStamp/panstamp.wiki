@@ -1,8 +1,8 @@
-* [Itroduction](#Introduction)
-* [Modes of operation](#Modes-of-operation)
- * [Data mode](#Data-mode)
- * [Command mode](#Command-mode)
-* [Existing software libraries](#Existing-software-libraries)
+* [Itroduction](#introduction)
+* [Modes of operation](#modes-of-operation)
+ * [Data mode](#data-mode)
+ * [Command mode](#command-mode)
+* [Existing software libraries](#existing-software-libraries)
 
 ## Introduction
 Serial gateways are crucial pieces of hardware in wireless networks. In order to communicate wirelessly from a computer, we need a modem, gateway or interface capable to translate wireless packets into a byte stream, readable by the host computer.
