@@ -125,14 +125,17 @@ funct : callback function with the follosing prototype: void myISR(CCPACKET *pac
 
 ## Example
 
-`void myISR(CCPACKET *packet)
+```
+void myISR(CCPACKET *packet)
 {
   // Do whatever we need with packet->data[], packet->length, packet->crc, packet->rssi and packet->lqi`
-}`
-
-`void setup()`
-`{`
-  `...`
-  `panstamp.attachInterrupt(myISR);  // Declare custom ISR`
-  `...`
-`}`
+}
+```
+```
+void setup()
+{
+  ...
+  panstamp.attachInterrupt(myISR);  // Declare custom ISR
+  ...
+}
+```
