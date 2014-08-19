@@ -10,14 +10,14 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 * [attachInterrupt](#attachinterrupt)
 * [setHighTxPower](#sethightxpower)
 * [setLowTxPower](#setlowtxpower)
-* [radio.setChannel](#radio.setchannel)
-* [radio.setSyncWord](#radio.setsyncword)
-* [radio.setDevAddress](#radio.setdevaddress)
-* [radio.setCCregs](#radio.setccregs)
-* [radio.disableAddressCheck](#radio-disableaddresscheck)
-* [radio.enableAddressCheck](#radio-enableaddresscheck)
-* [radio.sendData](#radio.senddata)
-* [radio.receiveData](#radio.receivedata)
+* [radio.setChannel](#setchannel)
+* [radio.setSyncWord](#setsyncword)
+* [radio.setDevAddress](#setdevaddress)
+* [radio.setCCregs](#setccregs)
+* [radio.disableAddressCheck](#disableaddresscheck)
+* [radio.enableAddressCheck](#enableaddresscheck)
+* [radio.sendData](#senddata)
+* [radio.receiveData](#receivedata)
 
 [basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good examples showing the use of the panstamp API.
 
@@ -233,7 +233,7 @@ panstamp.setLowTxPower();  // Enter low Tx power mode
 ```
 
 ***
-## radio.setChannel
+## setChannel
 
 ```C++
 void setChannel(uint8_t chnl)
@@ -253,7 +253,7 @@ Configure RF channel. Typically from 0 to 9. Default value = 0.
 panstamp.radio.setChannel(0);   // Use channel 0
 ```
 ***
-##setSyncWord
+## setSyncWord
 
 ```C++
 void setSyncWord(uint8_t *sync)
@@ -280,7 +280,7 @@ or
 panstamp.radio.setSyncWord(0x12, 0x23);  // Sync word = 0x1223
 ```
 ***
-##setDevAddress
+## setDevAddress
 
 ```C++
 void setDevAddress(uint8_t addr)
