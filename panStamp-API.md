@@ -98,7 +98,7 @@ void sleep(void)
 
 **Description**
 
-Enter sleep mode forever. Only a pin interrupt can wake-up the module. This mode is the one with the lowest current consumption (under 1 uA).
+Enter sleep mode forever. Only a pin interrupt can wake-up the module. This mode is the one with the lowest current consumption (under 1 uA). After waking-up, the program continues with the following instruction after sleep(). This instruction can be typically called from loop().
 
 **Parameters**
 
@@ -118,7 +118,7 @@ void sleepSec(uint16_t time)
 
 **Description**
 
-Enter sleep mode for a given period of time. This mode is the one with the lowest current consumption (under 1 uA). After this period has elapsed, the module will automatically wake-up and continue with the following instruction.
+Enter sleep mode for a given period of time. This mode is the one with the lowest current consumption (under 1 uA). After this period has elapsed, the module will automatically wake-up and continue with the following instruction. This instruction can be typically called from loop().
 
 **Parameters**
 
