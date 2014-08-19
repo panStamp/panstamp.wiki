@@ -8,6 +8,16 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 * [sleepSec](#sleepsec)
 * [wakeUp](#wakeup)
 * [attachInterrupt](#attachinterrupt)
+* [setHighTxPower](#sethightxpower)
+* [setLowTxPower](#setlowtxpower)
+* [radio.setChannel](#radio.setchannel)
+* [radio.setSyncWord](#radio.setsyncword)
+* [radio.setDevAddress](#radio.setdevaddress)
+* [radio.setCCregs](#radio.setccregs)
+* [radio.disableAddressCheck](#radio.disableaddresscheck)
+* [radio.enableAddressCheck](#radio.enableaddresscheck)
+* [radio.sendData](#radio.senddata)
+* [radio.receiveData](#radio.receivedata)
 
 [basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good examples showing the use of the panstamp API.
 
@@ -60,7 +70,7 @@ void rxOn(void)
 
 **Description**
 
-Enable RF reception. Reception is enabled by default.
+Enable RF reception. Reception is enabled by default. This method is rarely used since radio.sendData() and radio.receiveData() already handle this option by themselves.
 
 **Parameters**
 
@@ -80,7 +90,7 @@ void rxOff(void)
 
 **Description**
 
-Disable RF reception. This will avoid the MCU being interrupted on each wireless packet received.
+Disable RF reception. This will avoid the MCU being interrupted on each wireless packet received. This method is rarely used since radio.sendData() and radio.receiveData() already handle this option by themselves.
 
 **Parameters**
 
@@ -179,5 +189,252 @@ void setup()
   ...
   panstamp.attachInterrupt(myISR);  // Declare custom ISR
   ...
+}
+```
+***
+## setHighTxPower
+
+```C++
+void setHighTxPower(void)
+```
+
+**Description**
+
+Configure the module to always transmit in high-power mode (~ +10dBm). This mode will provide longer communication distances but will increase the current consumed during transmissions.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+panstamp.setHighTxPower();  // Enter high Tx power mode
+```
+***
+## setLowTxPower
+
+```C++
+void setLowTxPower(void)
+```
+
+**Description**
+
+Configure the module to always transmit in low-power mode (~ 0dBm). This mode provides shorter communication distances but guarantees a low current consumed during transmissions. This is the default Tx mode by default.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+panstamp.setLowTxPower();  // Enter low Tx power mode
+```
+
+***
+## radio.setChannel
+
+```C++
+void setChannel(uint8_t chnl)
+```
+
+**Description**
+
+Configure RF channel. Typically from 0 to 9. Default value = 0.
+
+**Parameters**
+
+**chnl** : channel number (0..9)
+
+**Example**
+
+```C++
+panstamp.radio.setChannel(0);   // Use channel 0
+```
+***
+##setSyncWord
+
+```C++
+void setSyncWord(uint8_t *sync)
+void setSyncWord(uint8_t syncH, uint8_t syncL)
+```
+
+**Description**
+
+Configure RF synchronization word. This word can also be taken as a kind of network ID. Default value = 0xB547.
+
+**Parameters**
+
+**sync** : 2-byte synchronization word (2-byte array)
+
+or
+
+**syncH** : synchronization word. High byte
+
+**syncL** : synchronization word. Low byte
+
+**Example**
+
+```C++
+panstamp.radio.setSyncWord(0x12, 0x23);  // Sync word = 0x1223
+```
+***
+##setDevAddress
+
+```C++
+void setDevAddress(uint8_t addr)
+```
+
+**Description**
+
+Set physical 1-byte device address for RF communications. If address filtering is enabled in the device then only packets addressed to our device or broadcasted (destination address = 0) will be received.
+
+**Parameters**
+
+**addr** : 1-byte device address (1..255). Address 0 is reserved for broadcasts.
+
+**Example**
+
+panstamp.radio.setDevAddress(21);  // Device address = 21
+***
+##setCCregs
+
+```C++
+void setCCregs(void)
+```
+
+**Description**
+
+Reconfigure radio front-end. Take all values configured in the above steps and set every configuration register in the radio.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+panstamp.radio.setCCregs()
+```
+***
+## disableAddressCheck
+
+```C++
+void disableAddressCheck(void)
+```
+
+**Description**
+
+Disable address check. This enabled the radio to receive any packet transmitted in the same RF channel and with the same synchronization word regardless of the destination address of the packet.
+
+**Parameters**
+
+None
+
+**Example**
+```C++
+panstamp.radio.disableAddressCheck();  // Disable address check
+```
+***
+## enableAddressCheck
+
+```C++
+void enableAddressCheck(void)
+```
+
+**Description**
+
+Enable address check. This disables the radio from receiving any packet not directly addressed to it or not broadcasted.
+
+**Parameters**
+
+None
+
+**Example**
+```C++
+panstamp.radio.enableAddressCheck();  // Enable address check
+```
+***
+## sendData
+
+```C++
+bool sendData(CCPACKET packet)
+```
+
+**Description**
+
+Transmit packet. Return _true_ if transmission is completed. Return _false_ otherwise.
+
+**Parameters**
+
+**packet** : CCPACKET to be transmitted
+
+**Example**
+
+```C++
+CCPACKET packet;  // CCPACKET pbject
+
+packet.length = 10;  // packet length = 10 bytes
+
+// Build packet payload (00 01 02 03 04 05 06 07 08 09).
+// The first byte (0x00) is the destination address
+// 0x00 means that the packet will be broadcasted
+for(i=0 ; i<packet.length ; i++)
+  packet.data[i] = i;
+
+// Transmit packet
+panstamp.radio.sendData(packet);
+```
+***
+## receiveData
+
+```C++
+uint8_t receiveData(CCPACKET *packet)
+```
+
+**Description**
+
+Read wireless packet from Rx FIFO. This method has to be called every time the MCU is interrupted by a packet reception.
+
+**Parameters**
+
+**packet** : Pointer to the packet received
+
+**Example**
+
+```C++
+/**
+ * This function is called whenever a wireless packet is received
+ */
+void rfPacketReceived(CCPACKET *packet)
+{   
+  if (packet->length > 1)
+  {
+    // packet.data[0];   // Our source address
+    // packet.data[1];   // First data byte
+    // packet.data[2];   // Second data byte
+    // ...
+  }
+}
+
+/**
+ * Arduino's setup function
+ */
+void setup()
+{
+  // Init RF IC
+  panstamp.init(CFREQ_868);
+  panstamp.radio.setChannel(RFCHANNEL);
+  panstamp.radio.setSyncWord(SYNCWORD1, SYNCWORD0);
+  panstamp.radio.setDevAddress(SOURCE_ADDR);
+  panstamp.radio.setCCregs();
+
+  // Let's disable address check for the current project so that our device
+  // will receive packets even not addressed to it.
+  panstamp.radio.disableAddressCheck();
+
+  // Declare RF callback function
+  panstamp.setPacketRxCallback(rfPacketReceived);
 }
 ```
