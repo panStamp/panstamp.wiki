@@ -220,7 +220,7 @@ void setLowTxPower(void)
 
 **Description**
 
-Configure the module to always transmit in low-power mode (~ 0dBm). This mode provides shorter communication distances but guarantees a low current consumed during transmissions. This is the default Tx mode by default.
+Configure the module to always transmit in low-power mode (~ 0dBm). This mode provides shorter communication distances but guarantees a low current consumed during transmissions. This is the default Tx mode.
 
 **Parameters**
 
