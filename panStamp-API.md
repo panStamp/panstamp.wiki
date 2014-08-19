@@ -1,5 +1,13 @@
 This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. The following list shows the methods provided by this object:
 
+* [init](#init)
+* [reset](#reset)
+* [rxOn](#rxon)
+* [rxOff](#rxoff)
+* [sleep](#sleep)
+* [sleepSec](#sleepsec)
+* [wakeUp](#wakeup)
+* [attachInterrupt](#attachinterrupt)
 
 ***
 ## init
