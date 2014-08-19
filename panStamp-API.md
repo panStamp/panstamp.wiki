@@ -125,7 +125,7 @@ funct : callback function with the follosing prototype: void myISR(CCPACKET *pac
 
 ## Example
 
-```
+```C++
 void myISR(CCPACKET *packet)
 {
   // Do whatever we need with packet->data[], packet->length, packet->crc, packet->rssi and packet->lqi`
