@@ -43,6 +43,7 @@ Command mode entered
 Once in command mode, the modem application accepts the following set of AT commands (followed by carriage return):
 
 `AT Command    Description`
+
 `AT            Basic Attention command`
 `ATZ           Reset modem`
 `ATO           Go to data mode`
