@@ -14,8 +14,8 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 * [radio.setSyncWord](#radio.setsyncword)
 * [radio.setDevAddress](#radio.setdevaddress)
 * [radio.setCCregs](#radio.setccregs)
-* [radio.disableAddressCheck](#radio.disableaddresscheck)
-* [radio.enableAddressCheck](#radio.enableaddresscheck)
+* [radio.disableAddressCheck](#radio-disableaddresscheck)
+* [radio.enableAddressCheck](#radio-enableaddresscheck)
 * [radio.sendData](#radio.senddata)
 * [radio.receiveData](#radio.receivedata)
 
