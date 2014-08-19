@@ -2,7 +2,9 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 
 ## init
 
-`void init(uint8_t freq)`
+```C++
+void init(uint8_t freq)
+```
 
 ### Description
 
@@ -14,11 +16,15 @@ Initialize board and peripherals
 
 ### Example
 
-`panstamp.init(CFREQ_915);  // Init panStamp at 915 MHz as the center frequency`
+```C++
+panstamp.init(CFREQ_915);  // Init panStamp at 915 MHz as the center frequency
+```
 
 ## reset
 
-`void reset(void)`
+```C++
+void reset(void)
+```
 
 ### Description
 
@@ -30,11 +36,15 @@ None
 
 ### Example
 
-`panstamp.reset();  // Restart module`
+```C++
+panstamp.reset();  // Restart module
+```
 
 ## rxOn
 
-`void rxOn(void)`
+```C++
+void rxOn(void)
+```
 
 ### Description
 
@@ -46,11 +56,15 @@ None
 
 ### Example
 
-`panstamp.rxOn();  // RF reception enabled`
+```C++
+panstamp.rxOn();  // RF reception enabled
+```
 
 ## rxOff
 
-`void rxOff(void)`
+```C++
+void rxOff(void)
+```
 
 ### Description
 
@@ -62,11 +76,15 @@ None
 
 ### Example
 
-`panstamp.rxOff();  // RF reception disabled`
+```C++
+panstamp.rxOff();  // RF reception disabled
+```
 
 ## sleep
 
-`void sleep(void)`
+```C++
+void sleep(void)
+```
 
 ### Description
 
@@ -78,11 +96,15 @@ None
 
 ### Example
 
-`panstamp.sleep();  // Enter sleep mode`
+```C++
+panstamp.sleep();  // Enter sleep mode
+```
 
 ## sleepSec
 
-`void sleepSec(uint16_t time)`
+```C++
+void sleepSec(uint16_t time)
+```
 
 ### Description
 
@@ -94,11 +116,15 @@ Enter sleep mode for a given period of time. This mode is the one with the lowes
 
 ### Example
 
-`panstamp.sleepSec(5);  // Sleep 5 seconds`
+```C++
+panstamp.sleepSec(5);  // Sleep 5 seconds
+```
 
 ## wakeUp
 
-`void wakeUp(void)`
+```C++
+void wakeUp(void)
+```
 
 ### Description
 
@@ -106,14 +132,18 @@ Wake-up from the sleep mode. This function needs to be called from the ISR (Inte
 
 ### Example
 
-`void myISR()`
-`{`
-  `panstamp.wakeUp();`
-`}`
+```C++
+void myISR()
+{
+  panstamp.wakeUp();
+}
+```
 
 ## attachInterrupt
 
-`inline void attachInterrupt(void (*funct)(CCPACKET*))`
+```C++
+inline void attachInterrupt(void (*funct)(CCPACKET*))
+```
 
 ### Description
 
@@ -131,7 +161,7 @@ void myISR(CCPACKET *packet)
   // Do whatever we need with packet->data[], packet->length, packet->crc, packet->rssi and packet->lqi`
 }
 ```
-```
+```C++
 void setup()
 {
   ...
