@@ -263,7 +263,7 @@ Serial.println(volt);
 ***
 # Radio functions
 
-These functions (methods) are available from the radio object, owned by the panstamp object (panstamp.radio). This radio API manages all related to communications (radio configurations, transmissions, receptions).
+These functions (methods) are available from the radio object, owned by the panstamp object (panstamp.radio). This radio API manages everything related to communications (radio configurations, transmissions, receptions).
 
 ***
 ## setChannel
