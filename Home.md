@@ -11,9 +11,10 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Working with panStamps: first steps](First steps)
 * [Antennae](Antennae)
 * [Modem and serial protocol](Modem and serial protocol)
-* Application programming Interfaces (API's)
+* [Application programming Interfaces (API's)](Application-programming-Interfaces)
  * [Arduino API](Arduino-API)
  * [panStamp API](panStamp-API)
+ * [SWAP API](SWAP-API)
 * Simple Wireless Abstract Protocol in detail
 * Standard SWAP registers
 * Device Definition Files
