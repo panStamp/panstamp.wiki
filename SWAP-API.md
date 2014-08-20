@@ -4,6 +4,14 @@ Using SWAP in your application leads you to understanding what SWAP registers ar
 
 This API relies on the **swap** object, automatically instantiated from the SWAP class. The following is a list of methods provided by this class:
 
+* [init](#init)
+* [enterSystemState](#entersystemstate)
+* [goToSleep](#gotosleep)
+* [nvolatToFactoryDefaults](#nvolattofactorydefaults)
+* [attachInterrupt](#attachinterrupt)
+* [enableRepeater](#enablerepeater)
+* [getRegister](#getregister)
+
 ***
 ## init
 
@@ -187,4 +195,29 @@ Enable repeater mode. This mode needs the node to be continuously listening the 
 swap.enableRepeater(3);
 ```
 ***
-## 
+## getRegister
+
+```C++
+REGISTER * getRegister(uint8_t regId)
+```
+
+**Description**
+
+getRegister is an independent function (not belonging to any class) returning the register with the ID passed as argument.
+
+**Parameters**
+
+**regId** : register ID
+
+**Example**
+
+```C++
+void loop()
+{
+  // Update and transmit sensor data
+  getRegister(REGI_SENSOR)->getData();
+
+  // Sleep
+  swap.goToSleep();
+}
+```
