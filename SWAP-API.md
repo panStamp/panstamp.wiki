@@ -28,3 +28,163 @@ void setup()
 ```
 ***
 ## enterSystemState
+
+```C++
+void enterSystemState(SYSTATE state)
+```
+
+**Description**
+
+Enter and communicate system state.
+
+**Parameters**
+
+**state** : system state.
+
+Options:
+ * SYSTATE_RESTART : Restart node
+ * SYSTATE_RXON : Node with RF reception enabled (not sleeping)
+ * SYSTATE_RXOFF : Node with RF reception disabled (probably sleeping)
+ * SYSTATE_SYNC : Node momentarily in synchronization mode, with RF reception enabled
+ * SYSTATE_LOWBAT : Low-battery state. This mode needs to be handled from user application
+ * SYSTATE_UPGRADE : Node in firmware upgrade mode
+
+**Example**
+
+```C++
+// Enter SYNC state and transmit SWAP status packet
+swap.enterSystemState(SYSTATE_SYNC);
+
+// During 3 seconds, listen the network for possible commands whilst the LED blinks
+for(i=0 ; i<6 ; i++)
+{
+  digitalWrite(LED, HIGH);
+  delay(100);
+  digitalWrite(LED, LOW);
+  delay(400);
+}
+
+// Switch to Rx OFF state and transmit SWAP status packet
+swap.enterSystemState(SYSTATE_RXOFF);
+```
+***
+## goToSleep
+
+```C++
+void goToSleep(void)
+```
+
+**Description**
+
+Put the module in sleep mode during swap.txInterval seconds. swap.txInterval is represented by register number 10 (register ID = 10) so this value can be changed wirelessly.
+
+**Parameters**
+
+None.
+
+**Example**
+
+```C++
+void loop()
+{
+  getRegister(REGI_SENSOR)->getData();  // Update sensor data and transmit SWAP status
+  swap.goToSleep();  // Sleep for swap.txInterval seconds
+}
+```
+***
+## nvolatToFactoryDefaults
+
+```C++
+void nvolatToFactoryDefaults(void)
+```
+
+**Description**
+
+Write default config values in non-volatile memory (infomem flash or EEPROM).
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+void setup()
+{
+  swap.nvolatToFactoryDefaults();
+  swap.init();
+}
+```
+***
+## attachInterrupt
+
+```C++
+void attachInterrupt(uint8_t type, void (*funct)(SWPACKET*))
+```
+
+**Description**
+
+Declare custom ISR, to be called whenever a SWAP status is received
+
+**Parameters**
+
+**type** : 
+**funct** : pointer to a custom callback function.
+
+**Example**
+
+```C++
+/**
+ * swapStatusReceived
+ *
+ * Function automatically called by the panStamp API whenever a SWAP status
+ * packet is received
+ *
+ * 'status'    SWAP status packet received
+ */
+void swapStatusReceived(SWPACKET *status)
+{
+  // status->regId  Register ID
+  // status->srcAddr Source address
+  // status->value.length Length of data field
+  // status->value.data Array of data bytes
+}
+
+/**
+ * Arduino's setup function
+ */
+void setup() 	 
+{
+  // Init panStamp
+  //panstamp.init(CFREQ_868);  // Not necessary unless you want a different frequency
+
+  // Init SWAP stack
+  swap.init();
+  
+  // Declare callback function for dispatching incoming SWAP status packets
+  swap.attachInterrupt(STATUS, swapStatusReceived);
+}
+```
+***
+## enableRepeater
+
+```C++
+void enableRepeater(uint8_t maxHop)
+```
+
+**Description**
+
+Enable repeater mode. This mode needs the node to be continuously listening the wireless network.
+
+**Parameters**
+
+**maxHop** : maximum number of times that a packet can be repeated.
+
+**Example**
+
+```C++
+// Enable repeater mode. Maximum hop count = 3
+swap.enableRepeater(3);
+```
+***
+## 
