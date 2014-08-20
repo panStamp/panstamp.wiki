@@ -1,6 +1,6 @@
 This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. We need to point out that this API, the PANSTAMP class and the panstamp object do not implement SWAP or any other wireless protocol. The following list shows the methods provided by this object:
 
-* [Core functions](core-functions)
+* [Core functions](#core-functions)
  * [init](#init)
  * [reset](#reset)
  * [rxOn](#rxon)
@@ -12,15 +12,15 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [setHighTxPower](#sethightxpower)
  * [setLowTxPower](#setlowtxpower)
  * [getVcc](#getvcc)
-* [Radio functions](radio-functions)
-* [radio.setChannel](#setchannel)
-* [radio.setSyncWord](#setsyncword)
-* [radio.setDevAddress](#setdevaddress)
-* [radio.setCCregs](#setccregs)
-* [radio.disableAddressCheck](#disableaddresscheck)
-* [radio.enableAddressCheck](#enableaddresscheck)
-* [radio.sendData](#senddata)
-* [radio.receiveData](#receivedata)
+* [Radio functions](#radio-functions)
+ * [radio.setChannel](#setchannel)
+ * [radio.setSyncWord](#setsyncword)
+ * [radio.setDevAddress](#setdevaddress)
+ * [radio.setCCregs](#setccregs)
+ * [radio.disableAddressCheck](#disableaddresscheck)
+ * [radio.enableAddressCheck](#enableaddresscheck)
+ * [radio.sendData](#senddata)
+ * [radio.receiveData](#receivedata)
 
 [basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good examples showing the use of the panstamp API.
 
