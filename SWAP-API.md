@@ -12,7 +12,7 @@ This API relies on the **swap** object, automatically instantiated from the SWAP
 * [enableRepeater](#enablerepeater)
 * [getRegister](#getregister)
 
-You will notice that the SWAP class does not provide any method to transmit or receive SWAP packets. This is in fact REGISTER class' "honor". 
+You will notice that the SWAP class does not provide any method to transmit or receive SWAP packets. This is in fact [REGISTER class](REGISTER-class)' "honor". 
 
 ***
 ## init
