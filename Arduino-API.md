@@ -4,7 +4,7 @@ For detailed explanations about this API please refer to [Arduino's Playgrownd](
 
 The following is a basic example of an Arduino sketch running on a panStamp:
 
-```Arduino
+```C++
 #define LED   4  // LED connected to digital pin 4
 
 void setup()
