@@ -138,7 +138,7 @@ Declare custom ISR, to be called whenever a SWAP status is received
 
 **Parameters**
 
-**type** : type of SWAP packet that triggers the call to the user function
+**type** : type of SWAP packet that triggers the call to the user function. STATUS is the only option so far.
 
 **funct** : pointer to the custom callback function.
 
