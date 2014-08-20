@@ -10,6 +10,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
 * [attachInterrupt](#attachinterrupt)
 * [setHighTxPower](#sethightxpower)
 * [setLowTxPower](#setlowtxpower)
+* [getVcc](#getvcc)
 * [radio.setChannel](#setchannel)
 * [radio.setSyncWord](#setsyncword)
 * [radio.setDevAddress](#setdevaddress)
@@ -231,7 +232,28 @@ None
 ```C++
 panstamp.setLowTxPower();  // Enter low Tx power mode
 ```
+***
+## getVcc
 
+```C++
+uint16_t getVcc(void)
+```
+
+**Description**
+
+Returns the voltage supply level (Vcc) in millivolts.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+unsigned int volt = panstamp.getVcc();
+Serial.print("Voltage supply in millis : ");
+Serial.println(volt);
+```
 ***
 ## setChannel
 
