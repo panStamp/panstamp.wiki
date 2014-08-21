@@ -30,11 +30,13 @@ The following registers must be included by any device implementing the SWAP pro
 * Access: read only
 * Description: code is formed by Manufacturer ID (4 bytes) and Product ID (4 bytes)
 
-### Manufacturer ID
+[SWAP Product Code](http://www.panstamp.org/pictures/product_code.png)
+
+**Manufacturer ID**
 
 Each developer or manufacturer of SWAP devices owns a unique Manufacturer ID. This ID is part of the product code of any device made by this developer.
 
-### Product Id
+***Product Id***
 
 Each type of wireless device is identified by a unique Product ID, common to all devices of the same type belonging to the a given manufacturer.
 
