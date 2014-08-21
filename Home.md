@@ -16,7 +16,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
  * [panStamp API](panStamp-API)
  * [SWAP API](SWAP-API)
 * [Simple Wireless Abstract Protocol in detail](Simple Wireless Abstract Protocol)
-* Standard SWAP registers
+* [Standard SWAP registers](Standard-SWAP-registers)
 * Device Definition Files
 * How the panStamp firmware stack works
 * Arduino library. Main classes and methods
