@@ -428,7 +428,7 @@ uint8_t receiveData([CCPACKET *packet)
 
 **Description**
 
-Read wireless packet from Rx FIFO. This method has to be called every time the MCU is interrupted by a packet reception.
+Read wireless packet ([CCPACKET](CCPACKET)) from Rx FIFO. This method has to be called every time the MCU is interrupted by a packet reception.
 
 **Parameters**
 
