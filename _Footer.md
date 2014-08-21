@@ -1,1 +1,1 @@
-panStamp
+[panStamp - Wireless miniatures](http://www.panstamp.com)
