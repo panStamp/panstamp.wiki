@@ -29,17 +29,17 @@ Class constructor.
 **Example**
 
 ```C++
-// Create custom registers
+// Define custom registers
 unsigned int sensorData;  // Sensor data (input)
 REGISTER regSensor(&sensorData, sizeof(sensorData), &updtSensorData, NULL);
 byte dtPwmOutput[4]; // 4 x 8-bit PWM outputs
 REGISTER regPwmOutput(dtPwmOutput, sizeof(dtPwmOutput), NULL, &setPwmOutput);
 
 // Declare custom registers in regTable
-DECLARE_REGISTERS_START()
-  &regSensor,
-  &regPwmOutput
-DECLARE_REGISTERS_END()
+DECLARE_REGISTERS_START()  // Here all standard registers are declared
+  &regSensor,              // Declare custom registers following the same sequence as
+  &regPwmOutput            // in the above definition
+DECLARE_REGISTERS_END()    // End of declaration
 
 // Register indexes. They will let us access our registers my means of getRegister
 DEFINE_REGINDEX_START()  // Here indexes for the standard registers are created (0..10)
