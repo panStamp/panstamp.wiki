@@ -2,22 +2,21 @@
 <img src="http://www.panstamp.org/pictures/swap_logo_small.png"></img>
 </p>
 
-Motivation
-Introduction
-Supported IC's
-Registers and values
-Packet structure
-Network id
-Function codes
-Status packets
-Query packets
-Command packets
-Device address
-Register ID
-Wireless hop
-Security option
-Security nonce
-Cyclic Redundancy Check
+* [Motivation](#motivation)
+* [Introduction](#introduction)
+* [Supported IC's](#supported ic's)
+* [Registers and values](#registers and values)
+* [Packet structure](#packet structure)
+ * [Network id](#Network id)
+ * [Function codes](#function codes)
+  * [Status packets](#status packets)
+  * [Query packets](#query packets)
+  * [Command packets](#command packets)
+ * [Device address](#device address)
+ * [Register ID](#register id)
+ * [Wireless hop](#wireless hop)
+ * [Security option](#security option)
+ * [Cyclic Redundancy Check](#cyclic redundancy check)
 
 # Motivation
 
