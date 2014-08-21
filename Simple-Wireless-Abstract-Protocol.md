@@ -4,7 +4,7 @@
 
 * [Motivation](#motivation)
 * [Introduction](#introduction)
-* [Supported IC's](#supported-ic's)
+* [Supported IC's](#supported-ics)
 * [Registers and values](#registers-and-values)
 * [Packet structure](#packet-structure)
  * [Network id](#Network-id)
@@ -26,7 +26,7 @@ We needed a very simple and lightweight protocol for our first panStamp boards, 
 
 **SWAP** (_Simple Wireless Abstract Protocol_) is a compact and lightweight protocol designed to be used with Texas Instruments CC11XX-based radios. SWAP primarily focus on these radio chips because it relies on their packet structure but any other RF front-end with a similar frame format may be used too. On the other hand, this protocol can be adapted to other packet structures (and hence to other IC's) with little work.
 
-# Supported IC's
+# Supported ICs
 
 The whole CC11XX radio family, including the popular CC1100 and CC1101 front-ends
 CC430 MCU's with integrated RF interfaces
