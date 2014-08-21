@@ -1,6 +1,6 @@
 Registers are the basis of the SWAP protocol. Every endpoint or set of endpoints is represented by its own register so writing or reading each register is the way to control and read each value.
 
-The REGISTER class is then the way to control things but it is also used to transmit statuses about the register. The following is a list of methods provided by the class:
+The REGISTER class is then the way to control things but it is also used to transmit statuses about the register. The following is a list of the main methods provided by the class:
 
 ## Class constructor
 
@@ -29,8 +29,96 @@ Class constructor.
 ** Example**
 
 ```C++
-unsigned int sensorData;
+// Create custom registers
+unsigned int sensorData;  // Sensor data (input)
 REGISTER regSensor(&sensorData, sizeof(sensorData), &updtSensorData, NULL);
 byte dtPwmOutput[4]; // 4 x 8-bit PWM outputs
 REGISTER regPwmOutput(dtPwmOutput, sizeof(dtPwmOutput), NULL, &setPwmOutput);
+
+// Declare custom registers in regTable
+DECLARE_REGISTERS_START()
+  &regSensor,
+  &regPwmOutput
+DECLARE_REGISTERS_END()
+
+// Register indexes. They will let us access our registers my means of getRegister
+DEFINE_REGINDEX_START()  // Here indexes for the standard registers are created (0..10)
+  REGI_SENSOR,           // First custom index (11)
+  REGI_PWMOUTPUT         // Second custom register (12)
+DEFINE_REGINDEX_END()    // End of index definition
+```
+***
+## getData
+```C++
+void getData(void)
+```
+**Description**
+
+Update register contents by means of the associated updater function. Transmit SWAP status packet after the update.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+regSensor.getData();   // Call to updtSensorData. Update sensor data and transmit status
+getRegister(REGI_SENSOR)->getData();   // Same thing but using getRegister
+```
+***
+## setData
+
+```C++
+void setData(uint8_t *data)
+```
+
+**Description**
+Change register contents by means of the associated setter function. Transmit SWAP status packet after the update.
+
+**Parameters**
+
+**data** : byte array with the new data.
+
+**Example**
+
+```C++
+byte pwmVal[] = {0x10, 0x25, 0, 0xFF}; // Four PWM values to be passed to setData
+regSensor.setData(pwmVal);   // Call to setPwmOutput. Set data and transmit status
+getRegister(REGI_PWMOUTPUT)->setData(pwmVal);   // Same thing but using getRegister
+```
+***
+## setValueFromBeBuffer
+
+```C++
+void setValueFromBeBuffer(uint8_t* beBuffer)
+```
+
+**Description**
+
+Set the integer value of the register from the payload of a SWAP command. This can be seen as a Big-Endian byte array to integer converter. The reason of this method is that panStamp's MCUs are little-endian (MSB has the lowest address) but SWAP and other protocols are big-endian (MSB has the highest address).
+
+**Parameters**
+
+**beBuffer** : big-endian byte array, following the same sequence as in the SWAP command received.
+
+**Example**
+
+```C++
+uint16_t dtTempPoint;  // Temperature setpoint
+REGISTER regTempPoint(&dtTempPoint, sizeof(dtTempPoint), NULL, &setTempPoint);
+
+// Setter function of our output register
+const void setTempPoint(uint8_t id, uint8_t *point)
+{
+  // Update register's integer value from BE array
+  regTempPoint.setValueFromBeBuffer(point);
+
+  /* This is an alternative to the above instruction
+  dtTempPoint = point[1];
+  dtTempPoint = (dtTempPoint << 8) | point[0];
+  */
+
+  // Now dtTempPoint is updated. We can do something with it.
+}  
 ```
