@@ -36,7 +36,7 @@ The following registers must be included by any device implementing the SWAP pro
 
 Each developer or manufacturer of SWAP devices owns a unique Manufacturer ID. This ID is part of the product code of any device made by this developer.
 
-***Product Id***
+**Product Id**
 
 Each type of wireless device is identified by a unique Product ID, common to all devices of the same type belonging to the a given manufacturer.
 
