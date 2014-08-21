@@ -1,5 +1,5 @@
 * [Introduction](#introduction)
-* [How XML files are organized](how-xml-files-are-organized)
+* [How XML files are organized](#how-xml-files-are-organized)
 * [Structure of XML definition files](#structure-of-xml-definition-files)
 * [Registers, endpoints and parameters](#registers,-endpoints-and-parameters)
 * [Units and modifiers](#units-and-modifiers)
@@ -32,9 +32,11 @@ Example of devices.xml file:
 </devices>
 ```
 
-Structure of XML definition files
+## Structure of XML definition files
+
 The following is an example of a SWAP device, a dual temperature-humidity sensor developed by panStamp:
 
+```XML
 <?xml version="1.0"?>
 <device>
   <developer>panStamp</developer>
@@ -69,12 +71,15 @@ The following is an example of a SWAP device, a dual temperature-humidity sensor
     </reg>
   </regular>
 </device>
-The above device contains no configuration parameter. It simply provides two regular registers (voltage and temperature/humidity), with ID 11 and 12 respectively. Configuration registers are contained in the config section, not in regular as the rest of registers. Also note that basic parameters such us device address, network ID, or frequency channel are neither defined in this file (or any other definition file). This is simply because common configuration parameters are internally defined and managed by the panStamp firmware stack, as explained here.
+```
 
-But if you want to create a full-featured device definition file, with configuration parameters and regular endpoints, using this template is probably the best way to go. The Chronos watch definition file is also a good example of mixing configuration with sensor readings.
+The above device contains no configuration parameter. It simply provides two regular registers (voltage and temperature/humidity), with ID 11 and 12 respectively. Configuration registers are contained in the config section, not in regular as the rest of registers. Also note that basic parameters such us device address, network ID, or frequency channel are neither defined in this file (or any other definition file). This is simply because common configuration parameters are internally defined and managed by the panStamp firmware stack, as explained [here](How-the-SWAP-stack-works).
 
-Registers, endpoints and parameters
-This has already been discussed in this section but it's maybe a good idea to check these concepts from one of the existing definition files. Note that each register can contain multiple endpoints or multiple configuration parameters and that each endpoint or parameter occupies a specific place within the container register. This particularity lets us transmit multiple values (endpoints) using a single SWAP status packet, thus minimizing bandwidth consumption and reducing transmission times.
+But if you want to create a full-featured device definition file, with configuration parameters and regular endpoints, using this template is probably the best way to go. The [Chronos watch definition file](https://github.com/panStamp/panstamp/blob/master/devices/panStamp/chronos.xml) is also a good example of mixing configuration with sensor readings.
+
+## Registers, endpoints and parameters
+
+This has already been discussed in [this other page](Simple-Wireless-Abstract-Protocol#registers-and-values) but it's maybe a good idea to check these concepts from one of the existing definition files. Note that each register can contain multiple endpoints or multiple configuration parameters and that each endpoint or parameter occupies a specific place within the container register. This particularity lets us transmit multiple values (endpoints) using a single SWAP status packet, thus minimizing bandwidth consumption and reducing transmission times.
 
 When displaying endpoint data from web servers or computer applications, device definition files provide a way to tell the application what to do with received packets - how to extract endpoint values and configuration parameters from transmitted registers and how to transform values to make them readable by the end user -.
 
