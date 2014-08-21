@@ -1,7 +1,7 @@
 * [Introduction](#introduction)
 * [How XML files are organized](#how-xml-files-are-organized)
 * [Structure of XML definition files](#structure-of-xml-definition-files)
-* [Registers, endpoints and parameters](#registers,-endpoints-and-parameters)
+* [Registers, endpoints and parameters](#registers-endpoints-and-parameters)
 * [Units and modifiers](#units-and-modifiers)
 * [Optional attributes](#optional-attributes)
 
@@ -77,29 +77,31 @@ The above device contains no configuration parameter. It simply provides two reg
 
 But if you want to create a full-featured device definition file, with configuration parameters and regular endpoints, using this template is probably the best way to go. The [Chronos watch definition file](https://github.com/panStamp/panstamp/blob/master/devices/panStamp/chronos.xml) is also a good example of mixing configuration with sensor readings.
 
-## Registers, endpoints and parameters
+## Registers endpoints and parameters
 
 This has already been discussed in [this other page](Simple-Wireless-Abstract-Protocol#registers-and-values) but it's maybe a good idea to check these concepts from one of the existing definition files. Note that each register can contain multiple endpoints or multiple configuration parameters and that each endpoint or parameter occupies a specific place within the container register. This particularity lets us transmit multiple values (endpoints) using a single SWAP status packet, thus minimizing bandwidth consumption and reducing transmission times.
 
 When displaying endpoint data from web servers or computer applications, device definition files provide a way to tell the application what to do with received packets - how to extract endpoint values and configuration parameters from transmitted registers and how to transform values to make them readable by the end user -.
 
-Units and modifiers
+### Units and modifiers
+
 For new devices, it's a good idea to provide multiple units for each endpoint whenever possible. This is simply done by adding a new unit line in the units section. The transforming formula is very straightforward:
 
 reading = factor x (endpoint value) + offset (unit name)
 
 Modifiers can take any real value. Default modifiers: factor = 1, offset = 0.
 
-Optional attributes
-the register node in the device description file can contain two optional attributes:
+### Optional attributes
 
-hwmask: a bitmask in hexadecimal format to indicate for which Hardware Version (SWAP register 0x01) this register is available. As an example, this attribute can be used to indicate if specific hardware features (like connected sensors) are available for a given instance of panStamp. this can be statically set at compile time or determined at runtime. Whenever hwmask is present for a given register, this register is considered as available only if ( hwmask & HardwareVersion? ) == hwmask.
+_<register>_ in the device description file can contain two optional attributes:
 
-swversion: the minimum Firmware Version (SWAP register 0x02) for which this register is available. This allows to add features to the firmware over the lifetime of a product and have different software revisions of a product deployed at the same time. Whenever swversion is present, the register is considered as available only if FirmwareVersion? >= swversion.
+**hwmask** : a bitmask in hexadecimal format to indicate for which Hardware Version (SWAP register 0x01) this register is available. As an example, this attribute can be used to indicate if specific hardware features (like connected sensors) are available for a given instance of panStamp. this can be statically set at compile time or determined at runtime. Whenever hwmask is present for a given register, this register is considered as available only if ( hwmask & HardwareVersion? ) == hwmask.
 
-during the evolution of a product both attributes will often be used in conjunction.
+**swversion** : the minimum Firmware Version (SWAP register 0x02) for which this register is available. This allows to add features to the firmware over the lifetime of a product and have different software revisions of a product deployed at the same time. Whenever swversion is present, the register is considered as available only if FirmwareVersion? >= swversion.
 
-examples:
+During the evolution of a product both attributes will often be used in conjunction.
+
+Examples:
 
 - a first version of a product is created -> the device description file would contain no registers with the hwmask or swversion attribute.
 
