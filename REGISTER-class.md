@@ -26,7 +26,7 @@ Class constructor.
 
 **bank** : Non-volatile bank, in case that the register needs to be saved.
 
-** Example**
+**Example**
 
 ```C++
 // Create custom registers
