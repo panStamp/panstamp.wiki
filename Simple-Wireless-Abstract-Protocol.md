@@ -1,4 +1,6 @@
-<img src="http://www.panstamp.org/pictures/swap_logo_small.png" align="center"></img>
+<p align="center">
+<img src="http://www.panstamp.org/pictures/swap_logo_small.png"></img>
+</p>
 
 Motivation
 Introduction
