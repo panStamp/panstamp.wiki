@@ -94,4 +94,4 @@ For example, from the "ntc" sample code: [regtable.ino](https://github.com/panSt
 
 ## More details
 
-[This page](SWAP stack more details) shows some additional details about how the panStamp stack works.
+[This page](SWAP-stack.-The-secret-behind-the-scenes) shows some additional details about how the panStamp stack works.
