@@ -30,7 +30,7 @@ The following registers must be included by any device implementing the SWAP pro
 * Access: read only
 * Description: code is formed by Manufacturer ID (4 bytes) and Product ID (4 bytes)
 
-[SWAP Product Code](http://www.panstamp.org/pictures/product_code.png)
+![SWAP Product Code](http://www.panstamp.org/pictures/product_code.png)
 
 **Manufacturer ID**
 
