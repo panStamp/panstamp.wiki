@@ -2,6 +2,13 @@ Registers are the basis of the SWAP protocol. Every endpoint or set of endpoints
 
 The REGISTER class is then the way to control things but it is also used to transmit statuses about the register. The following is a list of the main methods provided by the class:
 
+* [Class constructor](#class-constructor)
+* [getData](#getdata)
+* [setData](#setdata)
+* [setValueFromBeBuffer](#setvaluefrombebuffer)
+
+Apart from reading this page, taking a look at any of the SWAP-enabled sample applications is probably the best way to understand how to work with registers. In our sample sketches, regtable.ino and regtable.h contain all the register-related code.
+
 ## Class constructor
 
 ```C++
