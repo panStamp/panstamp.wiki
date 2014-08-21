@@ -171,7 +171,7 @@ void myISR()
 ## attachInterrupt
 
 ```C++
-inline void attachInterrupt(void (*funct)([CCPACKET](CCPACKET)*))
+inline void attachInterrupt(void (*funct)(CCPACKET*))
 ```
 
 **Description**
@@ -185,7 +185,7 @@ Specifies a named Interrupt Service Routine (ISR) to call when a wireless packet
 **Example**
 
 ```C++
-void myISR([CCPACKET](CCPACKET) *packet)
+void myISR(CCPACKET *packet)
 {
   // Do whatever we need with packet->data[], packet->length, packet->crc, packet->rssi and packet->lqi`
 }
@@ -392,7 +392,7 @@ panstamp.radio.enableAddressCheck();  // Enable address check
 ## sendData
 
 ```C++
-bool sendData([CCPACKET](CCPACKET) packet)
+bool sendData(CCPACKET packet)
 ```
 
 **Description**
@@ -406,7 +406,7 @@ Transmit packet. Return _true_ if transmission is completed. Return _false_ othe
 **Example**
 
 ```C++
-[CCPACKET](CCPACKET) packet;  // [CCPACKET](CCPACKET) pbject
+CCPACKET packet;  // CCPACKET pbject
 
 packet.length = 10;  // packet length = 10 bytes
 
@@ -423,7 +423,7 @@ panstamp.radio.sendData(packet);
 ## receiveData
 
 ```C++
-uint8_t receiveData([CCPACKET](CCPACKET) *packet)
+uint8_t receiveData([CCPACKET *packet)
 ```
 
 **Description**
@@ -440,7 +440,7 @@ Read wireless packet from Rx FIFO. This method has to be called every time the M
 /**
  * This function is called whenever a wireless packet is received
  */
-void rfPacketReceived([CCPACKET](CCPACKET) *packet)
+void rfPacketReceived(CCPACKET *packet)
 {   
   if (packet->length > 1)
   {
