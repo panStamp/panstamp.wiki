@@ -1,5 +1,11 @@
 CCPACKET is the basic container structure for panStamp's raw RF packets. CCPACKET consists of the following attributes:
 
+* [length](#length)
+* [data](#data)
+* [crc_ok](#crc_ok)
+* [rssi](#rssi)
+* [lqi](#lqi)
+
 ## length
 
 ```C++
