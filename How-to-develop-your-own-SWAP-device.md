@@ -2,7 +2,7 @@
 * [Design process](#design-process)
  * [Step 1: Choose your hardware](#choose-your-hardware)
  * [Step 2: Create your Arduino sketch](#create-your-arduino-sketch)
-    * [product.h: specify your product code](#specify-your-product-code)
+   * [product.h: specify your product code](#specify-your-product-code)
   * [regtable.ino: create your custom registers](#create-your-custom-registers)
   * [regtable.ino: define updater and setter functions for your registers](#define-updater-and-setter-functions-for-your-registers)
   * [regtable.h: define ID's for our custom registers](#define-ids-for-our-custom-registers)
