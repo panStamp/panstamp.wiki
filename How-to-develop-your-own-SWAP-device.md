@@ -204,7 +204,7 @@ The rest of the work is very simple. From our main INO file we first have to inc
 And then initialize the IO's and registers:
 
 ```C++
-**
+/**
  * setup
  *
  * Arduino setup function
@@ -231,7 +231,7 @@ void setup()
 The above code is suitable for a device that is always listening to the SWAP network, that is the case of our ADC/PWM example. But, what if we need to write some registers onto a low-power device? What if this device sleeps most of the time? In this case, we recommend to setup an initial synchronization period within which the board will be ready to accept commands:
 
 ```C++
-**
+/**
  * setup
  *
  * Arduino setup function
