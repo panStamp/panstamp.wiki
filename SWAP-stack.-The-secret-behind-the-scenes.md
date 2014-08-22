@@ -52,7 +52,7 @@ whenever our application or the stack itself calls getRegister(REGI_OURREG)->get
 
 Setter functions are responsible for modifying registers when calling [REGISTER::setData(byte value)](REGISTER-class#setdata). Although setData may be used from the user sketch, it is mainly called by the panStamp stack whenever a SWAP command packet is received by our device. If a custom register is modifiable from the outside (relay, PWM output, LCD text, configuration parameter, etc.) then this register needs a setter function.
 
-In summary, updater functions, used by [REGISTER::getData](REGISTER-class#getdata), are called by the stack when a SWAP query is received. On the other hand, setter_functions, used by [REGISTER::setData()](REGISTER-class#setdata), are called by the stack after receiving a SWAP command. In both cases, a SWAP status packet is returned to the network.
+In summary, updater functions, used by [REGISTER::getData](REGISTER-class#getdata), are called by the stack when a SWAP query is received. On the other hand, setter_functions, used by [REGISTER::setData](REGISTER-class#setdata), are called by the stack after receiving a SWAP command. In both cases, a SWAP status packet is returned to the network.
 
 Example of setter function:
 
