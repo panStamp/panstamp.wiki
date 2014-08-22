@@ -1,7 +1,7 @@
-* [Introduction](introduction)
+* [Introduction](#introduction)
 * [Details](#details)
 * [Data container](#data-container)
-* [Updater and setter functions](#Updater-and-setter-functions)
+* [Updater and setter functions](#updater-and-setter-functions)
 * [Updater function](#updater-function)
 * [Setter function](#setter-function)
 
