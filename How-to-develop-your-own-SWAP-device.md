@@ -8,7 +8,7 @@
   * [regtable.h: define ID's for our custom registers](#define-ids-for-our-custom-registers)
   * [Main.ino file: initialize the board](#initialize-the-board)
   * [Main.ino file: Run periodic tasks](#run-periodic-tasks)
- * [Step 3: Create a definition file for our new device](#Create-a-definition-file-for-our-new-device)
+ * [Step 3: Create a definition file for our new device](#create-a-definition-file-for-our-new-device)
 * [Automatic generation of source code](#automatic-generation-of-source-code)
 
 # Introduction
