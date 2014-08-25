@@ -29,7 +29,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [SWAP Device Management Tool](SWAPdmt)
 * [Lagarto: open automation platform](lagarto)
 * [Lagarto-SWAP: connecting SWAP networks to the IP world](lagarto-swap)
-* Lagarto-MAX: extended automation client with event manager
+* [Lagarto-MAX: extended automation client with event manager](lagarto-max)
 * Lagarto on the RaspberryPI
 
 ## Links
