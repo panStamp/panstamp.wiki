@@ -28,7 +28,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Make a wireless node work as repeater](Repeater-mode)
 * [SWAP Device Management Tool](SWAPdmt)
 * [Lagarto: open automation platform](lagarto)
-* Lagarto-SWAP: connecting SWAP networks to the IP world
+* [Lagarto-SWAP: connecting SWAP networks to the IP world](lagarto-swap)
 * Lagarto-MAX: extended automation client with event manager
 * Lagarto on the RaspberryPI
 
