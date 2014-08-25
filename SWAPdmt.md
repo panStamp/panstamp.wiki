@@ -2,7 +2,7 @@
 * [Installation](#installation)
 * [Serial port](#serial-port)
 * [Serial gateway network settings](#serial-gateway-network-settings)
-* [Identify SWAP devices](#identify-SWAP-devices)
+* [Identify SWAP devices](#identify-swap-devices)
 * [Device network settings](#device-network-settings)
 * [Configuring custom settings](#configuring-custom-settings)
 
