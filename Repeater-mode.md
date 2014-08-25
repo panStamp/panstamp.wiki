@@ -15,17 +15,19 @@ In order to avoid unnecessary repeating loops, repeaters maintain transaction ta
 
 ## How to use
 
-Repeater mode can be enabled simply by including the following sentence in setup() after panstamp.init();
+Repeater mode can be enabled simply by including the following sentence in setup() after swap.init().
 
 ```C++
 // Enable repeater mode
-panstamp.enableRepeater(4);
+swap.enableRepeater(4);
+```
 Where 4 is the amount of times that a packet can be repeated (maximum hop count). You can replace this value by any other value between 1 and 15.
 
 ## Example
 
-This is a very basic example of a SWAP repeater. Note that repeater has to be initialized after initializing the panstamp object:
+This is a very basic example of a SWAP repeater. Note that repeater has to be initialized after initializing the swap object:
 
+```C++
 #include "regtable.h"
 #include "panstamp.h"
 
