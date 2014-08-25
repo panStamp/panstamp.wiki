@@ -47,7 +47,7 @@ Once the above requirements met, you can start installing SWAPdmt as follows:
 In order to connect _SWAPdmt_ to the network, a [SWAP](Simple%20Wireless%20Abstract%20Protocol) wireless gateway must be available on the computer. At the moment of writing this document only panStick or a usb/serial panStamp can be used as SWAP interfaces. The SWAP modem communicates with the computer via serial port (a real serial port or a virtual one) so before pressing the “Connect” button you should check the serial settings.
 
 <p align="center">
-<img alt="SWAPdmt serial port settings" src="(http://www.panstamp.org/pictures/swapdmtgui_gateway_serial.png"/>
+<img alt="SWAPdmt serial port settings" src="(http://www.panstamp.org/pictures/swapdmtgui_gateway_serial.png"></img>
 </p>
 
 Once the serial port configured, you can connect _SWAPdmt_ to the wireless network by pressing _Gateway->Connect_.
