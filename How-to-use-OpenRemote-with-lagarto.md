@@ -55,13 +55,11 @@ Before creating a sensor object from OpenRemote Designer we need to define a com
 
 1- Annotate the endpoint id appearing on the first column from lagarto-swap's Network page. This id uniquely represents each endpoint in lagarto-swap.
 
-Endpoint id's from lagarto-swap
-
 <p align="center">
-<img src=http://www.panstamp.org/pictures/lagarto_swap_ids.png />
+<img src=http://www.panstamp.org/pictures/lagarto-swap_ids.png />
 </p>
 
-In the above example our Temperature0 endpoint has the id "10.12.0"
+In the above example our _Temperature0_ endpoint has the id "10.12.0"
 
 2- Create a new command from OpenRemote Designer and select “panStamp lagarto” from the protocol field.
 
