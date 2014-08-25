@@ -1,6 +1,6 @@
 * [Introduction](#introduccion)
 * [Repeaters](#repeaters)
-* [How to use](how-to-use)
+* [How to use](#how-to-use)
 * [Example](#example)
 
 ## Introduction
