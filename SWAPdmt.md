@@ -56,14 +56,17 @@ Once the serial port configured, you can connect _SWAPdmt_ to the wireless netwo
 
 _SWAPdmt_ can only be connected to a single SWAP network at the same time. This said, specific network parameter for the management tool can be configured from _Gateway->Network_. Frequency channel, network id, device address and security can be directly changed from this menu.
 
-
-![SWAPdmt gateway network settings](http://www.panstamp.org/pictures/swapdmtgui_gateway_network.png)
+<p align="center">
+<img alt="SWAPdmt serial port settings" src="http://www.panstamp.org/pictures/swapdmtgui_gateway_network.png"></img>
+</p>
 
 # Identify SWAP devices
 
 Once _SWAPdmt_ gets connected to the wireless network, the application continuously listens to any SWAP packet in the network. SWAPdmt sends queries in order to get the product code from the existing motes and checks these codes against the database of [device description files](Device-Definition-Files) (xml). This procedure lets _SWAPdmt_ automatically discover devices, identifying them and their respective I/O resources.
 
-![SWAPdmt gateway network settings](http://www.panstamp.org/pictures/swapdmtgui_main.png)
+<p align="center">
+<img alt="SWAPdmt serial port settings" src="http://www.panstamp.org/pictures/swapdmtgui_main.png"></img>
+</p>
 
 SWAPdmt basically consists in three panels:
 
@@ -85,7 +88,9 @@ _Devices->Network_ opens a configuration window that lets you configure the conf
 
 As a side note, SWAP devices, including serial gateways, can take any address from 1 to 255. 0 is reserved as broadcast address.
 
-![SWAPdmt gateway network settings](http://www.panstamp.org/pictures/swapdmtgui_device_network.png)
+<p align="center">
+<img alt="SWAPdmt serial port settings" src="http://www.panstamp.org/pictures/swapdmtgui_device_network.png"></img>
+</p>
 
 After pressing OK SWAPdmt checks the availability of the wireless device. If the device is supposed to be sleeping – mostly happening on battery-operated devices – the user will be asked to manually put the device into _SYNC_ mode. This action will awake the wireless mote from its sleeping state and will let the mote receive the necessary wireless commands before leaving the _SYNC_ state again.
 
@@ -95,4 +100,6 @@ The configuration procedure is quite straightforward. First click on Devices->Cu
 
 The magics behind this procedure resides in the existence of a XML definition file for each type of mote. Every XML file defines the position of each register within the device, bit length, data type and the way to filter the user input.
 
-![SWAPdmt gateway network settings](http://www.panstamp.org/pictures/swapdmtgui_chronos4.png)
+<p align="center">
+<img alt="SWAPdmt serial port settings" src="http://www.panstamp.org/pictures/swapdmtgui_chronos4.png"></img>
+</p>
