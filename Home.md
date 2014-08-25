@@ -20,7 +20,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Device Definition Files](Device-Definition-Files)
 * [How the SWAP firmware stack works](How-the-SWAP-stack-works)
 * [How to develop your own SWAP device using panStamps](How-to-develop-your-own-SWAP-device)
-* Make a wireless node work as repeater
+* [Make a wireless node work as repeater](Repeater-mode)
 * SWAPmaker: source code generation wizard for developers
 * Existing SWAP devices
 * Python SWAP library
