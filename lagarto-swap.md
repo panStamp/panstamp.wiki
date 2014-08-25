@@ -12,7 +12,7 @@ _Lagarto-SWAP_ is the server that talks to _panStamps_. This process relies on [
 
 # Configuration
 
-Lagarto-SWAP is entirely configured from the web interface. Default HTTP port is 8001 so in order to access the web interface we have to open the following URL:
+_Lagarto-SWAP_ is entirely configured from the web interface. Default HTTP port is 8001 so in order to access the web interface we have to open the following URL:
 
 ```
 http:\\ip_address:8001
@@ -23,7 +23,7 @@ http:\\ip_address:8001
 This page lets us define the location for the different configuration files and remote repositories. Debug level can be configured from this page as well. You can leave the default parameters.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.3.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_0.3.png"></img>
 </p>
 
 # Lagarto settings
