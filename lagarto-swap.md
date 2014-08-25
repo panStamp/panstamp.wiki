@@ -23,7 +23,7 @@ http:\\ip_address:8001
 This page lets us define the location for the different configuration files and remote repositories. Debug level can be configured from this page as well. You can leave the default parameters.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.3.png"></img>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_03.png"></img>
 </p>
 
 # Lagarto settings
@@ -35,7 +35,7 @@ Every lagarto process needs some configuration parameters to be edited from this
 * HTTP server port: unique for each lagarto process running in the same machine.Default value is 8001.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.4.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_04.png"/>
 </p>
 
 # Serial port settings
@@ -43,7 +43,7 @@ Every lagarto process needs some configuration parameters to be edited from this
 Serial port and speed of the SWAP modem connected to the Lagarto-SWAP computer. panStamps running the modem application use 38400 bps as the default serial speed.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.5.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_05.png"/>
 </p>
 
 # Wireless network settings
@@ -51,7 +51,7 @@ Serial port and speed of the SWAP modem connected to the Lagarto-SWAP computer. 
 Configuration of the wireless network settings.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.6.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_06.png"/>
 </p>
 
 # Control and monitoring page
@@ -59,5 +59,5 @@ Configuration of the wireless network settings.
 This web page provides a simple interface for viewing and controlling SWAP values. It also lets us configure some cosmetic parameters related to the values such as units, name and location of the endpoint.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_0.2.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto_swap_02.png"/>
 </p>
