@@ -27,8 +27,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [How to develop your own SWAP device using panStamps](How-to-develop-your-own-SWAP-device)
 * [Make a wireless node work as repeater](Repeater-mode)
 * [SWAP Device Management Tool](SWAPdmt)
-* SWAP-enabled Chronos watch
-* Lagarto: open automation platform for SWAP and other networks
+* [Lagarto: open automation platform](lagarto)
 * Lagarto-SWAP: connecting SWAP networks to the IP world
 * Lagarto-MAX: extended automation client with event manager
 * Lagarto on the RaspberryPI
