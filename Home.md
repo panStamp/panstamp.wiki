@@ -4,6 +4,8 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 ## Index
 
+### Hardware and programming
+
 * [Introduction](Introduction)
 * [Technical details](Technical-details)
   * [panStamp AVR](panStamp AVR.-Technical details)
@@ -15,6 +17,9 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
  * [Arduino API](Arduino-API)
  * [panStamp API](panStamp-API)
  * [SWAP API](SWAP-API)
+
+### SWAP protocol and applications
+
 * [Simple Wireless Abstract Protocol in detail](Simple Wireless Abstract Protocol)
 * [Standard SWAP registers](Standard-SWAP-registers)
 * [Device Definition Files](Device-Definition-Files)
