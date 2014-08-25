@@ -78,7 +78,7 @@ Lagarto processes provide a web interface for configuration and basic monitoring
 
 The HTTP port number is set from lagarto/Lagarto-Server/config/lagarto.xml. In the case of Lagarto-SWAP, the default HTTP port is 8001.
 
-# HTTP GET/POST interface
+# HTTP GET-POST interface
 
 SWAP values can be queried and controlled through Lagarto-SWAP using simple HTTP commands. Lagarto servers accept both GET and POST methods for retrieving and setting values. Depending on the syntax of the HTTP request, values returned will present one of the following formats:
 
