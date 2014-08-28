@@ -183,13 +183,13 @@ Now our new registers can be accessed using [getRegister](SWAP-API#getregister) 
 
 ```C++
 // Update ADC values and transmit SWAP status packet
-getRegister(REGI_ADCINPUTS)->getData();
+swap.getRegister(REGI_ADCINPUTS)->getData();
 
 // Set first PWM output level and transmit SWAP status packet
-getRegister(REGI_PWMOUTPUT0)->setData(85);
+swap.getRegister(REGI_PWMOUTPUT0)->setData(85);
 
 // Read second PWM register value and transmit SWAP status packet
-getRegister(REGI_PWMOUTPUT1)->getData();
+swap.getRegister(REGI_PWMOUTPUT1)->getData();
 ```
 
 ### Initialize the board
@@ -224,7 +224,7 @@ void setup()
   swap.init();
 
   // Transmit product code
-  getRegister(REGI_PRODUCTCODE)->getData();
+  swap.getRegister(REGI_PRODUCTCODE)->getData();
 }
 ```
 
@@ -250,7 +250,7 @@ void setup()
   swap.init();
 
   // Transmit product code
-  getRegister(REGI_PRODUCTCODE)->getData();
+  swap.getRegister(REGI_PRODUCTCODE)->getData();
 
   // Enter SYNC state
   swap.enterSystemState(SYSTATE_SYNC);
@@ -264,9 +264,9 @@ void setup()
     delay(400);
   }
   // Transmit periodic Tx interval
-  getRegister(REGI_TXINTERVAL)->getData();
+  swap.getRegister(REGI_TXINTERVAL)->getData();
   // Transmit power voltage
-  getRegister(REGI_VOLTSUPPLY)->getData();
+  swap.getRegister(REGI_VOLTSUPPLY)->getData();
   // Switch to Rx OFF state
   swap.enterSystemState(SYSTATE_RXOFF);
 }
@@ -287,7 +287,7 @@ Finally we have to write the necessary code in loop(). We'll usually write here 
 void loop()
 {
   // Transmit ADC data
-  getRegister(REGI_ADCINPUTS)->getData();
+  swap.getRegister(REGI_ADCINPUTS)->getData();
 
   // Wait 5 sec before sending ADC values again
   delay(5000);  // Here the board is awaken
@@ -305,7 +305,7 @@ If we want to put our panStamp in power-down mode we have to do the following:
 void loop()
 {
   // Transmit ADC data
-  getRegister(REGI_ADCINPUTS)->getData();
+  swap.getRegister(REGI_ADCINPUTS)->getData();
 
   // Sleep for the amount of seconds specified in "Tx interval register" (standard register with ID = 10)
   swap.goToSleep();  // Here the board is really sleeping
