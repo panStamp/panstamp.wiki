@@ -61,7 +61,7 @@ Following with the above example, let's suppose that we need to update the "temp
 void loop()
 {
   // Update _updtTempHum_ register and send SWAP status packet
-  getRegister(REGI_HUMIDTEMP)->getData();
+  swap.getRegister(REGI_HUMIDTEMP)->getData();
   
   // Sleep for 8 seconds
   panstamp.sleepSec(8);
