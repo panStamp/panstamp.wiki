@@ -97,7 +97,7 @@ None.
 ```C++
 void loop()
 {
-  getRegister(REGI_SENSOR)->getData();  // Update sensor data and transmit SWAP status
+  swap.getRegister(REGI_SENSOR)->getData();  // Update sensor data and transmit SWAP status
   swap.goToSleep();  // Sleep for swap.txInterval seconds
 }
 ```
@@ -206,7 +206,7 @@ REGISTER * getRegister(uint8_t regId)
 
 **Description**
 
-getRegister is an independent function (not belonging to any class) returning the register with the ID passed as argument.
+getRegister returns the register with the ID passed as argument.
 
 **Parameters**
 
@@ -218,7 +218,7 @@ getRegister is an independent function (not belonging to any class) returning th
 void loop()
 {
   // Update and transmit sensor data
-  getRegister(REGI_SENSOR)->getData();
+  swap.getRegister(REGI_SENSOR)->getData();
 
   // Sleep
   swap.goToSleep();
