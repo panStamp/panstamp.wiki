@@ -1,9 +1,25 @@
 # Introduction
 
-SWAP firmware loader (or RF loader as named in the source files) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending.
+SWAP firmware loader (or RF loader as named in the source files) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending. Thus, all the chapters below make reference to the NRG platform.
 
 # Flash architecture
 
 This bootloader sits on top of user flash and takes only 3.2 KB. I can co-exist with other serial bootloaders as [GDB](GDB-bootloader) or Texas Instrument's BSL.
 
 ![Bootloader - Flash architecture](http://www.panstamp.org/pictures/boot_flash_arch.png)
+
+# How it works
+
+The serial bootloader always brings the stack pointer to address 0x8000. In case the wireless loader is not installed then the user application will be automatically called. Otherwise, the wireless bootloader starts and checks a specific memory location in RAM (0x2BFF). This location contains a flag that tells the bootloader whether to start the wireless upgrade or to go to the user application. As you may guess, this flag is controlled by the user application so when it wants to start a wireless upgrade it turns on the flag and jumps to the SWAP loader. All this is already handled by the SWAP stack so when we want to do a wireless upgrade of any NRG node we have only to send a command to the device (switch SWAP state to UPGRADE mode (5)).
+
+Once in wireless upgrade mode (SWAP firmware loader running) the transfer mechanism works more or less like a FTP download; the device sequentially queries the [server](firmware-server) for a specific line from the HEX file until the end of the file is reached. This method has the advantage of giving the device full control over the transfer process so that, for example, when a line is not correctly received the device can ask the server again. Another particularity is that the device receives the HEX file almost in raw format so it can check the CRC field from every line for possible errors.
+
+# Potential problems
+
+The MCU has no place in flash or RAM to buffer the whole firmware image before flashing the user space. As result, the application is flashed "line by line" along the transfer process. This means that a power outage on either the device or the firmware [server](firmware-server) might abort the firmware upgrade before its completion. In this case, the device would stay in wireless upgrade so that the wireless upgrade could be later restarted as far as the device remains powered.
+
+Wireless upgrade is not a low-power mode so, mainly for battery-powered nodes, you should pay attention to the correct completion of the wireless firmware upgrade. Otherwise the node might remain in upgrade mode forever, until the battery runs out.
+
+# firmware-server
+
+The firmware server is a key part in the wireless upgrade process. It stores the new firmware image and splits it into lines, each of them is then passed to the device by means of a SWAP status packet (register ID 0x0B). In order to simplify the boot code in the wireless node, firmware servers must be configured with address 0x01. At the moment of writing this documentation only [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)) implements this feature.
