@@ -33,7 +33,7 @@ SWAPdmt can be run with or without parameters. If no parameter is passed as argu
 
 When passing arguments to the application, the config files will be updated with the new information. Running "python swapdmt.py --help" is the best way to check for possible arguments:
 
-...
+...C++
 
 python swapdmt.py --help
 usage: swapdmt.py [-h] [--port PORT] [--speed SPEED] [--channel CHANNEL]
