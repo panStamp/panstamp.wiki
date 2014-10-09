@@ -26,7 +26,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [How the SWAP firmware stack works](How-the-SWAP-stack-works)
 * [How to develop your own SWAP device using panStamps](How-to-develop-your-own-SWAP-device)
 * [Make a wireless node work as repeater](Repeater-mode)
-* [SWAP Device Management Tool](SWAPdmt)
+* [SWAP Device Management Tool](SWAPdmt-(GUI-version))
 * [Lagarto: open automation platform](lagarto)
 * [Lagarto-SWAP: connecting SWAP networks to the IP world](lagarto-swap)
 * [Lagarto-MAX: extended automation client with event manager](lagarto-max)
