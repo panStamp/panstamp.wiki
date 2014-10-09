@@ -232,4 +232,4 @@ Restart node with address _<addr>_
 
 Command: _node <addr> program_
 
-Put node with address _<addr>_ in wireless programming mode. This will make the node to query the contents of the HEX file previously defined with [hexfile](#hexfile). This command needs the remote device to have panStamp's [SWAP firmware loader](SWAP-firmware-loader) installed.
+Put node with address _<addr>_ in wireless programming mode. This will lead the node to query the contents of the HEX file previously defined with [hexfile](#hexfile). This command needs the remote device to have panStamp's [SWAP firmware loader](SWAP-firmware-loader) installed.
