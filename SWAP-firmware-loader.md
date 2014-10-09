@@ -22,7 +22,7 @@ Once in wireless upgrade mode (SWAP firmware loader running) the transfer mechan
 
 # Potential problems
 
-The MCU has no place in flash or RAM to buffer the whole firmware image before flashing the user space. As result, the application is flashed "line by line" along the transfer process. This means that a power outage on either the device or the firmware [server](#firmware-server) might abort the firmware upgrade before its completion. In this case, the device would stay in wireless upgrade so that the wireless upgrade could be later restarted as far as the device remains powered.
+The MCU has no place in flash or RAM to buffer the whole firmware image before flashing the user space. As result, the application is flashed "line by line" along the transfer process. This means that a power outage on either the device or the firmware [server](#firmware-server) might abort the firmware upgrade before its completion. In this case, the device would stay in wireless upgrade so that the process could be later restarted as far as the device remains powered.
 
 Wireless upgrade is not a low-power mode so, mainly for battery-powered nodes, you should pay attention to the correct completion of the wireless firmware upgrade. Otherwise the node might remain in upgrade mode forever, until the battery runs out.
 
