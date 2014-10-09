@@ -7,7 +7,7 @@
 * [Supported IC's](#supported-ics)
 * [Registers and values](#registers-and-values)
 * [Packet structure](#packet-structure)
- * [Network id](#Network-id)
+ * [Network id](#network-id)
  * [Function codes](#function-codes)
   * [Status packets](#status-packets)
   * [Query packets](#query-packets)
