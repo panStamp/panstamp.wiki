@@ -33,9 +33,8 @@ SWAPdmt can be run with or without parameters. If no parameter is passed as argu
 
 When passing arguments to the application, the config files will be updated with the new information. Running "python swapdmt.py --help" is the best way to check for possible arguments:
 
-...
+```
 python swapdmt.py --help
-
 usage: swapdmt.py [-h] [--port PORT] [--speed SPEED] [--channel CHANNEL]
                   [--netid NETID] [--address ADDRESS] [--security SECURITY]
 
@@ -47,13 +46,13 @@ optional arguments:
   --netid NETID        Network ID
   --address ADDRESS    SWAP address of modem
   --security SECURITY  Security flag
-...
+```
 
 Numeric parameters such as address, RF channel or Network ID can be passed either in decimal or hexadecimal format:
 
-...
+```
 python swapdmt.py --address 1 --netid 0x1234 --channel 0
-...
+```
 
 After calling SWAPdmt and once the SWAP server is initialized, you should see a ">>" prompt in the terminal. At this point you can enter any of the available interactive commands.
 
@@ -61,7 +60,7 @@ After calling SWAPdmt and once the SWAP server is initialized, you should see a 
 
 Interactive mode is the normal mode of operation of _SWAPdmt_. This means that the SWAP server is running and that the application has control over the SWAP modem. When in this mode, the user has access to the full set of interactive commands. Running "_help_" will show all the available commands.
 
-...
+```
 >>help
 SWAPdmt commands and syntax:
 
@@ -80,7 +79,7 @@ node <addr> reg <reg_id> [<new_reg_value>]   Print or set register value
 node <addr> details                          Print product details of node
 node <addr> restart                          Restart node (if it's not sleeping)
 node <addr> program                          Program node wirelessly with hex file
-...
+```
 
 ### help
 Print list of interactive commands and options.
