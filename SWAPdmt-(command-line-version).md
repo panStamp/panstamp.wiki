@@ -94,4 +94,7 @@ Display (_traffic on_) or hide (_traffic off_) wireless traffic (SWAP packets) g
 Define path to the HEX file containing new firmware for a wireless node
 
 ### list nodes
-Print list of nodes detected in the SWAP network. SWAPdmt needs the nodes to be restarted at least once. Once detected, all node information is saved so that the utility will be able to interact with the node without having to rediscover it on each session. Calling "_clear nodes_" will empty the current list.
+Print list of nodes previously detected in the SWAP network. SWAPdmt needs the nodes to be restarted at least once. Once detected, all node information is saved so that the utility will be able to interact with the node without having to rediscover it on each session. Calling "_clear nodes_" will empty the current list.
+
+### clear nodes
+Empty list of discovered nodes. This is sometimes useful when you need to rediscover a node having the address of an old node.
