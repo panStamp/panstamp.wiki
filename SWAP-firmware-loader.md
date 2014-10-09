@@ -1,8 +1,8 @@
-* [Introduction](Introduction)
-* [Flash architecture](flash-architecture)
-* [How it works](how-it-works)
-* [Potential problems](potential-problems)
-* [Firmware server](firmware-server)
+* [Introduction](#introduction)
+* [Flash architecture](#flash-architecture)
+* [How it works](#how-it-works)
+* [Potential problems](#potential-problems)
+* [Firmware server](#firmware-server)
 
 # Introduction
 
