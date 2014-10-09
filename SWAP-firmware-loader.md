@@ -1,3 +1,9 @@
+* [Introduction](Introduction)
+* [Flash architecture](flash-architecture)
+* [How it works](how-it-works)
+* [Potential problems](potential-problems)
+* [Firmware server](firmware-server)
+
 # Introduction
 
 SWAP firmware loader (or RF loader as named in the source files) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending. Thus, all the chapters below make reference to the NRG platform.
@@ -20,6 +26,6 @@ The MCU has no place in flash or RAM to buffer the whole firmware image before f
 
 Wireless upgrade is not a low-power mode so, mainly for battery-powered nodes, you should pay attention to the correct completion of the wireless firmware upgrade. Otherwise the node might remain in upgrade mode forever, until the battery runs out.
 
-# firmware-server
+# Firmware server
 
 The firmware server is a key part in the wireless upgrade process. It stores the new firmware image and splits it into lines, each of them is then passed to the device by means of a SWAP status packet (register ID 0x0B). In order to simplify the boot code in the wireless node, firmware servers must be configured with address 0x01. At the moment of writing this documentation only [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)) implements this feature.
