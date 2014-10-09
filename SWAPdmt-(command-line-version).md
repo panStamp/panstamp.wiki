@@ -87,14 +87,93 @@ Print list of interactive commands and options.
 ### quit
 Quit application.
 
-### traffic
+### traffic <on|off>
 Display (_traffic on_) or hide (_traffic off_) wireless traffic (SWAP packets) getting to the modem and leaving the modem.
 
-### hexfile
+### hexfile <path to hex file>
 Define path to the HEX file containing new firmware for a wireless node
 
 ### list nodes
 Print list of nodes previously detected in the SWAP network. SWAPdmt needs the nodes to be restarted at least once. Once detected, all node information is saved so that the utility will be able to interact with the node without having to rediscover it on each session. Calling "_clear nodes_" will empty the current list.
 
 ### clear nodes
-Empty list of discovered nodes. This is sometimes useful when you need to rediscover a node having the address of an old node.
+Empty list of discovered nodes. This is sometimes useful when you need to rediscover a node having the address of an old node or when you want to start working with a new SWAP network.
+
+### node <addr> channel [<new_channel>]
+
+Print current or set new RF channel for node, where _<addr>_ is the current address of the node and _<new_channel>_ is the new channel number. If the channel number is omitted then the current channel of the node will be showed from the terminal. SWAPdmt and node need to share the same RF channel in order to communicate between them.
+
+### node <addr> netid [<new_netid>]
+
+Print current or set new [SWAP Network ID](Simple-Wireless-Abstract-Protocol#network-id) for node, where _<addr>_ is the current address of the node and _<new_netid>_ is the new network id. If the new ID is omitted then the current Network ID of the node will be showed from the terminal. SWAPdmt and node need to share the same Network ID in order to communicate between them.
+
+### node <addr> address [<new_addr>]
+
+Print current or set new [device address](Simple-Wireless-Abstract-Protocol#device-address) for node, where _<addr>_ is the current address of the node and _<new_addr>_ is the new address. If the new address is omitted then the current node address will be showed from the terminal.
+
+### node <addr> txinterval [<new_interval>]
+
+Print current or set new [transmission interval](Standard-SWAP-registers#periodic-tx-interval) for node, where _<addr>_ is the current address of the node and _<new_interval>_ is the new transmission interval. If the new ID is omitted then the current Tx Interval of the node will be showed from the terminal.
+
+### node <addr> reg <reg_id> [<new_reg_value>]
+
+If _<new_reg_value>_ is omitted, print value of register with ID passed as argument (reg_id). Ex: print value of register 0x0C from node 0x26:
+
+```
+>>node 0x26 reg 0x0C
+Current register value is 0 (0x0)
+```
+
+if _<new_reg_value>_ is specified then set new register value. Ex: set register 0x0C from node 0x26 to 37:
+
+```
+>>node 0x26 reg 0x0C 37
+Got confirmation from node. New register value is 37
+```
+
+### node <addr> details
+Print details about node with address passed as argument (_<addr>_). Example:
+
+```
+>>node 0x26 details
+SWAP address : 0x26
+Developer : panStamp
+Product name : Binary/PWM output module
+Regular registers :
+Register ID : 0xb
+Register name : Binary outputs
+Register value : 0x00
+  Endpoint name : Binary_0_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_1_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_2_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_3_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_4_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_5_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_6_38
+  Endpoint value : 0x00
+  Endpoint name : Binary_7_38
+  Endpoint value : 0x00
+Register ID : 0xc
+Register name : PWM outputs
+Register value : 0x00000025
+  Endpoint name : PWM_output_0_38
+  Endpoint value : 0x25
+  Endpoint name : PWM_output_1_38
+  Endpoint value : 0x00
+  Endpoint name : PWM_output_2_38
+  Endpoint value : 0x00
+  Endpoint name : PWM_output_3_38
+  Endpoint value : 0x00
+```
+
+### node <addr> restart
+Restart node with address _<addr>_
+
+### node <addr> program
+Put node with address _<addr>_ in wireless programming mode. This will make the node to query the contents of the HEX file previously defined with [hexfile](#hexfile). This command needs the remote device to have panStamp's [SWAP firmware loader](SWAP-firmware-loader) installed.
