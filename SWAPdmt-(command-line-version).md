@@ -33,9 +33,9 @@ SWAPdmt can be run with or without parameters. If no parameter is passed as argu
 
 When passing arguments to the application, the config files will be updated with the new information. Running "python swapdmt.py --help" is the best way to check for possible arguments:
 
-...C++
-
+...
 python swapdmt.py --help
+
 usage: swapdmt.py [-h] [--port PORT] [--speed SPEED] [--channel CHANNEL]
                   [--netid NETID] [--address ADDRESS] [--security SECURITY]
 
@@ -47,7 +47,6 @@ optional arguments:
   --netid NETID        Network ID
   --address ADDRESS    SWAP address of modem
   --security SECURITY  Security flag
-
 ...
 
 Numeric parameters such as address, RF channel or Network ID can be passed either in decimal or hexadecimal format:
