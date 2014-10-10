@@ -23,7 +23,7 @@ SWAP firmware loader (or RF loader as named in the [source files](https://github
 
 In order to build HEX files compatible with the wireless bootloader you need to turn on this option from "Tools->Wireless bootloader" and then compile from "Sketch->Verify/Compile" or with Ctrl+R. Arduino will store the hex file in a temporary directory. Enable compilation verbose from "File->Preferences" before compiling to show the location of the binary files in your computer.
 
-![Arduino wireless bootloader menu](http:www.panstamp.org/pictures/arduino_wirelessboot_option.png)
+![Arduino wireless bootloader menu](http://www.panstamp.org/pictures/arduino_wirelessboot_option.png)
 
 # Usage
 
