@@ -34,7 +34,7 @@ OK you are now "into" the MCU so you can query the value contained at any addres
 0x1800:    0xffffffff
 ```
 
-Here we queried about the contents of address 0x1800, which is the start of the Info D region, one of four "pseudo EEPROM" spaces provided by the CC430 MCU. [This page](panStamp_NRG#Memory_Organization) shows how the memory of the CC430F5137 MCU is organized.
+Here we queried about the contents of address 0x1800, which is the start of the Info D region, one of four "pseudo EEPROM" spaces provided by the CC430 MCU. [This page](panStamp%20NRG.-Technical%20details#memory-organization) shows how the memory of the CC430F5137 MCU is organized.
 
 On the other hand, we can also list the contents of a group of addresses. Below /10h means that we want 10 values, starting from 0x1800 to be displayed in 16-bit format:
 
