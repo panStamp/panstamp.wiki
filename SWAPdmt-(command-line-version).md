@@ -80,7 +80,7 @@ After calling SWAPdmt and once the SWAP server is initialized, you should see a 
 Interactive mode is the normal mode of operation of _SWAPdmt_. This means that the SWAP server is running and that the application has control over the SWAP modem. When in this mode, the user has access to the full set of interactive commands. Running "_help_" will show all the available commands.
 
 ```
->>help
+>> help
 SWAPdmt commands and syntax:
 
 help                         Print help
@@ -167,14 +167,14 @@ Command: _node <addr> reg <reg_id> [<new_reg_value>]_
 If _<new_reg_value>_ is omitted, print value of register with ID passed as argument (reg_id). Ex: print value of register 0x0C from node 0x26:
 
 ```
->>node 0x26 reg 0x0C
+>> node 0x26 reg 0x0C
 Current register value is 0 (0x0)
 ```
 
 if _<new_reg_value>_ is specified then set new register value. Ex: set register 0x0C from node 0x26 to 37:
 
 ```
->>node 0x26 reg 0x0C 37
+>> node 0x26 reg 0x0C 37
 Got confirmation from node. New register value is 37
 ```
 
@@ -185,7 +185,7 @@ Command: _node <addr> details_
 Print details about node with address passed as argument (_<addr>_). Example:
 
 ```
->>node 0x26 details
+>> node 0x26 details
 SWAP address : 0x26
 Developer : panStamp
 Product name : Binary/PWM output module
