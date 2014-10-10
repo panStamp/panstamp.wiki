@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Installation](#installation)
+* [Building compatible images from Arduino](building-compatible-images-from-Arduino)
 * [Usage](#usage)
 * [Flash architecture](#flash-architecture)
 * [How it works](#how-it-works)
@@ -18,9 +19,13 @@ SWAP firmware loader (or RF loader as named in the [source files](https://github
 * Run "make" for compiling
 * Run "make gdb-flash" to install the bootloader into your panStamp
 
+# Building compatible images from Arduino
+
+In order to build HEX files compatible with the wireless bootloader you need to turn on this option from "Tools->Wireless bootloader" and then compile from "Sketch->Verify/Compile" or with Ctrl+R. Arduino will store the hex file in a temporary directory. Enable compilation verbose from "File->Preferences" before compiling to show the location of the binary files in your computer.
+
 # Usage
 
-Run SWAPdmt-cmd
+Run [SWAPdmt-cmd](SWAPdmt-(command-line-version))
 
 ```
 python swapdmt.py
