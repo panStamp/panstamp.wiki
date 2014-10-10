@@ -45,6 +45,8 @@ Now put the panStamp in programming mode. For a node with address 0x12 we would 
 
 In case your device is sleeping you will have to restart it right after running the above command. After this, the panStamp will enter in upgrade mode and will start downloading the binary information from SWAPdmt.
 
+[Link to demonstration video](http://youtu.be/zI-MB_Hyzg4)
+
 # Flash architecture
 
 This bootloader sits on top of user flash and takes only 3.2 KB. I can co-exist with other serial bootloaders as [GDB](Micro-GDB-server-for-panStamp-NRG) or Texas Instrument's BSL.
