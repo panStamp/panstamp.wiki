@@ -196,7 +196,7 @@ Response ->
 
 Before installing Lagarto you need to install pyserial, [ZeroMQ](http://www.zeromq.org) with the [Python bindings](http://zeromq.org/bindings:python) and [Barrel](https://pypi.python.org/pypi/barrel/0.1.3).
 
-1- Download [pyserial](http://pyserial.sourceforge.net/) and install it by running this command:
+Download [pyserial](http://pyserial.sourceforge.net/) and install it by running this command:
 
 ```
 # python setup.py install
