@@ -47,7 +47,7 @@ In case your device is sleeping you will have to restart it right after running 
 
 # Flash architecture
 
-This bootloader sits on top of user flash and takes only 3.2 KB. I can co-exist with other serial bootloaders as [GDB](GDB-bootloader) or Texas Instrument's BSL.
+This bootloader sits on top of user flash and takes only 3.2 KB. I can co-exist with other serial bootloaders as [GDB](Micro-GDB-server-for-panStamp-NRG) or Texas Instrument's BSL.
 
 ![Bootloader - Flash architecture](http://www.panstamp.org/pictures/boot_flash_arch.png)
 
