@@ -1,4 +1,6 @@
 * [Introduction](#introduction)
+* [Installation](#installation)
+* [Usage](#usage)
 * [Flash architecture](#flash-architecture)
 * [How it works](#how-it-works)
 * [Potential problems](#potential-problems)
@@ -7,6 +9,36 @@
 # Introduction
 
 SWAP firmware loader (or RF loader as named in the [source files](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/hardware/panstamp/msp430/bootloaders/rf)) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending. Thus, all the chapters below make reference to the NRG platform.
+
+# Installation
+
+* Plug your panStamp onto a panStick and connect it to a USB port
+* Enter arduino/hardware/panstamp/msp430/bootloaders/rf and open Makefile
+* In Makefile edit "SERPORT" and "TOOLCHAIN" according to the serial port where your panStamp is connected
+* Run "make" for compiling
+* Run "make gdb-flash" to install the bootloader into your panStamp
+
+# Usage
+
+Run SWAPdmt-cmd
+
+```
+python swapdmt.py
+```
+
+After starting the SWAPdmt session enter the path to the firmware image (HEX file)
+
+```
+>> hexfile path_to/myhexfile.hex
+```
+
+Now put the panStamp in programming mode. For a node with address 0x12 we would run the following command from SWAPdmt:
+
+```
+>> node 0x12 program
+```
+
+In case your device is sleeping you will have to restart it right after running the above command. After this, the panStamp will enter in upgrade mode and will start downloading the binary information from SWAPdmt.
 
 # Flash architecture
 
