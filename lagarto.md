@@ -211,7 +211,7 @@ To install ZeroMQ just download the necessary package from [here](http://zeromq.
 
 Now, if you want to run [Lagarto-SWAP](lagarto-swap), you need to install [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap). At the moment of writing this tutorial there was no setup script do you will have to do the followng:
 
-1. Download our [Python toolbox](http://www.panstamp.org/downloads/panStamp_apps.zip) for panStamp and SWAP.
+1. Download our [Python toolbox](http://www.panstamp.org/downloads/panstamp_python_2.2.zip) for panStamp and SWAP.
 1. Enter the pyswap directory and install the package using this command:
 
 ```
