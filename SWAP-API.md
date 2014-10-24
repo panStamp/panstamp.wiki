@@ -234,4 +234,16 @@ void setAesPassword(unsigned char* password)
 
 **Description**
 
-Set AES 128-bit key for the next encryptions and decryptions. **Only** available for the [panStamp%20NRG.-Technical%20details](NRG platform).
+Set AES 128-bit key for the next encryptions and decryptions. **Only** available for the [NRG platform](panStamp%20NRG.-Technical%20details). Once the AES key is entered, all SWAP packets are encrypted before transmission and decrypted after reception.
+
+**Parameters**
+
+**password** : Pointer to a 16-byte array containing the AES key
+
+**Example**
+
+```C++
+  // AES-128 encryption (for NRG only)
+  byte aesKey[] = {0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F};  
+  swap.setAesPassword(aesKey);
+```
