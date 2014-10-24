@@ -11,6 +11,7 @@ This API relies on the **swap** object, automatically instantiated from the SWAP
 * [attachInterrupt](#attachinterrupt)
 * [enableRepeater](#enablerepeater)
 * [getRegister](#getregister)
+* [setAesPassword](#setaespassword)
 
 You will notice that the SWAP class does not provide any method to transmit or receive SWAP packets. This is in fact [REGISTER class](REGISTER-class)' "honor". 
 
@@ -224,3 +225,13 @@ void loop()
   swap.goToSleep();
 }
 ```
+***
+## setAesPassword
+
+```C++
+void setAesPassword(unsigned char* password)
+```
+
+**Description**
+
+Set AES 128-bit key for the next encryptions and decryptions. **Only** available for the [panStamp%20NRG.-Technical%20details](NRG platform).
