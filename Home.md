@@ -35,6 +35,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Lagarto on the RaspberryPI](Lagarto-on-the-RaspberryPI)
 
 ## Links
+* [Download section](Downloads#python-applications)
 * [Commercial websites](http://www.panstamp.com/)
 * [Forums](http://www.panstamp.org/forum)
 * [panStamp web store](http://store.panstamp.com)
