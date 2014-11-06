@@ -32,7 +32,7 @@ Before installing _SWAPdmt_, you should check that your computer meets the follo
 
 Once the above requirements met, you can start installing SWAPdmt as follows:
 
-1- Download the latest version of our [Python tools](http://www.panstamp.org/downloads/panstamp_python_2.2.zip). You will find there all the necessary to install [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap) and _SWAPdmt_.
+1- Download the latest version of our [Python tools](Downloads#python-applications). You will find there all the necessary to install [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap) and _SWAPdmt_.
 
 2- Enter the pyswap directory and install the package with this command
 
