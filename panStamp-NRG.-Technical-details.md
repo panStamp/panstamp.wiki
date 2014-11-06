@@ -22,7 +22,7 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 * Voltage range: from 2VDC to 3.6VDC
 * Rx current: 18 mA max
 * Tx current: 36 mA max
-* Sleep current: 0.5 uA
+* Sleep current: 1-2 uA
 * Maximum Tx power: +12 dBm
 * RF bands: 868/905/915/918 MHz ISM bands
 * Communication length: 200m in open spaces at 0dBm with pigtail antenna
