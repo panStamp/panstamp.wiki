@@ -1,7 +1,13 @@
-# Patch and files for Arduino
+## Patch and files for Arduino
 
-Download of zip file containing sample sketches and a patch for the Arduino 1.5 IDE. The patch will install all the necessary core files and libraries to make _panStamp AVR_ and _panStamp NRG_ compatible with this popular programming environment.
+Download of zip file containing sample sketches and a patch for Arduino 1.5 IDE. The patch will install all the necessary core files and libraries to make _panStamp AVR_ and _panStamp NRG_ compatible with this popular programming environment.
 
 [Link to the zip file](http://www.panstamp.org/downloads/panstamp_arduino-1.5_0.6.zip)
 
 [Link to the install guide](First%20steps)
+
+## Python applications
+
+Download of Python module (pyswap) and applications to manage SWAP networks and automate processes wirelessly.
+
+[Link to the zip file](http://www.panstamp.org/downloads/panstamp_python_2.2.zip)
