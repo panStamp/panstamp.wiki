@@ -36,7 +36,7 @@ Users of panStamp's old library for Arduino 1.0.x will notice some changes in th
 
 1- The _panstamp_ object now has access to all the low-level functions and disassociates itself from the SWAP protocol. "basicradio" is the perfect sample sketch to discover how to use this object to do simple RF communications using your own packet format and protocol.
 
-2- There is no need to include "panstamp.h" in your project or even call panstamp.init(). In case you want to set a different carrier frequency, open hardware/panstamp/arch/cores/panstamp/panstamp.h and change DEFAULT_CARRIER_FREQ accordingly. At the moment of writing this tutorial the following frequency values are available: CFREQ_868, CFREQ_915, CFREQ_433, CFREQ_918.
+2- As of panstamp API version 2.0 (old API documented [here](https://code.google.com/p/panstamp/)) sketches must not call panstamp.init(). In case you want to set a different carrier frequency, open hardware/panstamp/arch/cores/panstamp/panstamp.h and change DEFAULT_CARRIER_FREQ accordingly. At the moment of writing this tutorial the following frequency values are available: CFREQ_868, CFREQ_915, CFREQ_433, CFREQ_918.
 
 3- SWAP is now implemented as a separate library. You can load it by including "swap.h" in your project. This will automatically create an object called swap, which owns all the SWAP-related functionality.
 
