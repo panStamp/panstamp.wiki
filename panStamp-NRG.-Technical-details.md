@@ -34,7 +34,7 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 * Footprint for SMA edge connector
 * Programmable via SBW, serial GDB and wirelessly (SWAP)
 
-![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts.png)
+![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts.jpg)
 
 ## Pin mapping
 ![panStamp NRG parts](http://www.panstamp.org/pictures/nrg_pinout.png)
