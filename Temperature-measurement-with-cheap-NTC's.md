@@ -1,3 +1,8 @@
+[Thermistors](#thermistors)
+[Wiring](#thermistors)
+[Sample code](#sample-code)
+[SWAP packets](#swap-packets)
+
 # Thermistors
 
 [Thermistors]((http://en.wikipedia.org/wiki/Thermistor)) provide a simple and inexpensive way to measure temperatures. They are resistors whose resistance change significantly with temperature. Compared with other solutions like the [TP36](http://www.analog.com/en/mems-sensors/digital-temperature-sensors/tmp36/products/product.html) or [LM35](http://www.ti.com/product/lm35) IC's, thermistors are cheaper and more accurate. They can work at any voltage, they are very robust and can be simply powered from an output pin.
@@ -26,7 +31,7 @@ We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample a
 #define NTC_PIN               A1
 ```
 
-The code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/libraries/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
+This code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/libraries/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
 
 # SWAP packets
 
