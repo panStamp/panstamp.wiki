@@ -36,7 +36,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 ## Sample SWAP-compatible applications
 * [Temperature measurement with cheap NTC's](Temperature-measurement-with-cheap-NTC's)
-* [Temperature and humidity measurement with SI7021 I2C sensor(Temperature-and-humidity-measurement-with-SI7021-I2C-sensor)
+* [Temperature and humidity measurement with SI7021 I2C sensor](Temperature-and-humidity-measurement-with-SI7021-I2C-sensor)
 
 ## Links
 * [Download section](Downloads#python-applications)
