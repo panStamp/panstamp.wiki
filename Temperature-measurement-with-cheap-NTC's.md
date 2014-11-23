@@ -1,5 +1,6 @@
 * [Thermistors](#thermistors)
 * [Wiring](#thermistors)
+* [Power](power)
 * [Sample code](#sample-code)
 * [SWAP packets](#swap-packets)
 
