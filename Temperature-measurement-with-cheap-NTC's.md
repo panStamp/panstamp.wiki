@@ -20,6 +20,12 @@ The simplest thermistors circuit consists of a thermistor and a series resistor.
 
 ![panStamp NRG with on-board NTC](http://www.panstamp.org/pictures/panStamp_NRG_ntc_00.jpg)
 
+# Power
+
+Our NTC circuit can be powered from any voltage so sensor and panStamp can share the same source of power. This lets us power the NTC from an output pin for example and, as result, we can power the whole wireless module from a simple 3V battery. This makes this wireless temperature sensor really simple, cheap and low-power. Current consumption is under 2 uAmps during sleep mode and around 30 mAmps when measuring and transmitting.
+
+![panStamp NRG powered from CR2032 battery](http://www.panstamp.org/pictures/panstamp_nrg_03_s.jpg)
+
 # Sample code
 
 We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [ntc](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/sketches/ntc) for the pinout shown in the above picture. If you use any other I/O pins from your module then you will have to change the code accordingly in ntc.ino.
@@ -37,8 +43,6 @@ This code is quite simple. It relies on our [thermistor library](https://github.
 
 SWAP status packets transmitted by this application are very simple. Data payload simply consists of two bytes. [temp.xml](https://github.com/panStamp/panstamp/blob/master/devices/panStamp/temp.xml) is the device definition file used for this application. In order to transform this 2-byte number into a readable temperature you have to apply the formulas defined in the units section of this XML file:
 
-Celsius degrees: _Temperature (ºC) = data x 0.1 - 50_
-
-Fahrenheit degrees: _Temperature (ºF) = data x 0.18 - 58_
-
-Kelvin degrees: _Temperature (ºK) = data x 0.1 + 223.15_
+* Celsius degrees: _Temperature (ºC) = data x 0.1 - 50_
+* Fahrenheit degrees: _Temperature (ºF) = data x 0.18 - 58_
+* Kelvin degrees: _Temperature (ºK) = data x 0.1 + 223.15_
