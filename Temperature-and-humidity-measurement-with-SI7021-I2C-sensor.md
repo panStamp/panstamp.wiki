@@ -14,11 +14,9 @@ This sensor is pin and software compatible with [HTU21D](http://www.meas-spec.co
 
 [panStamp NRG](panStamp%20NRG.-Technical%20details) provides a footprint for the SI7021 sensor and a decoupling capacitor.
 
-![panStamp NRG with on-board SI7021](http://www.panstamp.org/pictures/panStamp_NRG_nsi7021_00.jpg)
+![panStamp NRG with on-board SI7021](http://www.panstamp.org/pictures/panStamp_NRG_si7021_00.jpg)
 
 In case you want to integrate the sensor with a [panStamp AVR](panStamp%20AVR.-Technical%20details) or you don't feel comfortable with SMD soldering, [Sparkfun's HTU21D](https://www.sparkfun.com/products/12064) breakout board can be used instead.
-
-![panStamp NRG with on-board NTC](http://www.panstamp.org/pictures/panStamp_NRG_ntc_00.jpg)
 
 # Power
 
