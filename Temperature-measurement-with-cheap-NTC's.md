@@ -19,7 +19,7 @@ The simplest thermistors circuit consists of a thermistor and a series resistor.
 
 [panStamp NRG](panStamp%20NRG.-Technical%20details) includes SM0603 footprints for a NTC circuit on the bottom side. In case you are using a [panStamp AVR](panStamp%20AVR.-Technical%20details) or you don't feel comfortable with SMD soldering, external through-hole components can be used instead.
 
-![panStamp NRG with on-board NTC](http://www.panstamp.org/pictures/panStamp_NRG_ntc_00.jpg)
+![panStamp NRG with on-board NTC](http://www.panstamp.org/pictures/panStamp_NRG_ntc_00_s.jpg)
 
 # Power
 
