@@ -37,11 +37,8 @@ This code is quite simple. It relies on our [thermistor library](https://github.
 
 SWAP status packets transmitted by this application are very simple. Data payload simply consists of two bytes. [temp.xml](https://github.com/panStamp/panstamp/blob/master/devices/panStamp/temp.xml) is the device definition file used for this application. In order to transform this 2-byte number into a readable temperature you have to apply the formulas defined in the units section of this XML file:
 
-Celsius degrees:
-_Temperature (ºC) = data x 0.1 - 50_
+Celsius degrees: _Temperature (ºC) = data x 0.1 - 50_
 
-Fahrenheit degrees:
-_Temperature (ºF) = data x 0.18 - 58_
+Fahrenheit degrees: _Temperature (ºF) = data x 0.18 - 58_
 
-Kelvin degrees:
-_Temperature (ºK) = data x 0.1 + 223.15_
+Kelvin degrees: _Temperature (ºK) = data x 0.1 + 223.15_
