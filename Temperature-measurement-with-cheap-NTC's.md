@@ -1,7 +1,7 @@
-[Thermistors](#thermistors)
-[Wiring](#thermistors)
-[Sample code](#sample-code)
-[SWAP packets](#swap-packets)
+* [Thermistors](#thermistors)
+* [Wiring](#thermistors)
+* [Sample code](#sample-code)
+* [SWAP packets](#swap-packets)
 
 # Thermistors
 
