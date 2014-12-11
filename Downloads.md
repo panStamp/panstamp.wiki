@@ -2,7 +2,7 @@
 
 Download of zip file containing sample sketches and a patch for Arduino 1.5 IDE. The patch will install all the necessary core files and libraries to make _panStamp AVR_ and _panStamp NRG_ compatible with this popular programming environment.
 
-[Link to the zip file](http://www.panstamp.org/downloads/panstamp_arduino-1.5_0.13.zip) - Current version: 0.13 (5-Dec 2014)
+[Link to the zip file](http://www.panstamp.org/downloads/panstamp_arduino-1.5_0.14.zip) - Current version: 0.14 (11-Dec 2014)
 
 [Link to the install guide](First%20steps)
 
