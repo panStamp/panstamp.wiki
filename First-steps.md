@@ -12,7 +12,7 @@ These are some important steps to follow before you start using your panStamps:
 
 3- Uncompress the zip file and move the "arduino-1.5_patch" folder to the directory where Arduino-1.5 is installed. Then navigate to _arduino-1.5.XX/arduino-1.5_patch/_ from a terminal (console) and run install.sh or install.bat, depending whether your OS is Linux/MacOS or Windows. Your Arduino IDE is now _panStamp-enabled_.
 
-4- Depending on your model of panStamp (AVR or NRG), you have to select the correct board from Tools->Boards. Then open any of the sample sketches and program your module. Each sketch is designed to provide different functionality. Some of them use the SWAP protocol and other don't. Before starting a new development, try to identify which of the available sample sketches better fits your project and try to understand the code. This wiki will try to help you along this process but you can also read our [forums](http://forum.panstamp.com) and post your questions to them.
+4- Depending on your model of panStamp (AVR or NRG), you have to select the correct board from Tools->Boards. Then open any of the sample sketches and program your module. Each sketch is designed to provide different functionality. Some of them use the SWAP protocol and other don't. Before starting a new development, try to identify which of the available sample sketches better fits your project and try to understand the code. This wiki will try to help you along this process but you can also read our [forums](http://www.panstamp.org/forum) and post your questions to them.
 
 ## Differences between Arduino and panStamp boards
 
