@@ -41,6 +41,8 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 
 One of the great things about the CC430 processor is that digital functions (green lines) can be moved to any P1 or P2 pin. Green text shows the default position of these functions.
 
+All GND pins are internally connected to ground (0 V).
+
 ## Memory Organization
 The following table shows how the memory of the CC430F5137 MCU is distributed:
 
