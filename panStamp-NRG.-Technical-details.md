@@ -43,6 +43,8 @@ One of the great things about the CC430 processor is that digital functions (gre
 
 All GND pins are internally connected to ground (0 V).
 
+Due to the use of A0 as a switch to start the GDB bootloader, this pin should not be used to measure analog signals or to detect low levels close to 0V. Under this situation, rebooting the module would make it enter in bootloading mode. Next versions of panStamp NRG will use a different booting strategy so this pin will be totally released for user application.
+
 ## Memory Organization
 The following table shows how the memory of the CC430F5137 MCU is distributed:
 
