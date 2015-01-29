@@ -21,12 +21,15 @@ Important note : this install script does not install wxPython. If you want to u
 1. Download the zip file containing the Python applications from the [download section](Downloads#python-applications).
 
 2. Unzip the compressed file and enter the "python" directory from a terminal
+
 """
 unzip panstamp_python_version.zip
 """
 
 3. Once in "python", run the bash script "debian-install.sh" as superuser
+
 """
 sudo sh debian-install.sh
 """
+
 This process usually takes some minutes on most computers and around ten minutes on a Raspberry PI. This will install all the necessary packages, including ZeroMQ, python-dev, python-setuptools and the rest of Python modules and bindings.
