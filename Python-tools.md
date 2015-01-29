@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Installation on Debian-like distros](#installation-on-debian-like-distros)
+* [Installation on other platforms](installation-on-other-platforms)
 
 # Introduction
 
@@ -33,3 +34,7 @@ sudo sh debian-install.sh
 ```
 
 This process usually takes some minutes on most computers and around ten minutes on a Raspberry PI. This will install all the necessary packages, including [ZeroMQ](http://zeromq.org/), python-dev, python-setuptools and the rest of Python modules and bindings.
+
+# Installation on other platforms
+
+Read [README.txt](https://github.com/panStamp/panstamp/tree/master/python) to see how to install the Python applications and modules manually.
