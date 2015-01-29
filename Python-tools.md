@@ -1,5 +1,5 @@
 * [Introduction](#introduction)
-* [Installation on Debian-like distros](#installation-on-Debian-like-distros)
+* [Installation on Debian-like distros](#installation-on-debian-like-distros)
 
 # Introduction
 
@@ -12,7 +12,7 @@ This package consists of the following Python modules and applications:
 * [swapdmt-cmd](SWAPdmt-(command-line-version)) - command-line version of our SWAP Device Management Tool
 * [lagarto](lagarto) - Lagarto open automation software
 
-# Installation on Debian like distros
+# Installation on Debian-like distros
 
 Starting from version 2.4, the Python tools are provided with an install script for Debian-like distributions (Debian, Ubuntu, Raspbian, ...). This script can be used on any Linux OS with support for "apt-get" installations and can be easily ported to other Linux OS's by changing "apt-get" and the package names by the corresponding calls for the specific distribution. The script also relies on Python setuptools (easy_install) for the installation of all the Python modules.
 
