@@ -21,7 +21,7 @@ _Lagarto-MAX_, due to its nature, is one of those components that will be contin
 * Transmission of commands to any lagarto server on the same IP network (LAN or Internet)
 * Common web control/monitoring interface for all lagarto endpoints
 * Event manager entirely programmable from the Web interface
-* Automatic upload of values to different cloud data services (Pachube, ThingSpeak?, ...)
+* Automatic upload of values to different cloud data services (Xively, ThinkSpeak, Open sense, GroveStreams, Twitter)
 * Simple thread-independent interface for running user Python scripts.
 * Python API for managing values such as "get_value" or "set_value".
 * Local database (SQLite) storage of values.
@@ -29,7 +29,7 @@ _Lagarto-MAX_, due to its nature, is one of those components that will be contin
 
 # Configuration
 
-Lagarto-MAX is entirely configured from the web interface. Default HTTP port is 8002 so in order to access the web interface we have to open the following URL:
+Lagarto-MAX is almost entirely configured from the web interface. Default HTTP port is 8002 so in order to access the web interface we have to open the following URL:
 
 ```
 http:\\ip_address:8002
