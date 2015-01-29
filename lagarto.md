@@ -4,11 +4,11 @@
 
 * [Introduction](#introduction)
 * [Architecture](#architecture)
+* [Available lagarto processes](#available-lagarto-processes)
 * [Protocol](#protocol)
 * [Web interface](#web-interface)
 * [HTTP GET/POST interface](#http-get-post-interface)
 * [Installation](#installation)
-* [Available lagarto processes](#available-lagarto-processes)
 * [Screenshots](#screenshots)
 * [Supported web browsers](supported-web-browsers)
 
@@ -32,6 +32,11 @@ Communication between servers and clients are simple and efficient. Every Lagart
 Compared to other automation solutions, _Lagarto_ introduces a small but important difference: it does not require a controller or central piece of software. Lagarto servers are autonomous processes whilst clients can access them in a direct way. No need for a main daemon to be running all the time. Thus, we may say that Lagarto's architecture is totally distributed. Another important feature is that Lagarto processes can run in a common platform or be distributed across multiple computers, locally (LAN) or globally (Internet).
 
 In order to make Lagarto servers really autonomous, they provide their own embedded Web server for the configuration tasks and also for basic monitoring purposes.
+
+# Available lagarto processes
+
+* [Lagarto-SWAP](lagarto-swap): lagarto server for SWAP networks and panStamps
+* [Lagarto-MAX](lagarto-max): lagarto client providing event management and connectivity to cloud data services
 
 # Protocol
 
@@ -192,11 +197,6 @@ And for lagarto-swap:
 ```
 # python lagarto/lagarto-swap/lagarto-swap.py
 ```
-
-# Available processes
-
-* [Lagarto-SWAP](lagarto-swap): lagarto server for SWAP networks and panStamps
-* [Lagarto-MAX](lagarto-max): lagarto client providing event management and connectivity to cloud data services
 
 # Screenshots
 
