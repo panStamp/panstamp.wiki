@@ -14,7 +14,7 @@ This package consists of the following Python modules and applications:
 
 # Installation on Debian-like distros
 
-Starting from version 2.4, the Python tools are provided with an install script for Debian-like distributions (Debian, Ubuntu, Raspbian, ...). This script can be used on any Linux OS with support for "apt-get" installations. This script can be easily ported to other Linux OS's by changing "apt-get" and the package names by the corresponding ones for the specific distribution. The script also relies on Python setuptools (easy_install) for the installation of all the Python modules.
+Starting from version 2.4, the Python tools are provided with an install script for Debian-like distributions (Debian, Ubuntu, Raspbian, ...). This script can be used on any Linux OS with support for "apt-get" installations and can be easily ported to other Linux OS's by changing "apt-get" and the package names by the corresponding ones for the specific distribution. The script also relies on Python setuptools (easy_install) for the installation of all the Python modules.
 
 Important note : this install script does not install wxPython. If you want to use swapdmt-gui you will have to install wxPython manually. The rest of application should work after completing the following guide:
 
