@@ -7,8 +7,6 @@
 * [Protocol](#protocol)
 * [Web interface](#web-interface)
 * [HTTP GET/POST interface](#http-get-post-interface)
- * [Raw format](#raw-format)
- * [JSON format](#json-format)
 * [Installation](#installation)
 * [Available lagarto processes](#available-lagarto-processes)
 * [Screenshots](#screenshots)
@@ -80,42 +78,29 @@ The HTTP port number is set from lagarto/Lagarto-Server/config/lagarto.xml. In t
 
 # HTTP GET-POST interface
 
-SWAP values can be queried and controlled through Lagarto-SWAP using simple HTTP commands. Lagarto servers accept both GET and POST methods for retrieving and setting values. Depending on the syntax of the HTTP request, values returned will present one of the following formats:
+SWAP values can be queried and controlled through Lagarto-SWAP using simple HTTP commands. Lagarto servers accept both GET and POST methods for retrieving and setting values. HTTP requests must comply with one of the following formats, depending whether the endpoint is referenced by its unique ID or by its location/name strings:
 
-## Raw format
-
-Raw format is a simple string containing the the endpoint value and unit. In order to get this format, the following syntax must be used:
+Using the ID to identify the endpoint:
 
 ```
-http://ip_address:port/values/endpoint_location/endpoint_name/?value=endpoint_value*
+http://ip_address:port/values?id=endpoint_id&value=endpoint_value
 ```
 
-For a SWAP endpoint containing temperature data, with location = "SWAP" and name = "temperature" we should use this url in the HTTP GET request:
+Using location and name to identify the endpoint:
 
 ```
-Request -> http://localhost:8001/values/SWAP/temperature/
-Response -> 25.6 C
+http://ip_address:port/values?location=endpoint_location&name=endpoint_name&value=endpoint_value
 ```
 
-Now if we want to control an output:
+HTTP "READ" requests do not have to include the "value" field.
+
+## Time to read something
+
+Let's say that we want to read a temperature value:
 
 ```
-Request -> http://localhost:8001/values/SWAP/relay5/?value=on
-Response -> on
-```
+Request -> http://localhost:8001/values?location=garden&name=temperature5
 
-## JSON format
-
-The raw format is good for basic applications since data returned may be directly used by the consumer without much work. However, in some other situations we may want to retrieve or control multiple endpoints at the same time. In this case, we need to use the JSON method:
-
-```
-http://ip_address:port/values/?location=endpoint_location&name=name_location&...*
-```
-
-Not let's assume that we want to read a couple of temperature and humidity values:
-
-```
-Request -> http://localhost:8001/values/?location=garden&name=temperature5&location=bathroom&name=humidity1
 Response ->
 {
   "lagarto":
@@ -133,34 +118,27 @@ Response ->
         "type": "num",
         "direction": "inp",
         "timestamp": "19 Feb 2012 16:15:17"
-      },
-      {
-        "id": "10.12.1",
-        "location": "bathroom",
-        "name": "humidity1",
-        "value": 20.0,
-        "unit": "%",
-        "type": "num",
-        "direction": "inp",
-        "timestamp": "19 Feb 2012 16:15:17",
       }
     ]
   }
 }
 ```
 
-If we want to read the whole SWAP network from a single HTTP GET request then we just run:
+If we want to read the whole SWAP network from a single HTTP GET request then we have to send this request:
 
 ```
-http://localhost:8001/values
+http://localhost:8001/values?
 ```
 
-and a complete list of values will be returned, following the same format as the above example.
+Then a complete list of values will be returned, following the same format as in the previous example.
 
-And now we are going to control a couple of relays:
+## Time to control something
+
+Now let's control a relay:
 
 ```
-Request -> http://localhost:8001/values/?location=garden&name=relay1&value=on&location=garden&name=relay2&value=off
+Request -> http://localhost:8001/values?location=garden&name=relay1&value=on
+
 Response ->
 {
   "lagarto":
@@ -177,15 +155,6 @@ Response ->
         "type": "bin",
         "direction": "out",
         "timestamp": "19 Feb 2012 16:15:17"
-      },
-      {
-        "id": "10.12.1",
-        "location": "garden",
-        "name": "relay2",
-        "value": "OFF",
-        "type": "bin",
-        "direction": "out",
-        "timestamp": "19 Feb 2012 16:15:17",
       }
     ]
   }
@@ -194,43 +163,9 @@ Response ->
 
 # Installation
 
-Before installing Lagarto you need to install pyserial, [ZeroMQ](http://www.zeromq.org) with the [Python bindings](http://zeromq.org/bindings:python) and [Barrel](https://pypi.python.org/pypi/barrel/0.1.3).
+The simplest way to install lagarto is by downloading and installing the [Python tools](Python-tools). There is currently an [installation script for Debian-like OS's](Python-tools#installation-on-debian-like-distros) (Debian, Ubuntu, Raspbian) that simplifies the process very much.
 
-Download [pyserial](http://pyserial.sourceforge.net/) and install it by running this command:
-
-```
-# python setup.py install
-```
-
-To install ZeroMQ just download the necessary package from [here](http://zeromq.org/area:download) and follow the provided instructions. Most popular OS's also provide pre-packaged installers. Then follow these instructions for the Python bindings
-[Barrel](https://pypi.python.org/pypi/barrel/0.1.3) is the middleware used to provide HTTP Basic Authentication for the HTTP services. Download teh latest version from here, untar the package and complete the installation using the following command:
-
-```
-# python setup.py install
-```
-
-Now, if you want to run [Lagarto-SWAP](lagarto-swap), you need to install [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap). At the moment of writing this tutorial there was no setup script do you will have to do the followng:
-
-1. Download our [Python toolbox](Downloads#python-applications) for panStamp and SWAP.
-1. Enter the pyswap directory and install the package using this command:
-
-```
-# python setup.py install
-```
-
-If you want to run [Lagarto-MAX](lagarto-max), you need to install PyEphem first. Download the PyEphem? package and run this command:
-
-```
-# python setup.py install
-```
-
-And also install the Python Twitter Tools:
-
-```
-# easy_install twitter
-```
-
-After installing PTT, send a first message to your Twitter account from PTT's command-line tool:
+Once the installation completed, send a first message to your Twitter account from PTT's command-line tool:
 
 ```
 # twitter -emyemail@address.com Hello world!
@@ -238,15 +173,24 @@ After installing PTT, send a first message to your Twitter account from PTT's co
 
 This will set your Twitter account as the default one on your computer so that [Lagarto-MAX](lagarto-max) won't have to worry about your account details.
 
-And finally run the necessary _Lagarto_ processes. For Lagarto-SWAP:
+Finally run the necessary _Lagarto_ processes. You can run both lagarto-max and lagarto-swap with a single call:
+
+```
+# python lagarto/lagarto.py
+```
+
+This way lagarto.py will take care of the necessary sequence and timing between the calls to lagarto-max and lagarto-swap. Otherwise, they could be individually launched as follows:
+
+For lagarto-max:
+
+```
+# python lagarto/lagarto-max/lagarto-max.py
+```
+
+And for lagarto-swap:
 
 ```
 # python lagarto/lagarto-swap/lagarto-swap.py
-```
-
-For Lagarto-MAX:
-```
-# python lagarto/lagarto-max/lagarto-max.py
 ```
 
 # Available processes
