@@ -36,7 +36,7 @@ In order to make Lagarto servers really autonomous, they provide their own embed
 # Available lagarto processes
 
 * [Lagarto-SWAP](lagarto-swap): lagarto server for SWAP networks and panStamps
-* [Lagarto-MAX](lagarto-max): lagarto client providing event management and connectivity to cloud data services
+* [Lagarto-MAX](lagarto-max): lagarto server/client (broker) providing event management and connectivity to cloud data services
 
 # Protocol
 
