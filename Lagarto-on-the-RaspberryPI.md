@@ -1,3 +1,8 @@
+### This installation method is deprecated. The new preferred method to install lagarto on the Raspberry (and on any other embedded computer) is explained [here](Python-tools#installation-on-debian-like-distros).
+
+***
+
+
 * [Introduction](#introduction)
 * [Download image and grab SD card](#download-image-and-grab-sd-card)
 * [Initializing Raspbian](#initializing-raspbian)
