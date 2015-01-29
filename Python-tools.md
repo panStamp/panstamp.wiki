@@ -1,6 +1,6 @@
 * [Introduction](#introduction)
 * [Installation on Debian-like distros](#installation-on-debian-like-distros)
-* [Installation on other platforms](installation-on-other-platforms)
+* [Installation on other platforms](#installation-on-other-platforms)
 
 # Introduction
 
