@@ -4,10 +4,12 @@ Download of zip file containing sample sketches and a patch for Arduino 1.5 IDE.
 
 [Link to the zip file](http://www.panstamp.org/downloads/panstamp_arduino-1.5_0.18.zip) - Current version: 0.18 (27-Jan 2015)
 
-[Link to the install guide](First%20steps)
+[Link to the installation guide](First%20steps)
 
 ## Python applications
 
 Download of Python module (pyswap) and applications to manage SWAP networks and automate processes wirelessly.
 
 [Link to the zip file](http://www.panstamp.org/downloads/panstamp_python_2.4.zip) - Current version: 2.4 (28-Jan 2015)
+
+[Link to the installation guide](Python-tools)
