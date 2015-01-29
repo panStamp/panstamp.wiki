@@ -11,7 +11,7 @@
 
 # Introduction
 
-_Lagarto-MAX_ is a [lagarto process](lagarto) which receives, re-sends and processes events transmitted from any lagarto server running on the same IP network. Lagarto-MAX is a key piece into the lagarto architecture since it's able to integrate real values belonging to different networks and present them to the user in a homogeneous way. Moreover, being user-programmable, _Lagarto-MAX_ can take decisions based on time or network events.
+_Lagarto-MAX_ is the [lagarto process](lagarto) that receives, re-sends and processes events transmitted from any lagarto server running on the same IP network. Lagarto-MAX is a key piece into the lagarto architecture since it's able to integrate real values belonging to different networks and present them to the user in a homogeneous way. Moreover, being user-programmable, _Lagarto-MAX_ can take decisions based on time or network events.
 
 # Features
 
