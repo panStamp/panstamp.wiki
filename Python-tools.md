@@ -1,5 +1,5 @@
 * [Introduction](#introduction)
-* [Installation](#installation)
+* [Installation on Debian-like distros](#installation-on-Debian-like-distros)
 
 # Introduction
 
@@ -7,6 +7,26 @@ panStamp provides a set of tools written in python compatible with our [SWAP pro
 
 This package consists of the following Python modules and applications:
 
-# Installation
+* [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap) - Python module adding support for SWAP to the rest of applications
+* [swapdmt](panstamp/wiki/SWAPdmt-(GUI-version)) - GUI version of our SWAP Device Management Tool
+* [swapdmt-cmd](SWAPdmt-(command-line-version)) - command-line version of our SWAP Device Management Tool
+* [lagarto](lagarto) - Lagarto open automation software
 
-First of all, you need to download the zip file from the [download section](Downloads#python-applications)
+# Installation on Debian-like distros
+
+Starting from version 2.4, the Python tools are provided with an install script for Debian-like distributions (Debian, Ubuntu, Raspbian, ...). This script can be used on any Linux OS with support for "apt-get" installations. This script can be easily ported to other Linux OS's by changing "apt-get" and the package names by the corresponding ones for the specific distribution. The script also relies on Python setuptools (easy_install) for the installation of all the Python modules.
+
+Important note : this install script does not install wxPython. If you want to use swapdmt-gui you will have to install wxPython manually. The rest of application should work after completing the following guide:
+
+1. Download the zip file containing the Python applications from the [download section](Downloads#python-applications).
+
+2. Unzip the compressed file and enter the "python" directory from a terminal
+"""
+unzip panstamp_python_version.zip
+"""
+
+3. Once in "python", run the bash script "debian-install.sh" as superuser
+"""
+sudo sh debian-install.sh
+"""
+This process usually takes some minutes on most computers and around ten minutes on a Raspberry PI. This will install all the necessary packages, including ZeroMQ, python-dev, python-setuptools and the rest of Python modules and bindings.
