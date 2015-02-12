@@ -1,7 +1,7 @@
 ## Introduction
 [panStamps](http://www.panstamp.com) are autonomous low-power wireless modules programmable from the [Arduino IDE](http://arduino.cc) and made for telemetry and control projects. These modules communicate over the free 868-900-915 MHz bands available worldwide and are designed to last for months and even years when powered from simple alkaline batteries, depending on the duty cycle and transmission interval programmed.
 
-![panStamp NRG module](http://www.panstamp.com/pictures/panstamp_nrg_04.png)
+![panStamp NRG module](http://www.panstamp.com/pictures/panstamp_nrg_04_s.png)
 
 In addition, panStamps form complete wireless ecosystems with direct connectivity to the Internet. The company provides software applications for configuring wireless networks and turning any computer into an automation server. panStamp also provides customized [Raspbian](http://www.raspbian.org/) images for [Raspberry PI](http://www.raspberrypi.org/) giving this popular computer platform a key role in any automation project as a wireless-IP gateway with stand-alone capabilities.
 
