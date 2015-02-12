@@ -60,7 +60,7 @@ CC430 processors do not include EEPROM space. Instead, they provide a special re
 ## Programming methods
 panStamp NRG can be programmed in three different ways. The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
 
-On the other hand, panStamp NRG can also be programmed serially from GDB, the popular open source debugging software. Any kind of USB-UART converter can be used for this task. Serial programming is the method used when loading firmware images from the Arduino 1.5 IDE.
+On the other hand, panStamp NRG can also be programmed serially from GDB, the popular open source debugging software. Any kind of USB-UART converter can be used for this task. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
 
 The following is the necessary wiring diagram according of the programming method being used:
 
