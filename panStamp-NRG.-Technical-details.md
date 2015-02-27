@@ -37,7 +37,7 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 ![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts.jpg)
 
 ## Pin mapping
-![panStamp NRG pin mapping](http://www.panstamp.org/pictures/nrg_pinout_01.png)
+![panStamp NRG pin mapping](http://www.panstamp.org/pictures/nrg_pinout_1.0.png)
 
 One of the great things about the CC430 processor is that digital functions (green lines) can be moved to any P1 or P2 pin. Green text shows the default position of these functions.
 
