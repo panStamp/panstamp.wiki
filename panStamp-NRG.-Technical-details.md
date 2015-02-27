@@ -78,7 +78,7 @@ panStamp NRG 1.0, which was discontinued when 1.1 was released, didn't include t
 
 The following is the necessary wiring diagram according of the programming method being used:
 
-![panStamp NRG - programming methods](http://www.panstamp.org/pictures/nrg_pgm_layout.png)
+![panStamp NRG - programming methods](http://www.panstamp.org/pictures/nrg_pgm_layout_1.1.png)
 
 Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
 
