@@ -4,8 +4,6 @@
 * [Memory Organization](#memory-organization)
 * [Info memory](#info-memory)
 * [Programming methods](#programming-methods)
-* [Memory Organization](#memory-organization)
-* [Serial programming. Booting sequence](#serial-programming.-booting-sequence)
 * [Files](#files)
 
 ## Introduction
@@ -72,20 +70,17 @@ panStamp NRG can be programmed in three different ways. The first method is SBW 
 
 On the other hand, panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
 
-### Note regarding the old version of NRG (1.1)
+***
+**Note regarding the old version of NRG (1.1):**
 
 panStamp NRG 1.0, which was discontinued when 1.1 was released, didn't include the BSL serial bootloader. Instead, a compact flavor of GDB was programmed in the boot section. Selecting the right version of panStmap NRG from "Tools->Boards" will configure the right serial loading method to be used with the module.
+***
 
 The following is the necessary wiring diagram according of the programming method being used:
 
 ![panStamp NRG - programming methods](http://www.panstamp.org/pictures/nrg_pgm_layout.png)
 
 Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
-
-### Serial programming. Booting sequence
-panStamp's serial firmware loader, developed by Rick Kimball, is a compact implementation of the GDB server for the CC430 familly. Although this server doesn't provide full debugging capabilities, it can be used to read and write memory sections without having to load any specific firmware into the target board. This GDB bootloader replaces the old BSL loader flashed by Texas Instruments in their chips. Unlike Atmega's, CC430 processors include a separate 2KB region in flash called "BSL memory" that can be used to store bootloaders. Thus, programmers can still keep the whole 32KB flash region for their programs.
-
-In order to load a new firmware, the panStamp NRG board has to enter the bootloading mode. This is achieved by connecting P2.0 to ground before rebooting the board. Once the board has been programmed and in order to exit from bootloading mode, P2.0 has to be unconnected from ground and then a new reset or power-cycle has to be applied to the board.
 
 Like the AVR version of panStamp, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
 
