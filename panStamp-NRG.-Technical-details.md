@@ -50,9 +50,12 @@ Digital pins 16, 17 and 18 (P3.0 to P3.2) can not be interrupted by pin level ch
 
 All GND pins are internally connected to ground (0 V).
 
-### Note for the old version (1.0) of NRG:
+
+***
+**Note for the old version (1.0) of NRG:**
 
 Due to the use of A0 as a switch to start the GDB bootloader, this pin should not be used to measure analog signals or to detect low levels close to 0V. Under this situation, rebooting the module would make it enter in bootloading mode. Next versions of panStamp NRG will use a different booting strategy so this pin will be totally released for user application.
+***
 
 ## Memory Organization
 The following table shows how the memory of the CC430F5137 MCU is distributed:
