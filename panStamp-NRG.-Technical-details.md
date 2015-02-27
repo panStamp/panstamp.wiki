@@ -32,7 +32,7 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 * (Optional) Thermistor on the bottom layer
 * On-board LED
 * Footprint for SMA edge connector
-* Programmable via SBW, serial GDB and wirelessly (SWAP)
+* Programmable via SBW, serial BSL and wirelessly (SWAP)
 
 ![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts.jpg)
 
@@ -50,6 +50,8 @@ Digital pins 16, 17 and 18 (P3.0 to P3.2) can not be interrupted by pin level ch
 
 All GND pins are internally connected to ground (0 V).
 
+### Note for the old version (1.0) of NRG:
+
 Due to the use of A0 as a switch to start the GDB bootloader, this pin should not be used to measure analog signals or to detect low levels close to 0V. Under this situation, rebooting the module would make it enter in bootloading mode. Next versions of panStamp NRG will use a different booting strategy so this pin will be totally released for user application.
 
 ## Memory Organization
@@ -65,7 +67,11 @@ CC430 processors do not include EEPROM space. Instead, they provide a special re
 ## Programming methods
 panStamp NRG can be programmed in three different ways. The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
 
-On the other hand, panStamp NRG can also be programmed serially from GDB, the popular open source debugging software. Any kind of USB-UART converter can be used for this task. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
+On the other hand, panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
+
+### Note regarding the old version of NRG (1.1)
+
+panStamp NRG 1.0, which was discontinued when 1.1 was released, didn't include the BSL serial bootloader. Instead, a compact flavor of GDB was programmed in the boot section. Selecting the right version of panStmap NRG from "Tools->Boards" will configure the right serial loading method to be used with the module.
 
 The following is the necessary wiring diagram according of the programming method being used:
 
