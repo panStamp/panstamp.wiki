@@ -36,8 +36,9 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 
 ## Pin mapping
 
-Version 1.1 of panStamp NRG -
+Version 1.1 of panStamp NRG - Current version
 
+![panStamp NRG pin mapping](http://www.panstamp.org/pictures/nrg_pinout_1.1.png)
 
 Version 1.0 of panStamp NRG - Already discontinued
 ![panStamp NRG pin mapping](http://www.panstamp.org/pictures/nrg_pinout_1.0.png)
