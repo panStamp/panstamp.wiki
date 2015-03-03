@@ -25,14 +25,14 @@ NRG modules share the same footprint and similar pinout as the AVR model but use
 * RF bands: 868/905/915/918 MHz ISM bands
 * Communication length: 200m in open spaces at 0dBm with pigtail antenna
 * 128-bit AES Security Encryption
-* (Optional) MMA8652FFC 3-axis accelerometer on the top layer
+* MMA8652FFC 3-axis accelerometer on the top layer
+* Thermistor on the top layer
 * (Optional) SI7021 dual temperature – humidity sensor on the bottom layer
-* (Optional) Thermistor on the bottom layer
 * On-board LED
 * Footprint for SMA edge connector
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
 
-![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts.jpg)
+![panStamp NRG parts](http://www.panstamp.org/pictures/panStamp_NRG_parts_1.1_s.jpg)
 
 ## Pin mapping
 
