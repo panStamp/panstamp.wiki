@@ -92,7 +92,7 @@ Current hardware version of NRG (1.1) differs from the precedent version (1.0) i
 
 * NRG 1.1 uses Texas Instruments' default serial bootloader, called BSL, whilst NRG 1.0 uses a custom bootloader based on GDB. The advantage of BSL is that we can serially program stock MCU's without having to previously flash GDB on them.
 * NRG 1.1 has lower current consumption in sleep mode with the MMA8652 accelerometer enabled. NRG 1.1 consumes around 7.5 uA whilst NRG 1.0 consumed over 25 uA.
-* NRG 1.1 does not includes an onoard NTc thermistor internaly connected to A5. NRG 1.0 didn't include the thermistor but provided an available SMT footprint for it on the bottom layer.
+* NRG 1.1 does not includes an on-board NTc thermistor internaly connected to A5. NRG 1.0 didn't include the thermistor but provided an available SMT footprint for it on the bottom layer.
 
 ![Differences between NRG 1.1 and 1.0](http://www.panstamp.org/pictures/panStamp_NRG_version_diffs.jpg)
 
