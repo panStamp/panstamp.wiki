@@ -4,6 +4,7 @@
 * [Memory Organization](#memory-organization)
 * [Info memory](#info-memory)
 * [Programming methods](#programming-methods)
+* [Differences between versions](#differences-between-versions)
 * [Files](#files)
 
 ## Introduction
@@ -84,6 +85,16 @@ The following is the necessary wiring diagram according of the programming metho
 Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
 
 Like the AVR version of panStamp, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
+
+## Differences between versions
+
+Current hardware version of NRG (1.1) differs from the precedent version (1.0) in a few points:
+
+* NRG 1.1 uses Texas Instruments' default serial bootloader, called BSL, whilst NRG 1.0 uses a custom bootloader based on GDB. The advantage of BSL is that we can serially program stock MCU's without having to previously flash GDB on them.
+* NRG 1.1 has lower current consumption in sleep mode with the MMA8652 accelerometer enabled. NRG 1.1 consumes around 7.5 uA whilst NRG 1.0 consumed over 25 uA.
+* NRG 1.1 does not includes an onoard NTc thermistor internaly connected to A5. NRG 1.0 didn't include the thermistor but provided an available SMT footprint for it on the bottom layer.
+
+![Differences between NRG 1.1 and 1.0](http://www.panstamp.org/pictures/panStamp_NRG_version_diffs.jpg)
 
 ## Files
 [Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
