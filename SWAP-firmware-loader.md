@@ -17,7 +17,7 @@ SWAP firmware loader (or RF loader as named in the [source files](https://github
 * Enter arduino/hardware/panstamp/msp430/bootloaders/rf and open Makefile
 * In Makefile edit "SERPORT" and "TOOLCHAIN" according to the serial port where your panStamp is connected
 * Run "make" for compiling
-* Run "make gdb-flash" to install the bootloader into your panStamp
+* Run "make bsl-flash" to install the bootloader into your panStamp NRG 1.1 or "make gdb-flash" for panStamp NRG 1.0
 
 # Building compatible images from Arduino
 
