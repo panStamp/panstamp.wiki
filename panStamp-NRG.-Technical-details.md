@@ -73,7 +73,7 @@ panStamp NRG can be programmed in three different ways. The first method is SBW 
 On the other hand, panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
 
 ***
-**Note regarding the old version of NRG (1.1):**
+**Note regarding the old version of NRG (1.0):**
 
 panStamp NRG 1.0, which was discontinued when 1.1 was released, didn't include the BSL serial bootloader. Instead, a compact flavor of GDB was programmed in the boot section. Selecting the right version of panStmap NRG from "Tools->Boards" will configure the right serial loading method to be used with the module.
 ***
