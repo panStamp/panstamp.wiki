@@ -47,3 +47,4 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Energia project](http://energia.nu)
 * [FHEM](http://fhem.de/fhem.html), Open Source Home Automation software compatible with panStamp and SWAP
 * [Perl SWAP library](https://github.com/ntruchsess/panstamp/tree/device_panstamp/perl/Device)
+* [Java panStamp library](https://github.com/GideonLeGrange/panstamp-java)
