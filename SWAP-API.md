@@ -13,7 +13,7 @@ This API relies on the **swap** object, automatically instantiated from the SWAP
 * [getRegister](#getregister)
 * [setAesPassword](#setaespassword)
 
-You will notice that the SWAP class does not provide any method to transmit or receive SWAP packets. This is in fact [REGISTER class](REGISTER-class)' "honor". 
+You will notice that the SWAP class does not provide any method to transmit or receive SWAP packets. This is in fact [REGISTER class](REGISTER-class)' "honor". However, if a device needs to send commands or queries to another device then [SWCOMMAND](SWCOMMAND-class) and [SWQUERY](SWQUERY-class) can be used.
 
 ***
 ## init
