@@ -1,8 +1,8 @@
-* Introduction
+# Introduction
 
 If you need to send a SWAP command to another device then this is your class. SWAP commands address a given remote register in order to alter it. If the remote device can not alter the addressed register then it must respond with a status message containing the unaltered value. Otherwise, the remote device responds with a status message after having modified the register value.
 
-* Public constructor
+# Public constructor
 
 ```C++
     /**
@@ -18,10 +18,11 @@ If you need to send a SWAP command to another device then this is your class. SW
      * 'len'        Buffer length
      */
     SWCOMMAND(byte destAddr, byte secNonce, byte rAddr, byte rId, byte *val, byte len);
-The rest of arguments and methods are heritaded from the SWPACKET class.
 ```
 
-* Example
+The rest of arguments and methods are heritaded from the SWPACKET class.
+
+# Example
 
 ```C++
   // New value for the remote device
