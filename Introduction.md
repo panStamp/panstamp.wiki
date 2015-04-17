@@ -14,7 +14,7 @@ Link to the panStamp AVR page
 
 ### panStamp NRG
 
-NRG modules share the same footprint and similar pinout as the AVR model but use a MCP430 core instead of an Atmega MCU. These modules were specially designed to be programmed from [Arduino 1.6](http://arduino.cc/en/main/software#toc3).
+NRG modules share the same footprint and similar pinout as the AVR model but use a MSP430 core instead of an Atmega MCU. These modules were specially designed to be programmed from [Arduino 1.6](http://arduino.cc/en/main/software#toc3).
 Link to the panStamp NRG page
 
 panStams AVR and NRG can communicate with each other since they use the same radio core -- the popular CC1101 radio made by Texas Instruments. This means that any node using this radio can join any existing network of panStamps. Since all panStamp's resources (libraries, protocol, software tools hardware designs and sample applications) are open source, the stack can be ported to any MCU platform or SOC.
