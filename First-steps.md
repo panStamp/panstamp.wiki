@@ -10,7 +10,8 @@ These are some important steps to follow before you start using your panStamps:
 
 2- Download [panStamp's Arduino files](Downloads#patch-and-files-for-arduino), containing sample sketches and a patch for the Arduino 1.6 IDE. This patch will add the necessary board definitions, core files and libraries to the standard IDE in order to make it compatible with panStamp's family of boards. You can also get this patch by cloning the project from Github.
 
-3- Uncompress the zip file and move the "arduino-1.6_patch" folder to the directory where Arduino-1.6 is installed (only for OSX this folder should be _Contents/Resources/Java/_). Then navigate to _arduino-1.6.XX/arduino-1.6_patch/_ from a terminal (console) and run install.sh or install.bat, depending whether your OS is Linux/MacOS or Windows. Your Arduino IDE is now _panStamp-enabled_.
+3- Uncompress the zip file and move the "arduino-1.6_patch" folder to the directory where Arduino-1.6 is installed (only for OSX this folder should be _Contents/Resources/Java/_). Then navigate to _arduino-1.6.XX/arduino-1.6_patch/_ from a terminal (console) and run install.sh or install.bat*, depending whether your OS is Linux/MacOS or Windows. Your Arduino IDE is now _panStamp-enabled_.
+*On windows, you may have to run the command as an administrator, depending on where your arduino folder is located
 
 4- Depending on your model of panStamp (AVR or NRG), you have to select the correct board from Tools->Boards. Then open any of the sample sketches and program your module. Each sketch is designed to provide different functionality. Some of them use the SWAP protocol and other don't. Before starting a new development, try to identify which of the available sample sketches better fits your project and try to understand the code. This wiki will try to help you along this process but you can also read our [forums](http://www.panstamp.org/forum) and post your questions to them.
 
