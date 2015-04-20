@@ -21,7 +21,7 @@ Important note : this install script does not install [wxPython](http://www.wxpy
 
 1- Download the zip file containing the Python applications from the [download section](Downloads#python-applications).
 ```
-http://www.panstamp.org/downloads/panstamp_python_[VERSION].zip
+wget http://www.panstamp.org/downloads/panstamp_python_[VERSION].zip
 ```
 
 2- Unzip the compressed file and enter the "python" directory from a terminal
