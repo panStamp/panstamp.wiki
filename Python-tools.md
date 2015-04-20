@@ -25,6 +25,7 @@ Important note : this install script does not install [wxPython](http://www.wxpy
 
 ```
 unzip panstamp_python_version.zip
+cd python
 ```
 
 3- Once in "python", run the bash script "debian-install.sh" as superuser
