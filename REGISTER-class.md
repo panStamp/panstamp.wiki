@@ -91,7 +91,7 @@ Change register contents by means of the associated setter function. Transmit SW
 
 ```C++
 byte pwmVal[] = {0x10, 0x25, 0, 0xFF}; // Four PWM values to be passed to setData
-regSensor.setData(pwmVal);   // Call to setPwmOutput. Set data and transmit status
+regPwmOutput.setData(pwmVal);   // Call to regPwmOutput. Set data and transmit status
 getRegister(REGI_PWMOUTPUT)->setData(pwmVal);   // Same thing but using getRegister
 ```
 ***
