@@ -247,3 +247,20 @@ Set AES 128-bit key for the next encryptions and decryptions. **Only** available
   byte aesKey[] = {0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F};  
   swap.setAesPassword(aesKey);
 ```
+
+## enableAntiPlayback
+
+```C++
+void enableAntiPlayback(void)
+```
+
+**Description**
+
+Enables anti-playback security (bit 0 from the security field). With this option enabled, packets received not matching the current nonce value in the receiver are automatically discarded.
+
+**Example**
+
+```C++
+  // Enable anti-playback protection
+  swap.enableAntiPlayback();
+```
