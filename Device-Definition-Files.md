@@ -83,6 +83,19 @@ This has already been discussed in [this other page](Simple-Wireless-Abstract-Pr
 
 When displaying endpoint data from web servers or computer applications, device definition files provide a way to tell the application what to do with received packets - how to extract endpoint values and configuration parameters from transmitted registers and how to transform values to make them readable by the end user -.
 
+### Type and direction
+
+Endpoints need to be given one of the following types:
+
+* BINARY (type="bin") : binary value (open/closed, high/low, on/off, etc)
+* NUMBER (type="num") : any numeric value (integer, real, etc)
+* STRING (type="str") : printable ASCII strings
+
+Endpoints also need to be decorated with a direction:
+
+* INPUT (dir="inp") : input endpoints usually contain sensor data. They are not controllable.
+* OUTPUT (dir="out") : output endpoints are controllable wirelessly.
+
 ### Units and modifiers
 
 For new devices, it's a good idea to provide multiple units for each endpoint whenever possible. This is simply done by adding a new unit line in the units section. The transforming formula is very straightforward:
