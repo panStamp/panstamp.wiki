@@ -2,8 +2,9 @@
 * [How XML files are organized](#how-xml-files-are-organized)
 * [Structure of XML definition files](#structure-of-xml-definition-files)
 * [Registers, endpoints and parameters](#registers-endpoints-and-parameters)
-* [Units and modifiers](#units-and-modifiers)
-* [Optional attributes](#optional-attributes)
+ * [Type and direction](#type-and-direction)
+ * [Units and modifiers](#units-and-modifiers)
+ * [Optional attributes](#optional-attributes)
 
 ## Introduction
 
