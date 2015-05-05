@@ -94,7 +94,7 @@ Endpoints need to be given one of the following types:
 
 Endpoints also need to be decorated with a direction:
 
-* INPUT (dir="inp") : input endpoints usually contain sensor data. They are not controllable.
+* INPUT (dir="inp") : input endpoints usually contain sensor data. They are not controllable wirelessly.
 * OUTPUT (dir="out") : output endpoints are controllable wirelessly.
 
 ### Units and modifiers
