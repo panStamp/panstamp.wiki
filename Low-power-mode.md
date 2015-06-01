@@ -1,4 +1,4 @@
-* [panstamp.sleep() with external pin interrupt](#sleep-with_external-pin-interrupt)
+* [panstamp.sleep() with external pin interrupt](#sleep-with-external-pin-interrupt)
 
 # Introduction
 
