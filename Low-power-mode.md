@@ -1,7 +1,7 @@
 * [sleep with external pin interrupt](#sleep-with-external-pin-interrupt)
-* [sleep with RTC calendar](#sleep-with-RTC-calendar)
-* [sleepSec](#sleepSec)
-* [goToSleep](#goToSleep)
+* [sleep with RTC calendar](#sleep-with-rtc-calendar)
+* [sleepSec](#sleepsec)
+* [goToSleep](#gotosleep)
 
 # Introduction
 
