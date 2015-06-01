@@ -1,4 +1,7 @@
-* [panstamp.sleep() with external pin interrupt](#sleep()-with-external-pin-interrupt)
+* [sleep with external pin interrupt](#sleep-with-external-pin-interrupt)
+* [sleep with RTC calendar](#sleep-with-RTC-calendar)
+* [sleepSec](#sleepSec)
+* [goToSleep](#goToSleep)
 
 # Introduction
 
@@ -18,7 +21,7 @@ The above workflow can be implemented in the arduino loop so that the proces is 
 
 There are different ways to enter sleep mode from a panStamp:
 
-## sleep() with external pin interrupt
+## sleep with external pin interrupt
 
 This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever.
 
@@ -47,7 +50,7 @@ void loop()
 }
 ```
 
-## panstamp.sleep() with RTC calendar
+## sleep with RTC calendar
 
 This option is only available for panStamp NRG. The CC430 SoC from NRG has a hardware RTC module which can be put in calendar mode. In order to wake-up from sleep, the appilcation needs to initialize the RTC clock and program an alarm before calling panstamp.sleep()
 
@@ -82,7 +85,7 @@ void loop()
 }
 ```
 
-## panstamp.sleepSec(sec)
+## sleepSec
 
 This command belongs to the global panstamp object as well and puts the module in sleep mode for the amount of seconds passed as argument. Even in the absence of a pin interrupt the module comes out from sleep once the sleeping interval has elapsed.
 
@@ -100,7 +103,7 @@ void loop()
 }
 ```
 
-## swap.goToSleep()
+## goToSleep
 
 This command is part of the global swap object, as far as the SWAP library is being used of course. It also puts the panStamp in sleep mode for a fixed period of time but, unlike panstamp.sleep(), the interval is taken from the global SWAP register [Standard-SWAP-registers#periodic-tx-interval](txInterval), making the sleeping interval dynamically modifiable wirelessly via SWAP commands or from the application itself.
 
