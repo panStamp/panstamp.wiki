@@ -17,6 +17,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
  * [Arduino API](Arduino-API)
  * [panStamp API](panStamp-API)
  * [SWAP API](SWAP-API)
+* [Low power mode](Low-power-mode)
 
 ### SWAP protocol and applications
 
