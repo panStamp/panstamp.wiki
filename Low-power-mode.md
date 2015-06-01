@@ -18,7 +18,7 @@ The above workflow can be implemented in the arduino loop so that the proces is 
 
 There are different ways to enter sleep mode from a panStamp:
 
-## sleep with external pin interrupt
+## sleep() with external pin interrupt
 
 This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever.
 
