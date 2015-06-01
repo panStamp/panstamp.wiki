@@ -4,7 +4,7 @@
  * [Hardware Version](#hardware-version)
  * [Firmware Version](#firmware-version)
  * [System state](#system-state)
- * [Frequency channel](#frequency channel)
+ * [Frequency channel](#frequency-channel)
  * [Security option](#security-option)
  * [Security password](#security-password)
  * [Security nonce](#security nonce)
