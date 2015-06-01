@@ -15,7 +15,7 @@ Low power nodes usually follow this workflow:
 4. Leave sleep mode
 5. Back to 1
 
-The above workflow can be implemented in the arduino loop so that the proces is repeated forever.
+The above workflow can be implemented in the arduino loop so that the process is repeated forever.
 
 # Available commands
 
