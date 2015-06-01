@@ -5,7 +5,7 @@
 
 # Introduction
 
-Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides simple commands to make the nodes come in sleep mode.
+Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides multiple commands to make the nodes come in sleep mode.
 
 Low power nodes usually follow this workflow:
 
