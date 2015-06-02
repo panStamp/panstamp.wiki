@@ -105,7 +105,7 @@ void loop()
 
 ## goToSleep
 
-This command is part of the global swap object, as far as the SWAP library is being used of course. It also puts the panStamp in sleep mode for a fixed period of time but, unlike panstamp.sleep(), the interval is taken from the global SWAP register [Standard-SWAP-registers#periodic-tx-interval](txInterval), making the sleeping interval dynamically modifiable wirelessly via SWAP commands or from the application itself.
+This command is part of the global swap object, as far as the SWAP library is being used of course. It also puts the panStamp in sleep mode for a fixed period of time but, unlike panstamp.sleep(), the interval is taken from the global SWAP register [txInterval](Standard-SWAP-registers#periodic-tx-interval), making the sleeping interval dynamically modifiable wirelessly via SWAP commands or from the application itself.
 
 Example:
 
