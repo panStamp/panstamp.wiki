@@ -28,7 +28,7 @@ A panStamp + SI7021 circuit can be typically powered from a 3V battery. Current 
 
 # Sample code
 
-We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [htusensor](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/sketches/htusensor). This sketch is quite simple. It relies on [Sparkfun's Arduino library](https://github.com/sparkfun/HTU21D_Breakout) and our [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
+We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [htusensor](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/sketches/htusensor). This sketch is quite simple. It relies on [Sparkfun's Arduino library](https://github.com/sparkfun/HTU21D_Breakout) and our [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
 
 # SWAP packets
 
