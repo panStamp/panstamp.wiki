@@ -29,7 +29,7 @@ Our NTC circuit can be powered from any voltage so sensor and panStamp can share
 
 # Sample code
 
-We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [ntc](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/sketches/ntc) for the pinout shown in the above picture. If you use any other I/O pins from your module then you will have to change the code accordingly in ntc.ino.
+We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [ntc](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/sketches/ntc) for the pinout shown in the above picture. If you use any other I/O pins from your module then you will have to change the code accordingly in ntc.ino.
 
 ```C++
 // Digital output used to power the thermistor circuit
@@ -38,7 +38,7 @@ We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample a
 #define NTC_PIN               A1
 ```
 
-This code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/libraries/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
+This code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/arduino-1.6_patch/libraries/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
 
 # SWAP packets
 
