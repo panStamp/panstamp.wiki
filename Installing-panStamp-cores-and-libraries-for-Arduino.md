@@ -14,11 +14,11 @@ http://panstamp.org/arduino/package_panstamp_index.json
 
 In case you want to enter multiple URL's you can separate them by commas. Close the menu by pressing _"OK"_ and then open the _Tools->Board_ menu.
 
-![Arduino board menu](http://panstamp.org/arduino/arduino_tools_board.jpg)
+![Arduino board menu](http://panstamp.org/pictures/arduino_tools_board.jpg)
 
 Click on _"Boards Manager"_ and scroll down the window until you find the board that you want to install. Depending on the model of your target boards you will want to install _"panStamp NRG"_ or _"panStamp AVR"_.
 
-![Arduino Boards Manager](http://panstamp.org/arduino/arduino_board_manager.jpg)
+![Arduino Boards Manager](http://panstamp.org/pictures/arduino_board_manager.jpg)
 
 Once installed you will see the boards listed in _Tools->Board_.
 
@@ -43,6 +43,6 @@ But libraries from other vendors are installed in the same way.
 
 Download first the zip folder for each needed library from its corresponding github repository. If you want to use SWAP with your panStamps (most probably) you will need to install this library at least.
 
-![Arduino Include Library](http://panstamp.org/arduino/arduino_include_library.jpg)
+![Arduino Include Library](http://panstamp.org/pictures/arduino_include_library.jpg)
 
 Open _Sketch->Include Library_ and select _"Add .ZIP library"_. Then enter the zip folder downloaded. This process will automatically install the library into the user Arduino folder.
