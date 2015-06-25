@@ -24,7 +24,7 @@ Once installed you will see the boards listed in _Tools->Board_.
 
 ![Arduino Boards Manager](http://panstamp.org/pictures/arduino_board_panstamp.jpg)
 
-You need to know that this procedure no longer installs the core files in the Arduino application folder. Instead, core files are saved into the _Arduino15_ folder. According to [Arduino's Boards Manager FAQ](https://github.com/arduino/Arduino/wiki/Boards-Manager-FAQ#where-are-installed-cores-located)
+You need to know that this procedure no longer installs the core files in the Arduino application folder. Instead, core files are saved into the _Arduino15_ folder. According to [Arduino's Boards Manager FAQ](https://github.com/arduino/Arduino/wiki/Boards-Manager-FAQ#where-are-installed-cores-located):
 
 * On GNU/Linuxes: ~/.arduino15/packages/
 * On Windows: %APPDATA%\Arduino15\packages\
