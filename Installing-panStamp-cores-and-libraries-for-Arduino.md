@@ -39,10 +39,16 @@ Arduino libraries are installed differently. We provide a list of libraries:
 * [SPI SRAM](https://github.com/panStamp/sram)
 * [MMA8652 3-axis accelerometer](https://github.com/panStamp/mma8652)
 
-But libraries from other vendors are installed in the same way.
+But libraries from other vendors are installed in the same way. Simply click on "releases" and download the latest release or go to our Download section and download the corresponding package from there.
 
 Download first the zip folder for each needed library from its corresponding github repository. If you want to use SWAP with your panStamps (most probably) you will need to install this library at least.
 
 ![Arduino Include Library](http://panstamp.org/pictures/arduino_include_library.jpg)
 
 Open _Sketch->Include Library_ and select _"Add .ZIP library"_. Then enter the zip folder downloaded. This process will automatically install the library into the user Arduino folder.
+
+# Installing the basic sample sketches
+
+Sample sketches for panStamp need to be downloaded apart. Visit our Download section or click on "releases" from [our repository in Github](https://github.com/panStamp/panstamp_sketches)
+
+Note than SWAP applications are not contained in this package. Instead, the SWAP reference sketches are located in the _"examples"_ folder of the (SWAP library)[https://github.com/panStamp/swap].
