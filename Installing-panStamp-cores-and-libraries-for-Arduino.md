@@ -51,4 +51,4 @@ Open _Sketch->Include Library_ and select _"Add .ZIP library"_. Then enter the z
 
 Sample sketches for panStamp need to be downloaded apart. Visit our Download section or click on "releases" from [our repository in Github](https://github.com/panStamp/panstamp_sketches)
 
-Note than SWAP applications are not contained in this package. Instead, the SWAP reference sketches are located in the _"examples"_ folder of the (SWAP library)[https://github.com/panStamp/swap].
+Note than SWAP applications are not contained in this package. Instead, the SWAP reference sketches are located in the _"examples"_ folder of the [SWAP library](https://github.com/panStamp/swap).
