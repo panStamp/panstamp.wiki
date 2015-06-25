@@ -6,6 +6,10 @@ Download of zip file containing sample sketches and a patch for Arduino 1.5/1.6 
 
 [Link to the installation guide](First%20steps)
 
+## Sample sketches for Arduino IDE
+
+[Link to the zip file](https://github.com/panStamp/panstamp_sketches/archive/1.0.0.zip) - Current version: 1.0.0 (25-Jun 2015)
+
 ## Python applications
 
 Download of Python module (pyswap) and applications to manage SWAP networks and automate processes wirelessly.
