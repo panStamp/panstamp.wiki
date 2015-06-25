@@ -32,16 +32,16 @@ You need to know that this procedure no longer installs the core files in the Ar
 
 # Installing the libraries
 
-Arduino libraries are installed differently. We provide a list of libraries:
+Arduino libraries are installed differently. We provide a list of libraries, necessary to build some of our sample applications:
 
 * [SWAP (Simple Wireless Abstract Protocol)](https://github.com/panStamp/swap)
 * [NTC thermistor](https://github.com/panStamp/thermistor)
 * [SPI SRAM](https://github.com/panStamp/sram)
 * [MMA8652 3-axis accelerometer](https://github.com/panStamp/mma8652)
 
-But libraries from other vendors are installed in the same way. Simply click on "releases" and download the latest release or go to our Download section and download the corresponding package from there.
+But libraries from other vendors are installed in the same way. Simply click on _"releases"_ and download the latest release or go to our Download section and download the corresponding package from there.
 
-Download first the zip folder for each needed library from its corresponding github repository. If you want to use SWAP with your panStamps (most probably) you will need to install this library at least.
+If you want to use SWAP with your panStamps (most probably) you will need to install this library at least.
 
 ![Arduino Include Library](http://panstamp.org/pictures/arduino_include_library.jpg)
 
