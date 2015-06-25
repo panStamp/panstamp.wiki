@@ -1,5 +1,5 @@
 * [Introduction](#introduction)
-* [Installing the board cores](#Installing-the-board-cores)
+* [Installing the board cores](#installing-the-board-cores)
 * [Installing the libraries](#installing-the-libraries)
 * [Installing the basic sample sketches](#installing-the-basic-sample-sketches)
 
