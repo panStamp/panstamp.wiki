@@ -41,4 +41,4 @@ This process usually takes some minutes on most computers and around ten minutes
 
 # Installation on other platforms
 
-Read [README.txt](https://github.com/panStamp/python_tools/blob/master) to see how to install the Python applications and modules step by step.
+Read [README.txt](https://github.com/panStamp/python_tools) to see how to install the Python applications and modules step by step.
