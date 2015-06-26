@@ -56,4 +56,4 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [openremote](http://www.openremote.com/), Open Source Home Automation software compatible with panStamp and SWAP and integrating with lagarto-swap
 * [Perl SWAP library](https://github.com/ntruchsess/panstamp/tree/device_panstamp/perl) by Norbert Truchsess
 * [Java panStamp library](https://github.com/GideonLeGrange/panstamp-java) by Gideon Le Grange
-* [Java panStamp tools][https://github.com/GideonLeGrange/panstamp-tools] by Gideon Le Grange
+* [Java panStamp tools](https://github.com/GideonLeGrange/panstamp-tools) by Gideon Le Grange
