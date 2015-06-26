@@ -76,7 +76,7 @@ The following is an example of a SWAP device, a dual temperature-humidity sensor
 
 The above device contains no configuration parameter. It simply provides two regular registers (voltage and temperature/humidity), with ID 11 and 12 respectively. Configuration registers are contained in the config section, not in regular as the rest of registers. Also note that basic parameters such us device address, network ID, or frequency channel are neither defined in this file (or any other definition file). This is simply because common configuration parameters are internally defined and managed by the panStamp firmware stack, as explained [here](How-the-SWAP-stack-works).
 
-But if you want to create a full-featured device definition file, with configuration parameters and regular endpoints, using this template is probably the best way to go. The [Chronos watch definition file](https://github.com/panStamp/panstamp/blob/master/devices/panStamp/chronos.xml) is also a good example of mixing configuration with sensor readings.
+But if you want to create a full-featured device definition file, with configuration parameters and regular endpoints, using this template is probably the best way to go. The [Chronos watch definition file](https://github.com/panStamp/devices/blob/master/panStamp/chronos.xml) is also a good example of mixing configuration with sensor readings.
 
 ## Registers endpoints and parameters
 
