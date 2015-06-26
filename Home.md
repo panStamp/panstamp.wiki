@@ -40,12 +40,19 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Temperature and humidity measurement with SI7021 I2C sensor](Temperature-and-humidity-measurement-with-SI7021-I2C-sensor)
 
 ## Links
+
 * [Download section](Downloads#python-applications)
 * [Commercial websites](http://www.panstamp.com/)
 * [Forums](http://www.panstamp.org/forum)
 * [panStamp web store](http://store.panstamp.com)
 * [Arduino official page](http://arduino.cc)
 * [Energia project](http://energia.nu)
+
+## Compatible third-party software and libraries
+
+* [embedXcode](http://embedxcode.weebly.com/), programming environment for OSX
 * [FHEM](http://fhem.de/fhem.html), Open Source Home Automation software compatible with panStamp and SWAP
-* [Perl SWAP library](https://github.com/ntruchsess/panstamp/tree/device_panstamp/perl/Device)
-* [Java panStamp library](https://github.com/GideonLeGrange/panstamp-java)
+* [Majordomo](http://majordomohome.com/), Open Source Home Automation software compatible with panStamp and SWAP and integrating with lagarto-swap
+* [Perl SWAP library](https://github.com/ntruchsess/panstamp/tree/device_panstamp/perl) by Norbert Truchsess
+* [Java panStamp library](https://github.com/GideonLeGrange/panstamp-java) by Gideon Le Grange
+* [Java panStamp tools][https://github.com/GideonLeGrange/panstamp-tools] by Gideon Le Grange
