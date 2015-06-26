@@ -8,7 +8,7 @@ panStamp provides a set of tools written in python compatible with our [SWAP pro
 
 This package consists of the following Python modules and applications:
 
-* [pyswap](https://github.com/panStamp/panstamp/tree/master/python/pyswap) - Python module adding support for SWAP to the rest of applications
+* [pyswap](https://github.com/panStamp/python_tools/tree/master/pyswap) - Python module adding support for SWAP to the rest of applications
 * [swapdmt](panstamp/wiki/SWAPdmt-(GUI-version)) - GUI version of our SWAP Device Management Tool
 * [swapdmt-cmd](SWAPdmt-(command-line-version)) - command-line version of our SWAP Device Management Tool
 * [lagarto](lagarto) - Lagarto open automation software
