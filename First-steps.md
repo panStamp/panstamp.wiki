@@ -8,10 +8,7 @@ These are some important steps to follow before you start using your panStamps:
 
 1- Install [Arduino 1.6 IDE](http://arduino.cc/en/main/Software). This is the only IDE compatible with our latest libraries and core files. It is also the only IDE compatible with both panStamp AVR and panStamp NRG. If you want to use your old Arduino 1.0.x IDE you can still do it but only with panStamp AVR and our older "all-in-one" Arduino library documented in our [old wiki](https://code.google.com/p/panstamp/).
 
-2- Download [panStamp's Arduino files](Downloads#patch-and-files-for-arduino), containing sample sketches and a patch for the Arduino 1.6 IDE. This patch will add the necessary board definitions, core files and libraries to the standard IDE in order to make it compatible with panStamp's family of boards. You can also `git clone` the base repository to download the full package, but you're going to have to build it.
-
-3- Uncompress the zip file and move the "arduino-1.6_patch" folder to the directory where Arduino-1.6 is installed. On OS X this folder should be _Contents/Resources/Java/_ for Arduino 1.6.2 and earlier, but for 1.6.3 it should be _Contents/Java/_. Then navigate to _arduino-1.6.XX/arduino-1.6_patch/_ from a terminal (console) and run install.sh or install.bat*, depending whether your OS is Linux/MacOS or Windows. Your Arduino IDE is now _panStamp-enabled_.
-*On windows, you may have to run the command as an administrator, depending on where your arduino folder is located
+2- Install the panStamp board files from the _Arduino Boards Manager_. You can follow [this step by step tutorial](Installing-panStamp-cores-and-libraries-for-Arduino).
 
 4- Depending on your model of panStamp (AVR or NRG), you have to select the correct board from Tools->Boards. Then open any of the sample sketches and program your module. Each sketch is designed to provide different functionality. Some of them use the SWAP protocol and other don't. Before starting a new development, try to identify which of the available sample sketches better fits your project and try to understand the code. This wiki will try to help you along this process but you can also read our [forums](http://www.panstamp.org/forum) and post your questions to them.
 
