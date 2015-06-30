@@ -10,7 +10,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Technical details](Technical-details)
   * [panStamp AVR](panStamp AVR.-Technical details)
   * [panStamp NRG](panStamp NRG.-Technical details)
-* [Installing panStamp cores and libraries for the Arduino IDE](Installing-panStamp-cores-and-libraries-for-Arduino)
+* [Installing panStamp cores and libraries from the Arduino IDE](Installing-panStamp-cores-and-libraries-for-Arduino)
 * [Working with panStamps: first steps](First steps)
 * [Antennae](Antennae)
 * [Modem and serial protocol](Modem and serial protocol)
