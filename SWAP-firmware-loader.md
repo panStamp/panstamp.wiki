@@ -13,15 +13,17 @@ SWAP firmware loader (or RF loader as named in the [source files](https://github
 
 # Installation
 
+This process has to be done out of the Arduino IDE, from a system terminal or console
+
 * Plug your panStamp onto a panStick and connect it to a USB port
 * Enter arduino/hardware/panstamp/msp430/bootloaders/rf and open Makefile
 * In Makefile edit "SERPORT" and "TOOLCHAIN" according to the serial port where your panStamp is connected
-* Run "make" for compiling
+* From the system terminal, run "make" for compiling
 * Run "make bsl-flash" to install the bootloader into your panStamp NRG 1.1 or "make gdb-flash" for panStamp NRG 1.0
 
 # Building compatible images from Arduino
 
-In order to build HEX files compatible with the wireless bootloader you need to turn on this option from "Tools->Wireless bootloader" and then compile from "Sketch->Verify/Compile" or with Ctrl+R. Arduino will store the hex file in a temporary directory. Enable compilation verbose from "File->Preferences" before compiling to show the location of the binary files in your computer.
+In order to build HEX files compatible with the wireless bootloader we need to go back to the Arduino IDE. Turn on the "Wireless bootloader" option from "Tools->Wireless bootloader" and then compile from "Sketch->Verify/Compile" or with Ctrl+R. Arduino will store the hex file in a temporary directory. Enable compilation verbose from "File->Preferences" before compiling to show the location of the binary files in your computer. This HEX file is prepared to work with the wireless uploader that you flashed into your module in the installation step.
 
 ![Arduino wireless bootloader menu](http://www.panstamp.org/pictures/arduino_wirelessboot_option.png)
 
