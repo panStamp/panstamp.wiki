@@ -9,7 +9,7 @@
 
 # Introduction
 
-SWAP firmware loader (or RF loader as named in the [source files](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/hardware/panstamp/msp430/bootloaders/rf)) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending. Thus, all the chapters below make reference to the NRG platform.
+SWAP firmware loader (or RF loader as named in the [source files](https://github.com/panStamp/arduino_nrg/tree/master/bootloaders/rf)) is a wireless bootloader developed to download code from a central server in the SWAP network. This wireless bootloader is only compatible with panStamp NRG. Adding support on the AVR modules for this bootloader is still pending. Thus, all the chapters below make reference to the NRG platform.
 
 # Installation
 
