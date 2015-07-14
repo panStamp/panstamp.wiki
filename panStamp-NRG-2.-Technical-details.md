@@ -58,13 +58,13 @@ panStamp NRG can be programmed in three different ways.
 
 The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
 
-![panStamp NRG - SBW programming](http://www.panstamp.org/pictures/panstamp_nrg_2__sbw_programming.jpg.png)
+![panStamp NRG - SBW programming](http://www.panstamp.org/pictures/panstamp_nrg_2__sbw_programming.jpg)
 
 ## Serial programming
 
 panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
 
-![panStamp NRG - Serial programming](http://www.panstamp.org/pictures/panstamp_nrg_2__serial_programming.jpg.png)
+![panStamp NRG - Serial programming](http://www.panstamp.org/pictures/panstamp_nrg_2__serial_programming.jpg)
 
 ## Wireless programming
 
