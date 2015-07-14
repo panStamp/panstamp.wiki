@@ -14,7 +14,7 @@ panStamps AVR are small wireless modules programmable from the Arduino IDE. Each
 ![panStamps: miniaturized wireless modules](http://www.panstamp.org/pictures/panstamps.png)
 
 ## Specifications
-* Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
+* Dimensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
 * MCU: Atmega328p
 * Radio chip: CC1101 (Texas Instruments)
 * Speed: 8MHz
