@@ -11,7 +11,7 @@
 NRG modules share the same footprint and similar pinout as the AVR model but use a MCP430 core instead of an Atmega MCU. Optionally, panStamp can include an on-board 3-axis accelerometer and a temperature-humidity sensor.
 
 ## Specifications
-* Dimmensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
+* Dimensions: 0.7 x 1.2 in (17.7 x 30.5 mm)
 * MCU: CC430F5137 (MSP430 core + CC11XX radio SOC)
 * Speed: Programmable speed between 8MHz and 24MHz
 * Flash: 32KB
