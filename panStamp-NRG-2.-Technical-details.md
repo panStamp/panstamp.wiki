@@ -2,6 +2,8 @@
 
 NRG 2 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC, this module provides precise 12-bit analog inputs, digital ports, real-time clock and many other useful tools for most challenging wireless telemetry and control projects. NRG 2 is also programmable from Arduino IDE 1.6.x.
 
+Unlike NRG 1, NRG 2 does not provide any on-board sensor, making all analog inputs available in the pinout. A variety of sensors and actuators can be attached to these modules by means of carrier boards.
+
 # Specifications
 
 * Dimensions: 0.63 x 0.86 in (16 x 22 mm)
@@ -23,3 +25,44 @@ NRG 2 is panStamp's most powerful wireless module. Based on the popular CC430F51
 * On-board LED
 * Footprint for SMA edge connector
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
+
+![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_nrg_2.0_00_s.jpg)
+
+# Pin mapping
+
+![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_nrg_2_pinout.jpg)
+
+One of the great things about the CC430 processor is that digital functions (green lines) can be moved to any P1 or P2 pin. Green text shows the default position of these functions.
+
+Digital pins 16 to 22 (port 3) can not be interrupted by pin level changes during sleep mode. The rest of pins can be used with attachInterrupt and can wake-up the module from deep sleep mode.
+
+All GND pins are internally connected to ground (0 V).
+
+# Memory Organization
+
+The following table shows how the memory of the CC430F5137 MCU is distributed:
+
+![CC430F5137 memory organization](http://www.panstamp.org/pictures/cc430_memory.png)
+
+One of the interesting things about the MSP430 architecture is that Flash and RAM share a common addressing schema so that we can access address locations in the same way, regardless of the nature of the memory. This is really appreciated for example when a given constant variable needs to be permanently located in flash since this variable will never be copied into RAM by the stack.
+
+# Info memory
+
+CC430 processors do not include EEPROM space. Instead, they provide a special region in Flash to store configurations. This region is called info memory and is 512 bytes long in the CC430F5137 MCU. The panStamp library provides the necessary functions to use this info space as any other EEPROM-based region.
+
+# Programming methods
+
+panStamp NRG can be programmed in three different ways. The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
+
+On the other hand, panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
+
+The following is the necessary wiring diagram according of the programming method being used:
+
+![panStamp NRG - programming methods](http://www.panstamp.org/pictures/nrg_pgm_layout_1.1.png)
+
+Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
+
+Like the AVR version of panStamp, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
+
+# Files
+[Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
