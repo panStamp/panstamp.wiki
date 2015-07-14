@@ -71,4 +71,4 @@ panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kin
 Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
 
 # Files
-[Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
+[Schematics](https://github.com/panStamp/kicad/blob/master/panstamp-nrg2/panstamp-nrg2.pdf) (pdf)
