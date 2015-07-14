@@ -1,6 +1,6 @@
 # Introduction
 
-NRG 2 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC, this module provides precise 12-bit analog inputs, digital ports, real-time clock and many other useful tools for most challenging wireless telemetry and control projects. NRG 2 is also programmable from Arduino IDE 1.6.x.
+NRG 2 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC, this module provides precise 12-bit analog inputs, digital ports, real-time clock and many other useful tools for most challenging wireless telemetry and control projects. NRG 2 is also programmable from Arduino IDE 1.6.x. Most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
 
 Unlike NRG 1, NRG 2 does not provide any on-board sensor, making all analog inputs available in the pinout. A variety of sensors and actuators can be attached to these modules by means of carrier boards.
 
@@ -52,17 +52,23 @@ CC430 processors do not include EEPROM space. Instead, they provide a special re
 
 # Programming methods
 
-panStamp NRG can be programmed in three different ways. The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
+panStamp NRG can be programmed in three different ways.
 
-On the other hand, panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
+## SBW programming
 
-The following is the necessary wiring diagram according of the programming method being used:
+The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
 
-![panStamp NRG - programming methods](http://www.panstamp.org/pictures/nrg_pgm_layout_1.1.png)
+![panStamp NRG - SBW programming](http://www.panstamp.org/pictures/panstamp_nrg_2__sbw_programming.jpg.png)
+
+## Serial programming
+
+panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
+
+![panStamp NRG - Serial programming](http://www.panstamp.org/pictures/panstamp_nrg_2__serial_programming.jpg.png)
+
+## Wireless programming
 
 Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
-
-Like the AVR version of panStamp, most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp library and core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
 
 # Files
 [Schematics](http://www.panstamp.org/schematics/panstamp-nrg.pdf) (pdf)
