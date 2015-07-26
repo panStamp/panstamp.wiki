@@ -1,10 +1,7 @@
 * [Introduction](#introduction)
 * [Specifications](#specifications)
 * [Pin mapping](#pin-mapping)
-* [Programming panStamps](#programming-panStamps)
-* [Serial programming](#serial-programming)
-* [In-Circuit programming (ICP)](#introduction)
-* [In-Circuit programming (ICP)](#in-circuit-programming-(icp))
+* [Programming](#programming)
 * [Stack and wireless protocol](#stack-and-wireless-protocol)
 * [Bootloader](#bootloader)
 * [Files](#files)
@@ -37,7 +34,7 @@ Sample sketches and libraries use either the Arduino pin naming, panStamp pin nu
 
 ![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_avr_2_pinout.jpg)
 
-## Programming panStamps
+## Programming
 
 Serial programming is the recommended way for programming panStamps, Like Arduinos, panStamps can be programmed serially, through the UART. In order to interface the panStamp UART from your computer, a panStick or any other USB-TTL or RS232-TTL adapter has to be used.
 
