@@ -34,7 +34,6 @@ Unlike NRG 1, NRG 2 does not provide any on-board sensor, making all analog inpu
 * Communication length: 200m in open spaces at 0dBm with pigtail antenna
 * 128-bit AES Security Encryption
 * On-board LED
-* Footprint for SMA edge connector
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
 
 ![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_nrg_2.0_00_s.jpg)
