@@ -5,7 +5,7 @@
 
 # Introduction
 
-Starting from version 1.6.4 of Arduino, third-party boards can be installed from the Boards Manager. This is a fantastic features since panStamp and other vendors can maintain their own servers and ask the Arduino IDE to download the board cores from there.
+Starting from version 1.6.4 of [Arduino](https://www.arduino.cc/), third-party boards can be installed from the Boards Manager. This is a fantastic features since panStamp and other vendors can maintain their own servers and ask the Arduino IDE to download the board cores from there.
 
 # Installing the board cores
 
