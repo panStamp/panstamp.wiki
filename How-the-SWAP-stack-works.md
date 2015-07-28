@@ -90,7 +90,7 @@ The above macro automatically adds the main [standard registers](Standard-SWAP-r
 
 Reviewing some real code is maybe the best way to understand these concepts. Any _regtable.ino_ file from any of the available sample sketches will show you how to define custom registers and create your own _getter_/_setter_ callback functions.
 
-For example, from the "ntc" sample code: [regtable.ino](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/ntc/regtable.ino)
+For example, from the "ntc" sample code: [regtable.ino](https://github.com/panStamp/swap/tree/master/examples/ntc/regtable.ino)
 
 ## More details
 
