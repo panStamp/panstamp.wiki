@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [Specifications](#specifications)
 * [Pin mapping](#pin-mapping)
+* [Footprint](#footprint)
 * [Memory Organization](#memory-organization)
 * [Info memory](#info-memory)
 * [Programming methods](#programming-methods)
@@ -47,6 +48,10 @@ One of the great things about the CC430 processor is that digital functions (gre
 Digital pins 16 to 22 (port 3) can not be interrupted by pin level changes during sleep mode. The rest of pins can be used with attachInterrupt and can wake-up the module from deep sleep mode.
 
 All GND pins are internally connected to ground (0 V).
+
+# Footprint
+
+![SMT footprint](http://panstamp.org/pictures/panstamp_2_size.jpg)
 
 # Memory Organization
 
