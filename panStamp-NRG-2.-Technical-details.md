@@ -10,7 +10,7 @@
  * [Wireless programming](#wireless-programming)
 * [Files](#files)
 
-# Introdction
+# Introduction
 
 NRG 2 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC, this module provides precise 12-bit analog inputs, digital ports, real-time clock and many other useful tools for most challenging wireless telemetry and control projects. NRG 2 is also programmable from Arduino IDE 1.6.x. Most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries.
 
