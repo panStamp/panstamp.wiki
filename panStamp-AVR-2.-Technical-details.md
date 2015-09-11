@@ -5,7 +5,7 @@
 * [Programming](#programming)
 * [Stack and wireless protocol](#stack-and-wireless-protocol)
 * [Bootloader](#bootloader)
-* [Files](#files)
+* [Links](#links)
 
 # Introduction
 panStamp AVR 2 is a small wireless modules programmable from the Arduino IDE. Each module contains an Atmega328p MCU and a Texas Instruments CC1101 RF interface, providing the necessary connectivity and processing power to create autonomous low-power wireless motes. Everything contained into a compact 34-pin SMT module, the same form-factor and pinout being used by panStamp NRG 2.
@@ -58,4 +58,5 @@ panStamps come with optiboot preinstalled. Fuse values are listed here:
 
 # Files
 * [Schematics](https://github.com/panStamp/kicad/blob/master/panstamp-avr2/panstamp.pdf) (pdf)
+* [Link to the web store](http://panstamp.com/store/index.php?id_product=48&controller=product)
 
