@@ -56,7 +56,7 @@ panStamps come with optiboot preinstalled. Fuse values are listed here:
 * High = 0xDA
 * Low = 0xE2
 
-# Files
+# Links
 * [Schematics](https://github.com/panStamp/kicad/blob/master/panstamp-avr2/panstamp.pdf) (pdf)
 * [Link to the web store](http://panstamp.com/store/index.php?id_product=48&controller=product)
 
