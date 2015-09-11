@@ -1,4 +1,8 @@
-[Introduction](#introduction)
+* [Introduction](#introduction)
+* [Pinout and ports](#pinout-and-ports)
+* [Hardware specifications](#hardware-specifications)
+* [panStick as a serial modem](#panstick-as-a-serial-modem)
+* [Links](#links)
 
 # Introduction
 
