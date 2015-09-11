@@ -10,7 +10,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Technical details](Technical-details)
   * [panStamp NRG 2 ](panStamp NRG 2.-Technical details)
   * [panStamp AVR 2 ](panStamp AVR 2.-Technical details)
-  * [panStick](panStick-4)
+  * [panStick - USB carrier board for panStamp](panStick-4)
   * [panStamp NRG (obsolete)](panStamp NRG.-Technical details)
   * [panStamp AVR (obsolete)](panStamp AVR.-Technical details)
 * [Installing panStamp cores and libraries from the Arduino IDE](Installing-panStamp-cores-and-libraries-for-Arduino)
