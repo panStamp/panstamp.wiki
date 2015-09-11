@@ -1,3 +1,5 @@
+[Introduction](#introduction)
+
 # Introduction
 
 panStick is a special USB-UART gateway designed for panStamp 2. It provides the necessary footprint to include a panStamp (NRG or AVR) and can also be used without a wireless module, by stacking or plugging under or onto other carrier boards. This gateway can be used as either a serial programmer and as a serial modem for wireless networks.
