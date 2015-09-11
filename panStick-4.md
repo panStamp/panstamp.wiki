@@ -24,6 +24,7 @@ panStick 4 has the same pinout as the rest of mini-carrier boards. This means th
 
 Apart from using panStick to program panStamps, it can be used as a serial interface to communicate with wireless networks from a serial terminal SWAPdmt, lagarto-swap, fhem, OpenHAB or your custom software. In order to do this, you have to program your on-board panStamp with our [modem](https://github.com/panStamp/panstamp_sketches/tree/master/modem) sample application and place the manual switch on the right position (opposite to "PR"). You can read about our serial protocol and AT commands [here](https://github.com/panStamp/panstamp/wiki/Modem%20and%20serial%20protocol).
 
-# Files
+# Links
 
-[Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-usb-ft231/cb-usb.pdf)
+* [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-usb-ft231/cb-usb.pdf)
+* [Link to the web store](http://panstamp.com/store/index.php?id_product=50&controller=product)
