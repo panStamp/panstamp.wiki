@@ -1,0 +1,42 @@
+* [Introduction](#introduction)
+* [Pinout and ports](#pinout-and-ports)
+* [Hardware specifications](#hardware-specifications)
+* [panStick as a serial modem](#panstick-as-a-serial-modem)
+* [Links](#links)
+
+# Introduction
+
+Minibat is a simple battery-powered carrier board designed to host a panStamp and one or multiple sensors. Minibat can also be used as a DIP adapter for panStamp and is pin-compatible with other mini-carrier boards made by the company. This means that minibat can be stacked on top of a panStick or plugged onto a bread board during the prototyping process.
+ 
+# Pinout and ports
+
+Minibat has the same pinout as the rest of mini-carrier boards. This means that minibat can be stacked under (or onto) other carrier boards, as far as only one of the carrier boards has a panStamp module assembled.
+
+![panStick 4 pinout and ports](http://panstamp.org/pictures/minibat_pinout.jpg)
+
+# Hardware specifications
+
+* Size: 1.0 x 2.2 in (25.4 x 55.8 mm)
+* Pin spacing: 0.1 in (2.54 mm)
+* Optional on-board sensors:
+  * 10KOhm NTC temperature sensor
+  * SI7021 I2C humidity/temperature sensor
+  * BMP180 I2C pressure/temperature sensor
+  * lSM9DS0 I2C accelerometer/gyroscope/magnetometer sensor
+* Default input voltage (Vcc): 2.0 to 3.6 VDC
+* Optional input voltages:
+  * 2.7V to 13.2V with MCP1702 LDO
+  * 0.8V to 3.3V with MAX1724 boost regulator
+ 
+# Available sketches
+
+Minibat works with different sample sketches, depending on the sensor mounted on the board.
+
+* With on-board 10KOhm NTC -> [ntc sample sketch](https://github.com/panStamp/swap/tree/master/examples/ntc)
+* With on-board SI7021 humidity/temperature sensor -> [htusensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/htusensor)
+* With on-board BMP180 pressure/temperature sensor -> [bmpsensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/bmpsensor)
+
+# Links
+
+* [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-minibat/cb-minibat.pdf)
+* [Link to the NTC version in the web store](http://panstamp.com/store/index.php?id_product=50&controller=product)
