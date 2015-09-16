@@ -1,18 +1,20 @@
 * [Introduction](#introduction)
 * [Pinout and ports](#pinout-and-ports)
 * [Hardware specifications](#hardware-specifications)
-* [panStick as a serial modem](#panstick-as-a-serial-modem)
+* [Available sketches](#available-sketches)
 * [Links](#links)
 
 # Introduction
 
 Minibat is a simple battery-powered carrier board designed to host a panStamp and one or multiple sensors. Minibat can also be used as a DIP adapter for panStamp and is pin-compatible with other mini-carrier boards made by the company. This means that minibat can be stacked on top of a panStick or plugged onto a bread board during the prototyping process.
- 
+
+![minibat carrier board](http://panstamp.org/pictures/minibat_01.jpg)
+
 # Pinout and ports
 
 Minibat has the same pinout as the rest of mini-carrier boards. This means that minibat can be stacked under (or onto) other carrier boards, as far as only one of the carrier boards has a panStamp module assembled.
 
-![panStick 4 pinout and ports](http://panstamp.org/pictures/minibat_pinout.jpg)
+![minibat pinout and ports](http://panstamp.org/pictures/minibat_pinout.jpg)
 
 # Hardware specifications
 
