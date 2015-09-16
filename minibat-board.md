@@ -41,4 +41,5 @@ Minibat works with different sample sketches, depending on the sensor mounted on
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-minibat/cb-minibat.pdf)
-* [Link to the NTC version in the web store](http://panstamp.com/store/index.php?id_product=50&controller=product)
+* [Link to the NTC version in the web store](http://panstamp.com/store/index.php?id_product=55&controller=product)
+* [Link to the SI7021 version in the web store](http://panstamp.com/store/index.php?id_product=56&controller=product)
