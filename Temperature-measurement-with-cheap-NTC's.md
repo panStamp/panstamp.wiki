@@ -17,7 +17,7 @@ The simplest thermistors circuit consists of a thermistor and a series resistor.
  * 10 Kohm 1% thermistor
  * 10 Kohm 1% series resistor
 
-[Minibat NTC](minibat-board) includes SM0603 footprints for a NTC circuit. We [sell this board](http://panstamp.com/store/index.php?id_product=55&controller=product) with the NTC circuit in place.
+[Minibat NTC](minibat-board) includes SM0603 footprints for a NTC circuit. panStamp [sell this board](http://panstamp.com/store/index.php?id_product=55&controller=product) with the NTC circuit in place.
 
 ![minibat with on-board NTC](http://www.panstamp.org/pictures/minibat_ntc_2.jpg)
 
