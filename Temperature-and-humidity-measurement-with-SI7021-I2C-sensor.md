@@ -12,23 +12,21 @@ This sensor is pin and software compatible with [HTU21D](http://www.meas-spec.co
 
 # Wiring
 
-[panStamp NRG](panStamp%20NRG.-Technical%20details) provides a footprint for the SI7021 sensor and a decoupling capacitor.
+[Minibat SI7021](minibat-board) provides a footprint for the SI7021 sensor and a decoupling capacitor.
 
-![panStamp NRG with on-board SI7021](http://www.panstamp.org/pictures/panStamp_NRG_si7021_00.jpg)
-
-In case you want to integrate the sensor with a [panStamp AVR](panStamp%20AVR.-Technical%20details) or you don't feel comfortable with SMD soldering, [Sparkfun's HTU21D](https://www.sparkfun.com/products/12064) breakout board can be used instead.
+![minibat with on-board NTC](http://www.panstamp.org/pictures/minibat_si7021_2.jpg)
 
 # Power
 
 SI7021 and HTU21D can be powered from a wide voltage range so sensor and panStamp can share the same source of power. Standby current is very low so we don't need to unpower the sensor during the sleeping periods.
 
-![panStamp NRG powered from CR2032 battery](http://www.panstamp.org/pictures/panstamp_nrg_03_s.jpg)
+![minibat with panStamp NRG powered from a couple of AAA batteries](http://www.panstamp.org/pictures/minibat_01.jpg)
 
 A panStamp + SI7021 circuit can be typically powered from a 3V battery. Current consumption is under 2 uAmps during sleep mode and around 30 mAmps when measuring and transmitting.
 
 # Sample code
 
-We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [htusensor](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/sketches/htusensor). This sketch is quite simple. It relies on [Sparkfun's Arduino library](https://github.com/sparkfun/HTU21D_Breakout) and our [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
+We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [htusensor](https://github.com/panStamp/swap/tree/master/examples/htusensor). This sketch is quite simple. It relies on [Sparkfun's Arduino library](https://github.com/sparkfun/HTU21D_Breakout) and our [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
 
 # SWAP packets
 
