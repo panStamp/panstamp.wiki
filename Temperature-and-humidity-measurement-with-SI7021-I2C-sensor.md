@@ -14,7 +14,7 @@ This sensor is pin and software compatible with [HTU21D](http://www.meas-spec.co
 
 [Minibat SI7021](minibat-board) provides a footprint for the SI7021 sensor and a decoupling capacitor.
 
-![minibat with on-board NTC](http://www.panstamp.org/pictures/minibat_si7021_2.jpg)
+![minibat with on-board Si7021 humidity+temperature sensor](http://www.panstamp.org/pictures/minibat_si7021_2.jpg)
 
 # Power
 
