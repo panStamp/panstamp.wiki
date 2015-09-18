@@ -12,7 +12,7 @@ This sensor is pin and software compatible with [HTU21D](http://www.meas-spec.co
 
 # Wiring
 
-[Minibat SI7021](minibat-board) provides a footprint for the SI7021 sensor and a decoupling capacitor. panStamp sells this board with the sensor assembled so that you only have to assemble the panStamp module onto the carrier board and then program the module as explained later.
+[Minibat SI7021](minibat-board) provides a footprint for the SI7021 sensor and a decoupling capacitor. panStamp [sells this board](http://panstamp.com/store/index.php?id_product=56&controller=product) with the sensor assembled so that you only have to assemble the panStamp module onto the carrier board and then program the module as explained later.
 
 ![minibat with on-board Si7021 humidity+temperature sensor](http://www.panstamp.org/pictures/minibat_si7021_2.jpg)
 
