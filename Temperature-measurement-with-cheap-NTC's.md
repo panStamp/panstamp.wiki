@@ -17,28 +17,21 @@ The simplest thermistors circuit consists of a thermistor and a series resistor.
  * 10 Kohm 1% thermistor
  * 10 Kohm 1% series resistor
 
-[panStamp NRG](panStamp%20NRG.-Technical%20details) includes SM0603 footprints for a NTC circuit on the bottom side. In case you are using a [panStamp AVR](panStamp%20AVR.-Technical%20details) or you don't feel comfortable with SMD soldering, external through-hole components can be used instead.
+[Minibat NTC](minibat-board) includes SM0603 footprints for a NTC circuit. We [sell this board](http://panstamp.com/store/index.php?id_product=55&controller=product) with the NTC circuit in place.
 
-![panStamp NRG with on-board NTC](http://www.panstamp.org/pictures/panStamp_NRG_ntc_00.jpg)
+![minibat with on-board NTC](http://www.panstamp.org/pictures/minibat_ntc_2.jpg)
 
 # Power
 
 Our NTC circuit can be powered from any voltage so sensor and panStamp can share the same source of power. This lets us power the NTC from an output pin for example and, as result, we can power the whole wireless module from a simple 3V battery. This makes this wireless temperature sensor really simple, cheap and low-power. Current consumption is under 2 uAmps during sleep mode and around 30 mAmps when measuring and transmitting.
 
-![panStamp NRG powered from CR2032 battery](http://www.panstamp.org/pictures/panstamp_nrg_03_s.jpg)
+![minibat with panStamp NRG powered from a couple of AAA batteries](http://www.panstamp.org/pictures/minibat_01.jpg)
 
 # Sample code
 
-We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [ntc](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/sketches/ntc) for the pinout shown in the above picture. If you use any other I/O pins from your module then you will have to change the code accordingly in ntc.ino.
+We provide a [SWAP](Simple%20Wireless%20Abstract%20Protocol)-compatible sample application called [ntc](https://github.com/panStamp/swap/tree/master/examples/ntc). This application or sketch works out of the box with minibat-ntc so no other changes have to be made in the code.
 
-```C++
-// Digital output used to power the thermistor circuit
-#define NTC_POWER_PIN         10
-// Analog pin used to read the NTC
-#define NTC_PIN               A1
-```
-
-This code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/panstamp/tree/master/arduino-1.6/arduino-1.6_patch/libraries/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
+Thes code is quite simple. It relies on our [thermistor library](https://github.com/panStamp/thermistor) and [SWAP stack](How-the-SWAP-stack-works). If you don't want to dive into the code, simply grab the application into your panStamp and configure your desired transmission interval from [SWAPdmt](SWAPdmt-(command-line-version)).
 
 # SWAP packets
 
