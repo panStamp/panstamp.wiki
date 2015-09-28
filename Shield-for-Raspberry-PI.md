@@ -35,3 +35,4 @@ After running through the hwclock guide, run 'sudo update-rc.d hwclock.sh enable
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/rpishield/rpishield.pdf)
+* [Webstore](http://panstamp.com/store/index.php?id_product=24&controller=product)
