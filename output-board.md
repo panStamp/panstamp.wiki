@@ -8,7 +8,7 @@
 
 output-board features eight 10A relays and four 0-10V proportional outputs, making this board really suitable to control loads wirelessly. 
  
-Relays are rated for AC mains use but you should only consider connecting relay outputs to mains if you really have the necessary skills and experience. Mains voltage can kill so proceed at your own risk.
+**Relays are rated for AC mains use but you should only consider connecting relay outputs to mains if you really have the necessary skills and experience. Mains voltage can kill so proceed at your own risk.**
 
 ![output-board](http://panstamp.org/pictures/output-board_2_04.jpg)
 
