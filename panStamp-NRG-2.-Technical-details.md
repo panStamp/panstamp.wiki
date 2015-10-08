@@ -51,7 +51,7 @@ All GND pins are internally connected to ground (0 V).
 
 # Footprint
 
-![SMT footprint](http://panstamp.org/pictures/panstamp_2_size.jpg)
+![SMT footprint](http://panstamp.org/pictures/panstamp_2_shape_and_footprint.jpg)
 
 # Memory Organization
 
