@@ -52,6 +52,6 @@ In order to install a library, open the Library Manager from _Sketch->Include Li
 
 # Installing the basic sample sketches
 
-Sample sketches for panStamp need to be downloaded apart. Visit our [Download section](Downloads#sample-sketches-for-arduino-ide) or click on "releases" from [our repository in Github](https://github.com/panStamp/panstamp_sketches)
+Sample sketches for panStamp need to be downloaded apart. They can be downloaded from their [repository](https://github.com/panStamp/panstamp_sketches).
 
 Note than SWAP applications are not contained in this package. Instead, the SWAP reference sketches are located in the _"examples"_ folder of the [SWAP library](https://github.com/panStamp/swap).
