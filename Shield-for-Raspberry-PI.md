@@ -25,7 +25,7 @@ The shield includes a real time IC (Maxim DS1338) with battery backup so that we
 
 The shield can be programmed with a panStick by means of a pin row (P2) available on-board. The following diagram shows the pinout of this connector and how a panStick can sit onto it. Remember the panStick can not contain a panStamp in order to program other boards.
 
-![minibat carrier board](http://panstamp.org/pictures/rpi_shield_pinout.jpg)
+![Programming pinout](http://panstamp.org/pictures/rpi_shield_pinout.jpg)
 
 # Available sketches
 
