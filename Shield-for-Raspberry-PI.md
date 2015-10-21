@@ -11,7 +11,7 @@ panStamp shield for Raspberry PI is an elegant way to add low-power wireless con
  
 This shield also includes a real time IC with battery backup so that we no longer depend on remote NTP servers and Internet connections to get the current time, even after an outage.
 
-![minibat carrier board](http://panstamp.org/pictures/rpi2_01.jpg)
+![panStamp shield for Raspberry PI](http://panstamp.org/pictures/rpi2_01.jpg)
 
 # Hardware specifications
 
