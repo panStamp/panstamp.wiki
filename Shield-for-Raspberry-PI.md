@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Hardware specifications](#hardware-specifications)
+* [Programming port](#programming-port)
 * [Available sketches](#available-sketches)
 * [Configuration](#configuration)
 * [Links](#links)
@@ -19,6 +20,12 @@ This shield also includes a real time IC with battery backup so that we no longe
 * Size: 50 x 42 mm
  
 The shield includes a real time IC (Maxim DS1338) with battery backup so that we don't depend on remote NTP servers and Internet connections to get the current time, even after a power outage.
+
+# Programming port
+
+The shield can be programmed with a panStick by means of a pin row (P2) available on-board. The following diagram shows the pinout of this connector and how a panStick can sit onto it. Remember the panStick can not contain a panStamp in order to program other boards.
+
+![minibat carrier board](http://panstamp.org/pictures/rpi_shield_pinout.jpg)
 
 # Available sketches
 
