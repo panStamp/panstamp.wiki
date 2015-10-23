@@ -31,7 +31,7 @@ Unlike NRG 1, NRG 2 does not provide any on-board sensor, making all analog inpu
 * Tx current: 36 mA max
 * Sleep current: 1-2 uA
 * Maximum Tx power: +12 dBm
-* RF bands: 868/905/915/918 MHz ISM bands
+* RF bands: 433/868/905/915/918 MHz ISM bands
 * Communication length: 200m in open spaces at 0dBm with pigtail antenna
 * 128-bit AES Security Encryption
 * On-board LED
