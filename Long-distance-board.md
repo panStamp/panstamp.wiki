@@ -12,6 +12,8 @@ LD-Board (or _Long Distance Board_) is our most powerful radio machine. Relying 
 
 With this carrier board several Kilometers can be achieved if there is a good line of sight. We got up to 2 Km at 38 Kbps and 868 MHz but stopped our tests there due to the lack of space - We had to go behind the mountains and then the line of sight was going to be lost. If the transmission speed is also lowered, this distance will be even longer.
 
+This carrier board works only on the 863-928 MHz band. It does not work for 433 MHz.
+
 According to most international/national regulations, this level of transmission power has to be taken under special care. You can not leave a node transmitting all the time at the maximum power for example. Moreover, in Europe this module should be shielded in some way if you plan to used it in a certified network. Simply understand that LD-board is a prototyping board and that it does not intend to become an end-device.
 
 # Pinout and ports
@@ -30,6 +32,7 @@ Digital pins 18, 19 and 20 are internally used to drive the CC1190 IC so please 
 * Integrated LNA (Low Noise Amplifier): 6 dB typical sensitivity improvement
 * Input voltage (Vcc): 2.0 to 3.6 VDC
 * Less than 5 uA in sleep mode
+* Compatible with our 8678 and 915 MHz modules
  
 # Available sketches
 
