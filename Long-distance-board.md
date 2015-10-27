@@ -12,7 +12,7 @@ LD-Board (or _Long Distance Board_) is our most powerful radio machine. Relying 
 
 With this carrier board several Kilometers can be achieved if there is a good line of sight. We got up to 2 Km at 38 Kbps and 868 MHz but stopped our tests there due to the lack of space - We had to go behind the mountains and then the line of sight was going to be lost. If the transmission speed is also lowered, this distance will be even longer.
 
-According to most international/national regulations, this level of transmission power has to be taken under special care. You can not leave a node transmitting all the time for example at the maximum power. Moreover, in Europe this module should be shielded in some way if you plan to used it in a certified network. Simply understand that LD-board is a prototyping board and does it does not intend to become an end-device.
+According to most international/national regulations, this level of transmission power has to be taken under special care. You can not leave a node transmitting all the time at the maximum power for example. Moreover, in Europe this module should be shielded in some way if you plan to used it in a certified network. Simply understand that LD-board is a prototyping board and that it does not intend to become an end-device.
 
 # Pinout and ports
 
