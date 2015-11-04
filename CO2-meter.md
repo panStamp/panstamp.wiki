@@ -9,7 +9,7 @@
 CO2-meter is a battery-powered carrier board designed to host a panStamp, a [CoZIR CO2 sensor](http://www.co2meter.com/collections/co2-sensors/products/cozir-0-2-co2-sensor) and a [SI7021 Temperature+Humidity sensor](http://www.silabs.com/products/sensors/humidity-sensors/Pages/si7013-20-21.aspx). The whole can be used as a wireless air quality sensor for indoor spaces, where monitoring the CO2 level is necessary.
 
 ![CO2 meter carrier board](http://panstamp.org/pictures/co2meter_01.JPG = 300x400)
-<img src="http://panstamp.org/pictures/co2meter_01.JPG" alt="CO2 meter carrier board" style="width: 200px;"/>
+<img src="http://panstamp.org/pictures/co2meter_01.JPG" alt="CO2 meter carrier board" width="200px"/>
 
 # Pinout and ports
 
