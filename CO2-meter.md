@@ -24,6 +24,7 @@ The current version of the board provides no way to disconnect Rx (UART) from th
 
 * Size: 2.9 x 3.7 in (75 x 95 mm)
 * Pin spacing: 0.1 in (2.54 mm)
+* Current consumption: Less than 5 uA in sleep mode. 40 mA in active mode.
 * On-board sensors:
   * [SI7021 I2C humidity/temperature sensor](http://www.silabs.com/products/sensors/humidity-sensors/Pages/si7013-20-21.aspx)
     *  ± 3% RH (max), 0–80% RH
@@ -34,7 +35,7 @@ The current version of the board provides no way to disconnect Rx (UART) from th
     * ±50 ppm accuracy
     * 33 mA peak current
 * Input voltage (Vcc): 2.0 to 3.6 VDC
- 
+
 # Available sketches
 
 CO2-meter works out-of-the-box with the [co2meter sketch](https://github.com/panStamp/swap/tree/master/examples/co2meter)
