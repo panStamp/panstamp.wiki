@@ -15,6 +15,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
   * [minibat carrier board](minibat-board)
   * [output-board](output board)
   * [Long distance board](Long distance board)
+  * [CO2 meter board](CO2 meter)
   * [panStamp NRG (obsolete)](panStamp NRG.-Technical details)
   * [panStamp AVR (obsolete)](panStamp AVR.-Technical details)
 * [Installing panStamp cores and libraries from the Arduino IDE](Installing-panStamp-cores-and-libraries-for-Arduino)
