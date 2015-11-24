@@ -66,4 +66,4 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Forums](http://www.panstamp.org/forum)
 * [panStamp web store](http://store.panstamp.com)
 * [Energia project](http://energia.nu)
-* [Fruit's blog](http://www.ply.me.uk/bits_and_pieces/panStamp.html#Developing)
+* [Fruit's blog](http://www.ply.me.uk/bits_and_pieces/panStamp.html)
