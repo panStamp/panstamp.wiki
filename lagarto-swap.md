@@ -18,7 +18,7 @@
 
 # Introduction
 
-_Lagarto-SWAP_ is a daemon process written in Python that interacts between any SWAP network and the IP world. This process relies on [pyswap](https://github.com/panStamp/python_tools/tree/master/pyswap) and takes advantage of the whole functionality provided by the python library. On the IP side, _lagarto-swap_ provides HTTP and MQTT interfaces so the process can talk to almost any automation software available nowadays.
+_Lagarto-SWAP_ is a daemon process written in Python that interacts between any SWAP network and the IP world. This process relies on [pyswap](https://github.com/panStamp/python_tools/tree/master/pyswap) and takes advantage of the whole functionality provided by the python library. On the IP side, _lagarto-swap_ provides HTTP and MQTT interfaces so the process can talk to almost any automation software and GUI available nowadays.
 
 _lagarto-swap_ runs on any Linux machine supporting Python and requires very little memory to work. It has been tested on multiple Raspberry-Pi platforms, Beaglebone Black and conventional computers running Linux, Windows and OSX. It also works on small Linux computers running OpenWRT.
 
@@ -95,7 +95,7 @@ This web page provides a simple interface for viewing and controlling SWAP value
 
 # Packet format
 
-Lagarto uses a special JSON format for any packet containing endpoint and network information. This format is used by both the [HTTP]() and MQTT interfaces. Example:
+Lagarto uses a special JSON format for any packet containing endpoint and network information. This format is used by both the [HTTP](#http-get-post-interface) and [MQTT](#mqtt-interface) interfaces. Example:
 
 ```JSON
 {
