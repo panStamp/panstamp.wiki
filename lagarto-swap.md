@@ -1,14 +1,21 @@
 * [Introduction](#introduction)
+
 * [Configuration](#configuration)
   * [General Settings](#general-settings)
   * [Lagarto Settings](#lagarto-swttings)
   * [Serial port settings](#serial-port-settings)
   * [Wireless network settings](#wireless-network-settings)
+* [Installing lagarto-swap](#installing-lagarto-swap)
+* [Running lagarto-swap](#running-lagarto-swap)
 * [Control and monitoring page](#control-and-monitoring-page)
-* [Packet format](packet-format)
+* [Packet format](#packet-format)
 * [HTTP GET-POST interface](#http-get-post-interface)
-  * [Read something via HTTP](read-something-via-http)
-  * [Control something via HTTP](control-something-via-http)
+  * [Read something via HTTP](#read-something-via-http)
+  * [Control something via HTTP](#control-something-via-http)
+* [MQTT interface](#mqtt-interface)
+  * [Simple raw channel](#simple-raw-channel)
+  * [JSON channel](#json-channel)
+  * [Example of integration with node-red](example-of-integration-with-node-red)
 
 # Introduction
 
@@ -17,6 +24,22 @@ _Lagarto-SWAP_ is a daemon process written in Python that interacts between any 
 _lagarto-swap_ runs on any Linux machine supporting Python and requires very little memory to work. It has been tested on multiple Raspberry-Pi platforms, Beaglebone Black and conventional computers running Linux, Windows and OSX. It also works on small Linux computers running OpenWRT.
 
 ![Old Raspberry-Pi running lagarto-swap](http://panstamp.org/pictures/rpishield_4_s.png)
+
+# Installing lagarto-swap
+
+The simplest way to install lagarto is by downloading and installing the [Python tools](Python-tools). There is currently an [installation script for Debian-like OS's](Python-tools#installation-on-debian-like-distros) (Debian, Ubuntu, Raspbian) that simplifies the process very much. For any other OS please refer to the [README file](https://github.com/panStamp/python_tools/blob/master/README.txt)
+
+The only Python modules that need to be installed are paho-mqtt, pyserial, cherrypy, pycrypto. All these modules can be installed with _easy_install_ or _pip install_ (python-setuptools). Besides, pyswap needs to be installed with "python setup.py install". Pyswap is already included in the Python-tools folder.
+
+# Running lagarto-swap
+
+lagarto-swap can be easily launched with the following command:
+
+```
+# python [relative path to the lagarto directory]/lagarto/lagarto.py
+```
+
+After running the process, lagarto-swap will start downloading the [Device Definition Files](https://github.com/panStamp/panstamp/wiki/Device-Definition-Files) for each of the developers/manufacturers documented in [devices.xml](https://github.com/panStamp/devices/blob/master/devices.xml). This process needs to be completed at least once in order to do a first update of the definition files. However if you feel that this process is taking too long you can disable it in lagarto/lagarto-swap/configsettings.xml (set update to False)
 
 # Configuration
 
@@ -279,7 +302,7 @@ Packet sent to topic Lagarto-SWAP/json/control
   }
 }
 ```
-# Example of integration with node-red
+## Example of integration with node-red
 
 Node-red supports MQTT messaging out-of-the-box. The following a is a basic example of a temperature value coming from our SWAP network (through lagarto-swap) and being injected into an existing node-red flow:
 
@@ -290,4 +313,3 @@ The above flow uses a MQTT node to inject temperatures coming from a panStamp se
 ![node-red MQTT node config](http://panstamp.org/pictures/node-red_mqtt_config.jpg)
 
 Pay attention to the endpoint location-name duple included in the MQTT topic (Simple raw format). Following this technique any SWAP endpoint managed by lagarto-swap can be inserted into node-red in a matter of seconds.
-
