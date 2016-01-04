@@ -38,7 +38,7 @@ lagarto-swap can be easily launched with the following command:
 # python [relative path to the lagarto directory]/lagarto/lagarto.py
 ```
 
-After running the process, lagarto-swap will start downloading the [Device Definition Files](https://github.com/panStamp/panstamp/wiki/Device-Definition-Files) for each of the developers/manufacturers documented in [devices.xml](https://github.com/panStamp/devices/blob/master/devices.xml). This process needs to be completed at least once in order to do a first update of the definition files. However if you feel that this process is taking too long you can disable it in lagarto/lagarto-swap/configsettings.xml (set update to False)
+After running the process, lagarto-swap will start downloading the [Device Definition Files](https://github.com/panStamp/panstamp/wiki/Device-Definition-Files) for each developer/manufacturer documented in [devices.xml](https://github.com/panStamp/devices/blob/master/devices.xml). This process needs to be completed at least once in order to do a first update of the definition files. However if you feel that this process is taking too long you can disable it in lagarto/lagarto-swap/configsettings.xml (set update to False)
 
 # Configuration
 
