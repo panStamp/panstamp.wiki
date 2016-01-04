@@ -225,7 +225,7 @@ Response ->
 
 # MQTT interface
 
-MQTT provides TCP/IP connectivity and interoperability between IP devices. Lagarto-SWAP can connect to a MQTT broker (Mosquitto, Mosca, etc) and then start communicating with a long list of automation software, including node-red, OpenHAB, Domoticz, Home Asistant, HomeSeer, etc.
+MQTT provides TCP/IP connectivity and interoperability between IP devices. Lagarto-SWAP can connect to a MQTT broker (Mosquitto, Mosca, etc) and then start communicating with a long list of automation software, including [node-red](http://nodered.org/), [OpenHAB](http://www.openhab.org/), [Domoticz](http://domoticz.com/), [Home Asistant](https://home-assistant.io/), [HomeSeer](http://www.homeseer.com/), etc.
 
 Lagarto-SWAP publishes and subscribes to two main MQTT channels:
 
@@ -303,7 +303,7 @@ Packet sent to topic Lagarto-SWAP/json/control
 ```
 ## Example of integration with node-red
 
-Node-red supports MQTT messaging out-of-the-box. The following a is a basic example of a temperature value coming from our SWAP network (through lagarto-swap) and being injected into an existing node-red flow:
+[Node-red](http://nodered.org/) supports MQTT messaging out-of-the-box. The following a is a basic example of a temperature value coming from our SWAP network (through lagarto-swap) and being injected into an existing node-red flow:
 
 ![node-red basic flow with MQTT input](http://panstamp.org/pictures/node-red_mqtt_basic_flow.jpg)
 
