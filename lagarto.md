@@ -1,3 +1,5 @@
+**This page describes the old TCP/IP interface provided by older versions of lagarto. ZeroMQ is no longer used by lagarto (lagarto-swap) and lagarto-max has been deprecated. Instead, lagarto implements MQTT and relies on third-party software such as [node-red](http://nodered.org/) for the decisional part and the integration with other third-party solutions**
+
 <p align="center">
 <img src="http://www.panstamp.org/pictures/lagarto.png"/>
 </p>
