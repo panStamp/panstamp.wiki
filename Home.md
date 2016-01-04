@@ -40,9 +40,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Python applications and tools for SWAP](Python-tools)
   * [SWAP Device Management Tool - GUI version](SWAPdmt-(GUI-version))
   * [SWAP Device Management Tool - Command-line version](SWAPdmt-(command-line-version))
-  * [Lagarto: open automation platform](lagarto)
   * [Lagarto-SWAP: connecting SWAP networks to the IP world](lagarto-swap)
-    * [Lagarto-MAX: extended automation client with event manager](lagarto-max)
 
 ## Sample SWAP-compatible applications
 * [Temperature measurement with cheap NTC's](Temperature-measurement-with-cheap-NTC's)
