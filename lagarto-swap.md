@@ -1,5 +1,4 @@
 * [Introduction](#introduction)
-
 * [Configuration](#configuration)
   * [General Settings](#general-settings)
   * [Lagarto Settings](#lagarto-swttings)
