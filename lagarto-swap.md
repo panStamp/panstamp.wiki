@@ -82,15 +82,21 @@ Serial port and speed of the SWAP modem connected to the Lagarto-SWAP computer. 
 Configuration of the wireless network settings. Refer to the description page of the [SWAP protocol](Simple%20Wireless%20Abstract%20Protocol) for an explanation about the config settings appearing on this web page.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto-swap_network_settings.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_network_settings.jpg"/>
 </p>
 
 # Control and monitoring page
 
-This web page provides a simple interface for viewing and controlling SWAP values. It also lets us configure endpoints and devices.
+This web page provides a simple interface for viewing and controlling SWAP values. It also lets us configure endpoints (location, name, units).
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto-swap_endpoint_panel.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_endpoint_panel.jpg"/>
+</p>
+
+Devices can also be configured from an independent page:
+
+<p align="center">
+<img src="http://www.panstamp.org/pictures/lagarto-swap_device_panel.jpg"/>
 </p>
 
 # Packet format
