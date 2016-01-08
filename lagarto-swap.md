@@ -53,7 +53,7 @@ http:\\ip_address:8001
 This page lets us define the location for the different configuration files and remote repositories. Debug level can be configured from this page as well. You can leave the default parameters.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto-swap_gensettings.jpg"></img>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_general_settings.jpg"></img>
 </p>
 
 ## Lagarto settings
@@ -66,7 +66,7 @@ Every lagarto process needs some configuration parameters to be edited from this
 * HTTP server port: unique for each lagarto process running in the same machine.Default value is 8001.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto-swap_lagsettings.jpg"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_lagarto_settings.jpg"/>
 </p>
 
 ## Serial port settings
@@ -74,7 +74,7 @@ Every lagarto process needs some configuration parameters to be edited from this
 Serial port and speed of the SWAP modem connected to the Lagarto-SWAP computer. panStamps running the modem application use 38400 bps as the default serial speed.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_05.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_serial_settings.jpg"/>
 </p>
 
 ## Wireless network settings
@@ -82,7 +82,7 @@ Serial port and speed of the SWAP modem connected to the Lagarto-SWAP computer. 
 Configuration of the wireless network settings. Refer to the description page of the [SWAP protocol](Simple%20Wireless%20Abstract%20Protocol) for an explanation about the config settings appearing on this web page.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_06.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_network_settings.png"/>
 </p>
 
 # Control and monitoring page
@@ -90,7 +90,7 @@ Configuration of the wireless network settings. Refer to the description page of
 This web page provides a simple interface for viewing and controlling SWAP values. It also lets us configure endpoints and devices.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto_swap_02.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_endpoint-panel.png"/>
 </p>
 
 # Packet format
