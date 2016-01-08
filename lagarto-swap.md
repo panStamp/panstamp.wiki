@@ -90,7 +90,7 @@ Configuration of the wireless network settings. Refer to the description page of
 This web page provides a simple interface for viewing and controlling SWAP values. It also lets us configure endpoints and devices.
 
 <p align="center">
-<img src="http://www.panstamp.org/pictures/lagarto-swap_endpoint-panel.png"/>
+<img src="http://www.panstamp.org/pictures/lagarto-swap_endpoint_panel.png"/>
 </p>
 
 # Packet format
