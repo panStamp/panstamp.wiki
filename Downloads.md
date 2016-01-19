@@ -14,6 +14,6 @@ Download of zip file containing sample sketches and a patch for Arduino 1.5/1.6 
 
 Download of Python module (pyswap) and applications to manage SWAP networks and automate processes wirelessly.
 
-[Link to the zip file](https://github.com/panStamp/python_tools/archive/2.6.1.zip) - Current version: 2.6.1 (26-Jun 2015)
+[Link to the zip file](https://github.com/panStamp/python_tools/releases/tag/3.1.0) - Current version: 3.1.0 (9-Jan 2016)
 
 [Link to the installation guide](Python-tools)
