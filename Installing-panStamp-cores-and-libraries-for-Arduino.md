@@ -7,6 +7,8 @@
 
 Starting from version 1.6.4 of [Arduino](https://www.arduino.cc/), third-party boards can be installed from the Boards Manager. This is a fantastic features since panStamp and other vendors can maintain their own servers and ask the Arduino IDE to download the board cores from there.
 
+**Arduino IDE 1.6.6 and 1.6.7 adds a new builder that is not totally compatible with third-party boards. We recommend staying on IDE 1.6.5 until this problem is fixed.**
+
 # Installing the board cores
 
 Firstly, we have to tell the IDE where the panStamp installable files are located. Open the _Files->Preferences_ menu and enter the following URL into _"Additional Boards Manager URL's"_:
