@@ -35,7 +35,7 @@ The shield needs a panStamp programmed with the [modem sketch](https://github.co
 
 Raspbian comes with the UART pre-configured to be used as a serial terminal. In order to use the UART with our shield, we need to free the on-board serial port as shown in [this tutorial](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/io-pins-raspbian/uart-pins)
 
-Enabling the RTC function also implies doing some changes on Linux. There are many tutorials about this in the net but this is our preferred one. Raspbian has the I2C interface blacklisted. Before running through the above guide, be sure you enable I2C. To do this, edit the file '/etc/modprobe.d/raspi-blacklist.conf' and comment out the line 'blacklist i2c-bcm2708'.
+Enabling the RTC function also implies doing some changes on Linux. There are many tutorials about [this](http://blog.elevendroids.com/2012/12/setting-up-hardware-rtc-in-raspbian/) in the net but this is our preferred one. Raspbian has the I2C interface blacklisted. Before running through the above guide, be sure you enable I2C. To do this, edit the file '/etc/modprobe.d/raspi-blacklist.conf' and comment out the line 'blacklist i2c-bcm2708'.
  
 After running through the hwclock guide, run 'sudo update-rc.d hwclock.sh enable' to enable the hwclock at boot. Now, run 'sudo service ntp restart' to persuade ntp to update the local time. The last step is to write this time to the hwclock with 'sudo hwclock -w'
 
