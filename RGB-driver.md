@@ -32,4 +32,4 @@ RGB driver works with [rgbdriver sample sketch](https://github.com/panStamp/swap
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-rgb/cb-rgb.pdf)
-* [Link to the web store](http://panstamp.com/store/index.php?id_product=55&controller=product)
+* [Link to the web store](http://panstamp.com/store/index.php?id_product=18&controller=product)
