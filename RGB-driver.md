@@ -6,7 +6,7 @@
 
 # Introduction
 
-This carrier board can drive a common anode RGB LED strip, up to 2 Amps per channel. The board shares the same "minibat" form factor as other carrier boards made by panStamp. This means that RGB driver can be stacked onto a panStick or a long-distance carrier board for example.
+This carrier board can drive a common anode RGB LED strip, up to 2 Amps per channel. Each channel can be individually controlled or all three channels can be driven as a single 3-byte RGB channel.
 
 ![RGB driver carrier board](http://panstamp.org/pictures/cb-rgb_01.jpg)
 
@@ -27,7 +27,7 @@ RGB driver has the same pinout as the rest of mini-carrier boards. This means th
  
 # Available sketches
 
-RGB driver works with [rgbdriver sample sketch](https://github.com/panStamp/swap/tree/master/examples/rgbdriver).
+RGB driver works with [rgbdriver sample sketch](https://github.com/panStamp/swap/tree/master/examples/rgbdriver), our most popular swap-enabled application for the RGB driver. This sketch makes the board controllable via SWAP through register number 11 (0x0B).
 
 # Links
 
