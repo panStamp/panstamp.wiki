@@ -14,7 +14,7 @@ This carrier board can drive a common anode RGB LED strip, up to 2 Amps per chan
 
 RGB driver has the same pinout as the rest of mini-carrier boards. This means that RGB driver can be stacked under (or onto) other carrier boards, as far as only one of the carrier boards has a panStamp module assembled.
 
-<img src="http://panstamp.org/pictures/rgb_pinout.jpg" width="300">
+<img src="http://panstamp.org/pictures/rgb_pinout.jpg" width="450" align="center">
 
 # Hardware specifications
 
