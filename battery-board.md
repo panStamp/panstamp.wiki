@@ -12,7 +12,7 @@ Battery-board is maybe panStamp's most popular carrier board. It features a MAX1
 
 Battery-board is specially designed for ambient measurements and can be paired with panStamp's wall-mountable enclosure with perfect ventilation for this kind of projects.
 
-![battery-board](http://panstamp.org/pictures/enclosure.png)
+![battery-board](http://panstamp.org/pictures/bbenclosure.png)
 
 # Pinout and ports
 
