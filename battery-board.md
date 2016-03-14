@@ -45,4 +45,4 @@ Battery works with different sample sketches, depending on the sensor mounted on
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/battery-board/battery-board.pdf)
-* [Link to the product in the web store](http://panstamp.com/store/index.php?id_product=55&controller=product)
+* [Link to the product in the web store](http://panstamp.com/store/index.php?id_product=11&controller=product#/sensor-si7021_i2c_humidity_temperature_sensor)
