@@ -14,7 +14,7 @@
 * [MQTT interface](#mqtt-interface)
   * [Simple raw channel](#simple-raw-channel)
   * [JSON channel](#json-channel)
-  * [Example of integration with node-red](example-of-integration-with-node-red)
+  * [Example of integration with node-red](example-of-integration-with-nodered)
 
 # Introduction
 
@@ -307,7 +307,7 @@ Packet sent to topic Lagarto-SWAP/json/control
   }
 }
 ```
-## Example of integration with node-red
+## Example of integration with nodered
 
 [Node-red](http://nodered.org/) supports MQTT messaging out-of-the-box. The following a is a basic example of a temperature value coming from our SWAP network (through lagarto-swap) and being injected into an existing node-red flow:
 
