@@ -19,7 +19,7 @@ This process has to be done out of the Arduino IDE, from a system terminal or co
 * Enter arduino/hardware/panstamp/msp430/bootloaders/rf and open Makefile
 * In Makefile edit "SERPORT" and "TOOLCHAIN" according to the serial port where your panStamp is connected
 * From the system terminal, run "make" for compiling
-* Run "make bsl-flash" to install the bootloader into your panStamp NRG 1.1 or "make gdb-flash" for panStamp NRG 1.0
+* Run "make bsl-flash" to install the bootloader into your panStamp NRG 2/1.1 or "make gdb-flash" for panStamp NRG 1.0
 
 # Building compatible images from Arduino
 
