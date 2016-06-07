@@ -52,7 +52,7 @@ Minibat works with different sample sketches, depending on the sensor mounted on
 * With on-board 10KOhm NTC -> [ntc sample sketch](https://github.com/panStamp/swap/tree/master/examples/ntc)
 * With on-board SI7021 humidity/temperature sensor -> [htusensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/htusensor)
 * With on-board BMP180 pressure/temperature sensor -> [bmpsensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/bmpsensor)
-* With on-board MMA8652FC 3-axis accelerometer and 10KOhm NTC thermistor -> [vibrodetector sample sketch](https://github.com/panStamp/swap/tree/master/examples/mmasensor)
+* With on-board MMA8652FC 3-axis accelerometer and 10KOhm NTC thermistor -> [vibrodetector sample sketch](https://github.com/panStamp/swap/tree/master/examples/mmamotion)
 
 # Links
 
