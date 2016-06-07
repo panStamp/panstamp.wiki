@@ -27,7 +27,7 @@ Minibat has the same pinout as the rest of mini-carrier boards. This means that 
 Starting from minibat 2.0 the board comes with a printed PCB meander antenna. This antenna is designed for 863-873 MHz and 902-928 MHz and can be enabled on bare minibat boards by bridging L1 between the panStamp module and the antenna:
 
 <p align="center">
-![minibat pinout and options](http://panstamp.org/pictures/minibat_2.0_bridge.jpg)
+<img src="http://panstamp.org/pictures/minibat_2.0_bridge.jpg" alt="minibat pinout and options">
 </p>
 
 This is only necessary for bare boards. Minibat boards preassembled with any sensor option already includes a 0 Ohm resistor providing this bridge.
