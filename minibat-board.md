@@ -8,13 +8,27 @@
 
 Minibat is a simple battery-powered carrier board designed to host a panStamp and one or multiple sensors. Minibat can also be used as a DIP adapter for panStamp and is pin-compatible with other mini-carrier boards made by the company. This means that minibat can be stacked on top of a panStick or plugged onto a bread board during the prototyping process.
 
-![minibat carrier board](http://panstamp.org/pictures/minibat_01.jpg)
+![minibat carrier board](http://panstamp.org/pictures/minibat_0.2_08.jpg)
 
 # Pinout and ports
 
 Minibat has the same pinout as the rest of mini-carrier boards. This means that minibat can be stacked under (or onto) other carrier boards, as far as only one of the carrier boards has a panStamp module assembled.
 
-![minibat pinout and ports](http://panstamp.org/pictures/minibat_pinout.jpg)
+## Minibat 2.0
+
+![minibat pinout and options](http://panstamp.org/pictures/minibat_2.0_pinout.jpg)
+
+## Minibat 1.0 (deprecated)
+
+![minibat pinout and options](http://panstamp.org/pictures/minibat_pinout.jpg)
+
+# PCB antenna
+
+Starting from minibat 2.0 the board comes with a printed PCB meander antenna. This antenna is designed for 863-873 MHz and 902-928 MHz and can be enabled on bare minibat boards by bridging L1 between the panStamp module and the antenna:
+
+![minibat pinout and options](http://panstamp.org/pictures/minibat_2.0_bridge.jpg)
+
+This is only necessary for bare boards. Minibat boards preassembled with any sensor option already includes a 0 Ohm resistor providing this bridge.
 
 # Hardware specifications
 
@@ -24,11 +38,10 @@ Minibat has the same pinout as the rest of mini-carrier boards. This means that 
   * 10KOhm NTC temperature sensor
   * SI7021 I2C humidity/temperature sensor
   * BMP180 I2C pressure/temperature sensor
-  * lSM9DS0 I2C accelerometer/gyroscope/magnetometer sensor
-* Default input voltage (Vcc): 2.0 to 3.6 VDC
-* Optional input voltages:
-  * 2.7V to 13.2V with MCP1702 LDO
-  * 0.8V to 3.3V with MAX1724 boost regulator
+  * MMA8652FC I2C 3-axis accelerometer (minibat 2.0 only)
+* Voltage supply: 2.0 to 3.6 VDC
+* PCB meander antenna for 863-873 MHz and 902-928 MHz (minibat 2.0 only)
+* Footprint for optional U.FL antenna connector and wire antenna (minibat 2.0 only)
  
 # Available sketches
 
@@ -37,9 +50,9 @@ Minibat works with different sample sketches, depending on the sensor mounted on
 * With on-board 10KOhm NTC -> [ntc sample sketch](https://github.com/panStamp/swap/tree/master/examples/ntc)
 * With on-board SI7021 humidity/temperature sensor -> [htusensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/htusensor)
 * With on-board BMP180 pressure/temperature sensor -> [bmpsensor sample sketch](https://github.com/panStamp/swap/tree/master/examples/bmpsensor)
+* With on-board MMA8652FC 3-axis accelerometer and 10KOhm NTC thermistor -> [vibrodetector sample sketch](https://github.com/panStamp/swap/tree/master/examples/mmasensor)
 
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-minibat/cb-minibat.pdf)
-* [Link to the NTC version in the web store](http://panstamp.com/store/index.php?id_product=55&controller=product)
-* [Link to the SI7021 version in the web store](http://panstamp.com/store/index.php?id_product=56&controller=product)
+* [Link to the web store](http://panstamp.com/store/index.php?id_product=55&controller=product)
