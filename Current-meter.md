@@ -8,17 +8,17 @@
 
 Current meter is a simple carrier board for panStamp capable to read from up to three current transformers. Current readings can be taken at the desired interval and then transmitted with panStamp's low power radio. This board also contains a NTC thermistor. This board was originally designed to be powered from batteries (3.6 to 6.0 VDC) but can also be powered from an external power supply.
 
-[panStamp current-meter](!http://panstamp.org/pictures/current-meter_01.jpg)
+![panStamp current-meter](http://panstamp.org/pictures/current-meter_01.jpg)
 
 # Pinout and ports
 
 This picture shows the main parts forming the current meter board:
 
-[Main parts](!http://panstamp.org/pictures/current-meter_pinout_00.jpg)
+![Main parts](http://panstamp.org/pictures/current-meter_pinout_00.jpg)
 
 Once the panStamp module assembled, port P4 can be used to program the module from a panStick, according to this picture:
 
-[Programming port](!http://panstamp.org/pictures/current-meter_pinout_00.jpg)
+![Programming port](http://panstamp.org/pictures/current-meter_pinout_00.jpg)
 
 # Hardware specifications
 
