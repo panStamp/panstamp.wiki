@@ -1,6 +1,8 @@
 * [Introduction](#introduction)
 * [Pinout and ports](#pinout-and-ports)
 * [Hardware specifications](#hardware-specifications)
+* [Supported current transformers](#supported-current-transformers)
+* [Known problems](#known-problems)
 * [Available sketches](#available-sketches)
 * [Links](#links)
 
@@ -18,7 +20,7 @@ This picture shows the main parts forming the current meter board:
 
 Once the panStamp module assembled, port P4 can be used to program the module from a panStick, according to this picture:
 
-![Programming port](http://panstamp.org/pictures/current-meter_pinout_00.jpg)
+![Programming port](http://panstamp.org/pictures/current-meter_pinout.jpg)
 
 # Hardware specifications
 
@@ -27,9 +29,17 @@ Once the panStamp module assembled, port P4 can be used to program the module fr
 * Current consumption: Around 25 uA in sleep mode. 20 mA in active mode.
 * Input voltage (Vcc): 3.6 to 6.0 VDC
 
+# Supported current transformers
+
+Only [SCT-013-30](http://panstamp.com/store/index.php?id_product=79&controller=product) and SCT-013-005 have been tested with this board but any other split-core current transformer providing 1 VAC should work as well.
+
+![Split-core current transformer](http://panstamp.org/pictures/current_transformer_01.jpg)
+
 # Known problems
 
 The battery voltage divider (R11 = R12 = 1MOhm) was designed to provide half the voltage level of the battery (or PSU voltage) whilst sinking very low current (around 1.5 uA). However, 1MOhm x 2 has resulted to be a too high resistance for panStamp ADC's input impedance. This makes the voltage level read by the panSTamp module go 200-400 mV under the real voltage powering the board. Of course lowering the value of R11 and R12 to something around 100 KOhm fixes the problem but then this circuit's consumption raises to 15 uA.
+
+Assembly of jack females are resulting to be too weak for continuous jack operation. Sometimes they may pop off from the PCB when inserting sensor connectors. We recommend then to hold the female against the PCB whilst plugging the male jack. This will avoid for sure this problem.
 
 # Available sketches
 
