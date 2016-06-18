@@ -15,9 +15,8 @@ Another advantage of FHSS is the capability of handling higher bandwidths. Since
 
 The frequency hop pattern is hardcoded into panstamp.cpp. In order to enable this feature FHSS_ENABLED needs to be enabled in panstamp.h
 
-[code]
+```C++
 #define FHSS_ENABLED 1
-[/code]
+```
 
 After this, any transmission done with panstamp.sendData() will follow the programmed FHSS pattern. On the receiver side, the panStamp stack will receive the packet over the multiple frequency hops and will pass the assembled packet to the user application. If you are using [SWAP](https://github.com/panStamp/panstamp/wiki/Simple%20Wireless%20Abstract%20Protocol) or [GWAP](https://github.com/liberiot/gwap) in your application - both protocols developed by panStamp - then this is already done in the background. No need then to do anything apart from enabling FHSS_ENABLED.
-
