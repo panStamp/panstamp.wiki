@@ -34,7 +34,7 @@ Unlike NRG 1, NRG 2 does not provide any on-board sensor, making all analog inpu
 * RF bands: 433/868/905/915/918 MHz ISM bands
 * Communication length: 200m in open spaces at 0dBm with pigtail antenna
 * 128-bit AES Security Encryption
-* Support for FHSS (Frequency-Hopping Spread Spectrum)
+* Support for [FHSS (Frequency-Hopping Spread Spectrum)](FHSS)
 * On-board LED
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
 
