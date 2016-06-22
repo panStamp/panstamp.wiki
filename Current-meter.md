@@ -58,3 +58,5 @@ _Power_Consumption (Wh) = Power_Consumption + Active_Power x time_elapsed/3600_
 # Links
 
 * [Schematics in PDF format](https://github.com/panStamp/kicad/blob/master/cb-current/cb-current.pdf)
+* [Webstore](http://panstamp.com/store/index.php?id_product=78&controller=product)
+
