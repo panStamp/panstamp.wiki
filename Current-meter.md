@@ -39,7 +39,7 @@ Only [SCT-013-30](http://panstamp.com/store/index.php?id_product=79&controller=p
 
 The battery voltage divider (R11 = R12 = 1MOhm) was designed to provide half the voltage level of the battery (or PSU voltage) whilst sinking very low current (around 1.5 uA). However, 1MOhm x 2 has resulted to be a too high resistance for panStamp ADC's input impedance. This makes the voltage level read by the panSTamp module go 200-400 mV under the real voltage powering the board. Of course lowering the value of R11 and R12 to something around 100 KOhm fixes the problem but then this circuit's consumption raises to 15 uA.
 
-Assembly of jack females are resulting to be too weak for continuous jack operation. Sometimes they may pop off from the PCB when inserting sensor connectors. We recommend then to hold the female against the PCB whilst plugging the male jack. This will avoid for sure this problem.
+Assembly of jack females are resulting to be too weak for continuous jack operation. Sometimes they may pop off from the PCB when inserting sensor connectors. We recommend then to hold the female against the PCB with your hand whilst plugging the male jack. This will avoid for sure this problem.
 
 # Available sketches
 
@@ -49,11 +49,11 @@ This application sends RMS current values, temperature and and battery voltage p
 
 This application only provides RMS current in mA. If you want to get active power or power consumption then you will need to do some calculations on the receiver. For active power, simply assume an AC voltage level and a power factor. Power factor is typically assumed to be 0.8 in most domestic cases so for a 240VAC system we would apply this formula:
 
-Active_Power (W) = RMS_Current/1000 x 240 x 0.8
+_Active_Power (W) = RMS_Current/1000 x 240 x 0.8_
 
 Power consumption (in Wh) requires the receiver or main controller to run some accumulative work. Here the controller needs to know the time (in seconds) elapsed between transmissions and use this value in the following formula:
 
-Power_Consumption (Wh) = Power_Consumption + Active_Power x time_elapsed/3600
+_Power_Consumption (Wh) = Power_Consumption + Active_Power x time_elapsed/3600_
 
 # Links
 
