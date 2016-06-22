@@ -51,7 +51,7 @@ This application only provides RMS current in mA. If you want to get active powe
 
 Active_Power (W) = RMS_Current/1000 x 240 x 0.8
 
-Power consumption (in Wh) requires the receiver or main controller to run some accumulative work. Here the controller will need to the time (in seconds) elapsed between transmissions and use this value in the following formula:
+Power consumption (in Wh) requires the receiver or main controller to run some accumulative work. Here the controller needs to know the time (in seconds) elapsed between transmissions and use this value in the following formula:
 
 Power_Consumption (Wh) = Power_Consumption + Active_Power x time_elapsed/3600
 
