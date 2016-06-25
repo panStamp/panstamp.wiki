@@ -67,3 +67,4 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [panStamp web store](http://store.panstamp.com)
 * [Energia project](http://energia.nu)
 * [Fruit's blog](http://www.ply.me.uk/bits_and_pieces/panStamp.html)
+* [Energy monitoring with current-meter and Node-RED](http://www.panstamp.com/news/energy-monitoring-node-red-way)
