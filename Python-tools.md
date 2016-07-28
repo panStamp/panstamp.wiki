@@ -19,7 +19,7 @@ Starting from version 2.4, the Python tools are provided with an install script 
 
 Important note : this install script does not install [wxPython](http://www.wxpython.org/). If you want to use swapdmt-gui you will have to install wxPython manually. The rest of application should work after completing the following guide:
 
-1- Download the zip file containing the Python applications from the [release section of the project](https://github.com/panStamp/python_tools/releases).
+1- Download or "git clone" the latest Python tools from [github](https://github.com/panStamp/python_tools/releases).
 
 2- Unzip the compressed file and enter the "python" directory from a terminal
 
