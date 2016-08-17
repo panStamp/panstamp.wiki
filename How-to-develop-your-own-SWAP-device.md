@@ -336,12 +336,12 @@ In our example we should create a definition file similar to this one:
       </endpoint>
     </reg>
     <reg name="PWM output 0" id="12">
-      <endpoint name="PWM output 0" type="num" dir="inp">
+      <endpoint name="PWM output 0" type="num" dir="out">
         <size>1</size>
       </endpoint>
     </reg>
     <reg name="PWM output 1" id="13">
-      <endpoint name="PWM output 1" type="num" dir="inp">
+      <endpoint name="PWM output 1" type="num" dir="out">
         <size>1</size>
       </endpoint>
     </reg>
