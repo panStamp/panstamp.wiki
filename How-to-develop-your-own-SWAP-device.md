@@ -186,7 +186,8 @@ Now our new registers can be accessed using [getRegister](SWAP-API#getregister) 
 swap.getRegister(REGI_ADCINPUTS)->getData();
 
 // Set first PWM output level and transmit SWAP status packet
-swap.getRegister(REGI_PWMOUTPUT0)->setData(85);
+uint8_t val[] = {85};
+swap.getRegister(REGI_PWMOUTPUT0)->setData(val);
 
 // Read second PWM register value and transmit SWAP status packet
 swap.getRegister(REGI_PWMOUTPUT1)->getData();
