@@ -42,5 +42,5 @@ In order to save battery, motion is allowed to trigger events only once per Tx i
 
 # Links
 
-[Link to the webstore]()
-[Schematic in PDF format](https://github.com/panStamp/kicad/blob/master/cb-fob/cb-fob.pdf)
+* [Link to the webstore]()
+* [Schematic in PDF format](https://github.com/panStamp/kicad/blob/master/cb-fob/cb-fob.pdf)
