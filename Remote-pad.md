@@ -36,6 +36,6 @@ A panStick or any other USB-UART(3.3V) converter with DTR and RTS can be used to
 * [SWAP-enabled remote4 sample sketch](https://github.com/panStamp/swap/tree/master/examples/remote4)
 * [GWAP-enabled remote4 sample sketch](https://github.com/liberiot/gwap/tree/master/examples/remote4)
 
-Both SWAP-enabled and GWAP-enabled applications provide detection for any button press along with temperature measurement and motion detection. All these information is transmitted on a single SWAP/GWAP frame, either periodically based on the internal [Tx interval](Standard-SWAP-registers#periodic-tx-interval) parameter value and asynchronously based on any button or motion event.
+Both SWAP-enabled and GWAP-enabled applications provide detection for any button press along with temperature measurement and motion detection. All this information is transmitted on a single SWAP/GWAP frame, either periodically based on the internal [Tx interval](Standard-SWAP-registers#periodic-tx-interval) parameter value and asynchronously based on any button or motion event.
 
 In order to save battery, motion is allowed to trigger events only once per Tx interval cycle.
