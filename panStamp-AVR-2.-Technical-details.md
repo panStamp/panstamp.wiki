@@ -33,7 +33,7 @@ panStamp AVR 2 is a small wireless modules programmable from the Arduino IDE. Ea
 # Pin mapping
 Sample sketches and libraries use either the Arduino pin naming, panStamp pin numbers or Atmega's port register/masks. Depending on the library being used and the degree of control to be achieved over the microcontroller I/O's, you'll find any of the mentioned conventions.
 
-![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_avr_2_pinout.jpg)
+![panStamp NRG 2](http://www.panstamp.org/pictures/avr2_pinout_02.jpg)
 
 # Footprint
 
