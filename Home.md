@@ -8,8 +8,8 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 
 * [Introduction](Introduction)
 * [Technical details](Technical-details)
-  * [panStamp NRG 2 ](panStamp NRG 2.-Technical details)
-  * [panStamp AVR 2 ](panStamp AVR 2.-Technical details)
+  * [panStamp NRG 2 ](panStamp-NRG-2.-Technical-details)
+  * [panStamp AVR 2 ](panStamp-AVR-2.-Technical-details)
   * [panStick - USB carrier board for panStamp](panStick-4)
   * [Shield for Raspberry PI](Shield-for-Raspberry-PI)
   * [1xAA battery-board](battery-board)
