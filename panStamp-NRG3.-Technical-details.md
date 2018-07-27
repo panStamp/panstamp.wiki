@@ -1,4 +1,4 @@
-![panStamp NRG3](http://www.panstamp.org/pictures/nrg3_08.jpg)
+![panStamp NRG3](http://www.panstamp.org/pictures/nrg3_10.jpg)
 
 * [Introduction](#introduction)
 * [Specifications](#specifications)
