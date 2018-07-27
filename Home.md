@@ -1,6 +1,6 @@
 This is the official wiki of [panStamp](http://www.panstamp.com), an open-source solution made to measure and control things wirelessly. This wiki will try to explain everything about the solution, including the protocol, hardware platforms, firmware libraries and software applications.
 
-![panStamp modules](http://www.panstamp.org/pictures/nrg3_10.jpg)
+![panStamp modules](http://www.panstamp.org/pictures/nrg3_11.jpg)
 
 ## Index
 
