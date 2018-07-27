@@ -1,0 +1,15 @@
+The following is a list of pages related to boards no longer manufactured. This information is intended for users owning legacy hardware. New users should use [panStamp NRG3](panStamp-NRG-3.-Technical-details) instead.
+
+  * [panStamp NRG 2 ](panStamp-NRG-2.-Technical-details)
+  * [panStamp AVR 2 ](panStamp-AVR-2.-Technical-details)
+  * [panStick - USB carrier board for panStamp](panStick-4)
+  * [Shield for Raspberry PI](Shield-for-Raspberry-PI)
+  * [1xAA battery-board](battery-board)
+  * [minibat carrier board](minibat-board)
+  * [output-board](output-board)
+  * [Long distance board](Long-distance-board)
+  * [CO2 meter board](CO2-meter)
+  * [Current meter board](Current-meter)
+  * [Remote pad](Remote-pad)
+  * [panStamp NRG (obsolete)](panStamp-NRG.-Technical-details)
+  * [panStamp AVR (obsolete)](panStamp-AVR.-Technical-details)
