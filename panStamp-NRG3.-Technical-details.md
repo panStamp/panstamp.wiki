@@ -50,6 +50,7 @@ Another nice feature of NRG3 is that it includes a couple of USB connectors. The
 * On-board LED's
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
 * On-board sockets for multiple sensors
+* 2xAA battery holder can be mounted on the back of the board. Recommended part: Keystone's 2xAA holder
 
 # Pin mapping
 
