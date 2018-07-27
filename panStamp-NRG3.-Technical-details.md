@@ -24,6 +24,8 @@ NRG3 is also prepared to host a list of on-board sensors and a dual AA battery p
 
 Another nice feature of NRG3 is that it includes a couple of USB connectors. The first connector is used for USB communications (programming from the Arduino IDE and as a serial modem) whilst the second connector can be used simply to power the board from 5VDC whilst leaving the on-board UART for other purposes.
 
+**NRG3 has no CE or FCC certification. This board should then be used and deployed at your own risk and always according to your local regulations in terms of maximum transmission power.**
+
 # Specifications
 
 * Dimensions: 1.30 x 2.55 in (33 x 65 mm)
