@@ -51,8 +51,6 @@ Another nice feature of NRG3 is that it includes a couple of USB connectors. The
 * Programmable via SBW, serial BSL and wirelessly (SWAP)
 * On-board sockets for multiple sensors
 
-![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_nrg_2.0_00_s.jpg)
-
 # Pin mapping
 
 ![panStamp NRG3 pinout](http://www.panstamp.org/pictures/nrg3_pinout.jpg)
