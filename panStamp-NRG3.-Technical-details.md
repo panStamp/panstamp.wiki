@@ -7,9 +7,9 @@
 * [Memory Organization](#memory-organization)
 * [Info memory](#info-memory)
 * [Programming methods](#programming-methods)
- * [SBW programming](#sbw-programming)
- * [Serial programming](#serial-programming)
- * [Wireless programming](#wireless-programming)
+  * [SBW programming](#sbw-programming)
+  * [Serial programming](#serial-programming)
+  * [Wireless programming](#wireless-programming)
 * [Links](#links)
 
 # Introduction
@@ -100,33 +100,7 @@ Another interesting point about the MSP430 architecture is that Flash and RAM sh
 
 CC430 processors do not include EEPROM space. Instead, they provide a special region in Flash to store configurations. This region is called info memory and is 512 bytes long in the CC430F5137 MCU. The panStamp library provides the necessary functions to use this info space as any other EEPROM-based region.
 
-# Programming methods
-
-panStamp NRG can be programmed in three different ways.
-
-## SBW programming
-
-The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces. Connections between programmer and NRG3 module are shown below:
-
-| NRG3 board | FET programmer |
-|------------|----------------|
-| VCC  | VCC  |
-| GND  | GND  |
-| RST/SBWTDIO | RST/SBWTDIO |
-| TST/SBWTCK  | TST/SBWTCK  |
-
-
-## Serial programming
-
-panStamp NRG can also be programmed serially via Texas Instrument's BSL. Any kind of USB-UART converter can be used for this task, including our panSticks of course. Serial programming is the method used when loading firmware images from the Arduino 1.6 IDE.
-
-![panStamp NRG - Serial programming](http://www.panstamp.org/pictures/panstamp_nrg_2__serial_programming.jpg)
-
-## Wireless programming
-
-Finally, panStamp NRG can be flashed (following one of the above methods) with [SWAP firmware loader](SWAP-firmware-loader). With this bootloader in place, NRG modules can be wirelessly programmed from [SWAPdmt (command-line version)](SWAPdmt-(command-line-version)).
-
 # Links
 
-* [Schematics](https://github.com/panStamp/kicad/blob/master/panstamp-nrg2/panstamp-nrg2.pdf) (pdf)
-* [Link to the web store](http://panstamp.com/store/index.php?id_product=47&controller=product)
+* [Schematics](https://github.com/panStamp/kicad/blob/master/panstamp-nrg3/nrg3.pdf) (pdf)
+* [Link to the web store](http://panstamp.com)
