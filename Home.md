@@ -9,6 +9,7 @@ This is the official wiki of [panStamp](http://www.panstamp.com), an open-source
 * [Introduction](Introduction)
 * [Technical details](Technical-details)
   * [panStamp NRG3 ](panStamp-NRG3.-Technical-details)
+  * [Old boards ](old-boards)
 * [Installing panStamp cores and libraries from the Arduino IDE](Installing-panStamp-cores-and-libraries-for-Arduino)
 * [Working with panStamps: first steps](First-steps)
 * [Antennae](Antennae)
