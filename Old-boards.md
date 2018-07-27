@@ -1,4 +1,4 @@
-The following is a list of pages related to boards no longer manufactured. This information is intended for users owning legacy hardware. New users should use [panStamp NRG3](panStamp-NRG-3.-Technical-details) instead.
+The following is a list of pages related to boards no longer manufactured. This information is intended for users owning legacy hardware. New users should use [panStamp NRG3](panStamp-NRG3.-Technical-details) instead.
 
   * [panStamp NRG 2 ](panStamp-NRG-2.-Technical-details)
   * [panStamp AVR 2 ](panStamp-AVR-2.-Technical-details)
