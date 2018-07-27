@@ -3,7 +3,7 @@
 * [Introduction](#introduction)
 * [Specifications](#specifications)
 * [Pin mapping](#pin-mapping)
-* [Footprint](#footprint)
+* [Components](#components)
 * [Memory Organization](#memory-organization)
 * [Info memory](#info-memory)
 * [Programming methods](#programming-methods)
@@ -55,17 +55,38 @@ Another nice feature of NRG3 is that it includes a couple of USB connectors. The
 
 # Pin mapping
 
-![panStamp NRG 2](http://www.panstamp.org/pictures/panstamp_nrg_2_pinout.jpg)
+![panStamp NRG3 pinout](http://www.panstamp.org/pictures/nrg3_pinout.jpg)
 
 One of the great things about the CC430 processor is that digital functions (green lines) can be moved to any P1 or P2 pin. Green text shows the default position of these functions.
 
-Digital pins 16 to 22 (port 3) can not be interrupted by pin level changes during sleep mode. The rest of pins can be used with attachInterrupt and can wake-up the module from deep sleep mode. Also, if you use any kind of external interruption (like the counter of a sensor), you have to use a different pin. In fact, if you use a pin of the previous mentioned, the interruption will not work properly after sleep.
+Digital pins 16 to 23 (port 3) can not be interrupted by pin level changes during sleep mode. The rest of pins can be used with attachInterrupt and can wake-up the module from deep sleep mode. Also, if you use any kind of external interruption (like the counter of a sensor), you have to use a different pin. In fact, if you use a pin of the previous mentioned, the interruption will not work properly after sleep.
 
 All GND pins are internally connected to ground (0 V).
 
-# Footprint
+# Components
 
-![SMT footprint](http://panstamp.org/pictures/panstamp_2_shape_and_footprint.jpg)
+![NRG3 on-board parts](http://panstamp.org/pictures/nrg3.0_parts.jpg)
+
+1. CC430F5137 SoC
+2. CC1190 Power amplifier (Tx) and low noise amplifier (Rx)
+3. Optional SAW filter
+4. User LED
+5. Optional 74LVC1G126 logic level sifter
+6. Optional MCP1640B switchable (on/off) step-up voltage regulator to power external sensors (ex: external 5V probe)
+7. Optional VL53L1X optical range meter
+8. Reset button
+9. Communication and power MicroUSB port
+10. USB LED's
+11. Power only MicroUSB connector
+12. 3.3VDC LDO
+13. Optional TSL2561 digital light sensor
+14. SI7021 Temperature + humidity sensor
+15. BME680 Temperature + humidity + barometric pressure + VOC sensor
+16. FTDI USB interface
+17. Step-up regulator enabling jumper
+18. Step-up regulator 3.3V/5.0VDC option
+19. Reset panStamp from XBEE enabling jumper
+20. Footprint for SMA connector
 
 # Memory Organization
 
@@ -85,9 +106,15 @@ panStamp NRG can be programmed in three different ways.
 
 ## SBW programming
 
-The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces.
+The first method is SBW (Serial bi-wire) JTAG interface. Any MSP430 programmer supporting SBW can be used to program panStamps, including MSP430 Launchpads and ez430 programmers, which are very low cost programming interfaces. Connections between programmer and NRG3 module are shown below:
 
-![panStamp NRG - SBW programming](http://www.panstamp.org/pictures/panstamp_nrg_2__sbw_programming.jpg)
+| NRG3 board | FET programmer |
+|------------|----------------|
+| VCC  | VCC  |
+| GND  | GND  |
+| RST/SBWTDIO | RST/SBWTDIO |
+| TST/SBWTCK  | TST/SBWTCK  |
+
 
 ## Serial programming
 
