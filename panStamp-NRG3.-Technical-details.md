@@ -14,7 +14,7 @@
 
 # Introduction
 
-NRG3 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC and the CC1190 RF amplifier, this module provides precise 12-bit analog inputs, digital ports, real-time clock, USB, on-board sensors and many other useful tools for the most challenging wireless IoT projects. NRG3 is also programmable from the Arduino IDE and fully compatible NRG1 and NRG2. Most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries and save power.
+NRG3 is panStamp's most powerful wireless module. Based on the popular CC430F5137 SoC and the CC1190 RF amplifier, this module provides precise 12-bit analog inputs, digital ports, real-time clock, USB, on-board sensors and many other useful tools for the most challenging wireless IoT projects. NRG3 is also programmable from the Arduino IDE and fully software compatible with NRG1 and NRG2. Most of the critical aspects of the NRG board (radio, power management, RTC, ...) are covered by the panStamp core functions and only generic functions like UART, SPI, I2C and I/O management are delegated to Arduino in order to guarantee compatibility with other libraries and save power.
 
 NRG3 includes a power amplifier capable to provide over 20 dBm of transmission power and a low noise amplifier  featuring an improved (+6dB) reception sensitivity. This makes NRG3 the perfect board for any IoT project, outdoors and indoors.
 
