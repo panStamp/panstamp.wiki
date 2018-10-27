@@ -7,7 +7,7 @@ An example code is as it follows:
 
 `STORAGE nvMem;`
 
-`unit8_t value[4];`
+`uint8_t value[4];`
 
 
 `// Read from info/eeprom memory`
