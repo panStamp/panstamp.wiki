@@ -24,7 +24,7 @@ Section can be of the following:
 
 Position can be of the following:
 
-`0` to `128`
+`0` to `127`
 
 More information about the addresses:
 [panStamp NRG 3 Technical Details](https://github.com/panStamp/panstamp/wiki/panStamp-NRG3.-Technical-details#info-memory)
