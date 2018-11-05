@@ -19,7 +19,7 @@ An example code is as it follows:
 
 `nvMem.write(&value, section, position, sizeof(value));`
 
-Section can be of the following:
+Section can be of the following (from first to last section):
 
 `INFOMEM_SECTION_D, INFOMEM_SECTION_C, INFOMEM_SECTION_B or INFOMEM_SECTION_A`
 
