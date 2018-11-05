@@ -7,16 +7,17 @@ An example code is as it follows:
 
 `STORAGE nvMem;`
 
-`uint8_t value[4];`
+`uint8_t value;`
 
+`uint8_t value_read;`
 
-`// Read from info/eeprom memory`
+`// Read from info/eeprom memory. Contents read using this function will be stored in "value_read".`
 
-`nvMem.read(value, section, position, sizeof(value));`
+`nvMem.read(&value_read, section, position, sizeof(value_read));`
 
-`// write into info/eeprom memory`
+`// write into info/eeprom memory. Contents written using this function come from variable "value".`
 
-`nvMem.write(value, section, position, sizeof(value));`
+`nvMem.write(&value, section, position, sizeof(value));`
 
 Section can be of the following:
 
