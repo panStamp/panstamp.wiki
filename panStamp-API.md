@@ -176,7 +176,7 @@ inline void attachInterrupt(void (*funct)(CCPACKET*))
 
 **Description**
 
-Specifies a named Interrupt Service Routine (ISR) to call when a wireless packet is received. Replaces any previous function that was attached to the interrupt. This instruction allows declaring custom callback functions where to parse incoming packets from.
+Specifies a named Interrupt Service Routine (ISR) to call when a wireless packet is received. Replaces any previous function that was attached to the interrupt. This instruction allows declaring custom callback functions where to parse incoming packets from. Interrupts can originate from RF, Timer or pins (P1.x and P2.x only).
 
 **Parameters**
 
