@@ -32,12 +32,12 @@ These functions (methods) are available from the panstamp object. They are prima
 ## init
 
 ```C++
-void init(uint8_t freq)
+void init(uint8_t freq) //deprecated in API 2.0
 ```
 
 **Description**
 
-Initialize board and peripherals. This method is automatically called by Arduino so you don't have to do it unless you want to set a center frequency different than 868 MHz.
+Initialize board and peripherals. This method is automatically called by Arduino so you don't have to do it unless you want to set a center frequency different than 868 MHz. This method is deprecated as of the new API 2.0 and Carrier Frequency should only be changed in "panstamp.h".
 
 **Parameters**
 
