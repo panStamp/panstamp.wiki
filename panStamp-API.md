@@ -331,7 +331,7 @@ Set physical 1-byte device address for RF communications. If [address check](#en
 
 panstamp.radio.setDevAddress(21);  // Device address = 21
 ***
-##setCCregs
+## setCCregs
 
 ```C++
 void setCCregs(void)
