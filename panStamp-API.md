@@ -14,6 +14,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [getVcc](#getvcc)
  * [getTemp](#getTemp)
 * [Radio functions](#radio-functions)
+ * [radio.setCarrierFreq(#setcarrierfreq);]
  * [radio.setChannel](#setchannel)
  * [radio.setSyncWord](#setsyncword)
  * [radio.setDevAddress](#setdevaddress)
@@ -38,7 +39,7 @@ void init(uint8_t freq) //deprecated in API 2.0
 
 **Description**
 
-Initialize board and peripherals. This method is automatically called by Arduino so you don't have to do it unless you want to set a center frequency different than 868 MHz. This method is deprecated as of the new API 2.0 and Carrier Frequency should only be changed in "panstamp.h".
+Initialize board and peripherals. This method is automatically called by Arduino so you don't have to do it unless you want to set a center frequency different than 868 MHz. This method is deprecated as of the new API 2.0 and Carrier Frequency should only be changed in "panstamp.h" or use panstamp.radio.setCarrierFreq(CFREQ_915);
 
 **Parameters**
 
@@ -307,6 +308,26 @@ Configure RF channel. Typically from 0 to 9. Default value = 0.
 
 ```C++
 panstamp.radio.setChannel(0);   // Use channel 0
+```
+***
+## setCarrierFreq
+
+```C++
+void setCarrierFreq(uint8_t freq)
+```
+
+**Description**
+
+Configure carrier frequency. Typically from CFREQ_433, CFREQ_868, CFREQ_915 and CFREQ_918. Default value = CFREQ_868.
+
+**Parameters**
+
+**freq** : frequency (CFREQ_433...CFREQ_918)
+
+**Example**
+
+```C++
+panstamp.radio.setChannel(CFREQ_433);   // Use 433 Mhz frequency
 ```
 ***
 ## setSyncWord
