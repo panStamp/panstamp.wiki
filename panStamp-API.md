@@ -14,7 +14,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [getVcc](#getvcc)
  * [getTemp](#getTemp)
 * [Radio functions](#radio-functions)
- * [radio.setCarrierFreq(#setcarrierfreq);]
+ * [radio.setCarrierFreq](#setcarrierfreq)
  * [radio.setChannel](#setchannel)
  * [radio.setSyncWord](#setsyncword)
  * [radio.setDevAddress](#setdevaddress)
