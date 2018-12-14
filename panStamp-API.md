@@ -270,7 +270,7 @@ uint16_t getTemp(void)
 
 **Description**
 
-Returns the MCU/Ambient temperature (temp) in ºC.
+Returns the MCU/Ambient temperature (temp) in ºC. It's not the most accurate/stable way to measure ambient temperature, but it's there.
 
 **Parameters**
 
