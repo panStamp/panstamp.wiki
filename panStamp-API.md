@@ -270,7 +270,7 @@ uint16_t getTemp(void)
 
 **Description**
 
-Returns the MCU/Ambient temperature (Vcc) in ºC.
+Returns the MCU/Ambient temperature (temp) in ºC.
 
 **Parameters**
 
