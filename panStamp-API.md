@@ -12,6 +12,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [setHighTxPower](#sethightxpower)
  * [setLowTxPower](#setlowtxpower)
  * [getVcc](#getvcc)
+ * [getTemp](#getTemp)
 * [Radio functions](#radio-functions)
  * [radio.setChannel](#setchannel)
  * [radio.setSyncWord](#setsyncword)
@@ -259,6 +260,28 @@ None
 unsigned int volt = panstamp.getVcc();
 Serial.print("Voltage supply in millis : ");
 Serial.println(volt);
+```
+***
+## getTemp
+
+```C++
+uint16_t getTemp(void)
+```
+
+**Description**
+
+Returns the MCU/Ambient temperature (Vcc) in ºC.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+unsigned int temp = panstamp.getTemp();
+Serial.print("Temperature in degrees Celsius: ");
+Serial.println(temp);
 ```
 ***
 # Radio functions
