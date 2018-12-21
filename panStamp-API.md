@@ -266,7 +266,7 @@ Serial.println(volt);
 ## getTemp
 
 ```C++
-uint16_t getTemp(void)
+int getTemp(void)
 ```
 
 **Description**
@@ -280,10 +280,20 @@ None
 **Example**
 
 ```C++
-unsigned int temp = panstamp.getTemp();
+CC430CORE core;
+unsigned int temp = core.getTemp();
 Serial.print("Temperature in degrees Celsius: ");
 Serial.println(temp);
 ```
+**Example (more accurate)**
+
+```C++
+int DegC = ((analogRead(A10) - 673) * 423) / 1024; //Celsius
+int DegF = ((analogRead(A10) - 630) * 761) / 1024; //Fahrenheit
+Serial.print("Internal MCU Temperature: "); 
+Serial.print(DegC); Serial.println("*C"); //Replace with desired scale
+```
+
 ***
 # Radio functions
 
