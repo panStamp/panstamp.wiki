@@ -280,8 +280,7 @@ None
 **Example**
 
 ```C++
-CC430CORE core;
-unsigned int temp = core.getTemp();
+unsigned int temp = panstamp.core.getTemp();
 Serial.print("Temperature in degrees Celsius: ");
 Serial.println(temp);
 ```
