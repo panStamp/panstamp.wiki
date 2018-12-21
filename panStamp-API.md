@@ -336,7 +336,7 @@ Configure carrier frequency. Typically from CFREQ_433, CFREQ_868, CFREQ_915 and 
 **Example**
 
 ```C++
-panstamp.radio.setChannel(CFREQ_433);   // Use 433 Mhz frequency
+panstamp.radio.setCarrierFreq(CFREQ_433);   // Use 433 Mhz frequency
 ```
 ***
 ## setSyncWord
