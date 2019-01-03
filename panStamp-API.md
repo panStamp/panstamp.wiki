@@ -623,3 +623,11 @@ void setup()
   panstamp.setPacketRxCallback(rfPacketReceived);
 }
 ```
+***
+# See also
+
+* [Timer API](https://github.com/panStamp/panstamp/wiki/Timer-API)
+* [EEPROM API](https://github.com/panStamp/panstamp/wiki/Information-memory-(EEPROM)-API)
+* [RTC API](https://github.com/panStamp/panstamp/wiki/RTC-API)
+* [FHSS](https://github.com/panStamp/panstamp/wiki/FHSS)
+* [Low power mode](https://github.com/panStamp/panstamp/wiki/Low-power-mode)
