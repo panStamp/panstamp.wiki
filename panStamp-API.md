@@ -11,6 +11,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [attachInterrupt](#attachinterrupt)
  * [setHighTxPower](#sethightxpower)
  * [setLowTxPower](#setlowtxpower)
+ * [delayClockCycles](#delayclockcycles)
  * [getVcc](#getvcc)
  * [getTemp](#getTemp)
 * [Radio functions](#radio-functions)
@@ -241,6 +242,28 @@ None
 panstamp.setLowTxPower();  // Enter low Tx power mode
 ```
 ***
+---------------------------
+## delayClockCycles
+
+```C++
+void delayClockCycles(uint16_t n)
+```
+
+**Description**
+
+Creates a delay based on the MCU's clock cycle for fine precision timings. The source of the clock cycle is MCLK.
+
+**Parameters**
+
+**n** : 2-byte clock cycles to wait (2-byte hex number/65535 decimal number)
+
+**Example**
+
+```C++
+panstamp.core.delayClockCycles(0xFFFF);  // 65535 clock cycles x f_MCLK = delay in sec
+```
+***
+---------------------------
 ## getVcc
 
 ```C++
