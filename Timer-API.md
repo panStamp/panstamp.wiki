@@ -10,7 +10,7 @@ timer1a0.attachInterrupt(isrTimer); //triggers isrTimer function interrupt when 
 
 timer1a0.stop(); //halts the timer
 
-//Other useful instructions for Timer_1:
+//Other useful instructions for Timer_1 not found in the library:
 if (TA1R == TA1CCR0){...} //returns true when the timer ticked/overflowed/reached its peak determined time in the "milisec"
 
 TA1CTL = TASSEL_1 + MC_1; //resumes/continues the timer where it left off from timer1a0.stop()
