@@ -2,12 +2,12 @@ This page is reserved for functions that are not necessarily in the actual panSt
 
 ```C++
 panstamp.core.init(uint8_t vCore=2, uint16_t dcorsel=DCORSEL_5, uint16_t flln=0x16E);
-panstamp.init(uint8_t freq, uint8_t mode); //* @param mode Working mode (speed, ...) (0, MODE_LOW_SPEED, ...); * @param freq Carrier frequency (CFREQ_868,...)
 panstamp.core.init20mhz(); //Initialize CC430 core at VCORE = 2 and SCLK = 20 MHz
 panstamp.core.setLowPowerMode(); //Enter low power mode, used in panstamp.sleep();
 panstamp.core.setNormalMode(); //Revert from low power mode used in panstamp.wakeUp();
 panstamp.core.begin(); //Initialize CC430 core depending on Vcc, used in panstamp.init();
 
+panstamp.radio.init(uint8_t freq, uint8_t mode); //* @param mode Working mode (speed, ...) (0, MODE_LOW_SPEED, ...); * @param freq Carrier frequency (CFREQ_868,...)
 panstamp.radio.reset(); //Reset CC1101 radio
 panstamp.radio.wakeUp(); //Wake up core (CC1101)
 panstamp.radio.setRxOnState(); //Put radio in Rx mode, used in panstamp.rxOn();
