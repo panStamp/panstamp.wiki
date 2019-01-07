@@ -5,26 +5,26 @@ The way these addresses are accessed, written or erased is through the STORAGE A
 
 An example code is as it follows:
 
-`STORAGE nvMem;`
+```C++
+STORAGE nvMem;
+uint8_t value;
+uint8_t value_read;
 
-`uint8_t value;`
+// Read from info/eeprom memory. Contents read using this function will be stored in the variable "value_read".
+nvMem.read(&value_read, section, position, sizeof(value_read));
 
-`uint8_t value_read;`
-
-`// Read from info/eeprom memory. Contents read using this function will be stored in the variable "value_read".`
-
-`nvMem.read(&value_read, section, position, sizeof(value_read));`
-
-`// write into info/eeprom memory. Contents written using this function come from the variable "value".`
-
-`nvMem.write(&value, section, position, sizeof(value));`
+// write into info/eeprom memory. Contents written using this function come from the variable "value".
+nvMem.write(&value, section, position, sizeof(value));
+```
 
 Section can be of the following (from first to last section):
+`INFOMEM_SECTION_D`
+`INFOMEM_SECTION_C`
+`INFOMEM_SECTION_B`
+`INFOMEM_SECTION_A`
 
-`INFOMEM_SECTION_D, INFOMEM_SECTION_C, INFOMEM_SECTION_B or INFOMEM_SECTION_A`
 
 Position can be of the following:
-
 `0` to `127`
 
 More information about the addresses:
