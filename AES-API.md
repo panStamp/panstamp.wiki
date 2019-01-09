@@ -1,6 +1,6 @@
 The AES (Advanced Encryption Standard) is a symmetric encryption technology that the CC430 chip has embedded in it for accelerating AES related tasks. Symmetric meaning that both the transmitter and the receiver must have a predefined common key stored for encrypting and decrypting the data sent between them. Panstamp has implemented 2 ways of controlling AES. One is using the aes class and another using ctr control registers. Bellow are the instructions, in order, for encrypting and then decrypting a message:
 
-**Example (aes class)**
+**Example (aes class object)**
 ```C++
 #include "HardwareSerial.h"
 #include "cc430aes.h"
