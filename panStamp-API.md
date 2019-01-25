@@ -529,7 +529,7 @@ void enableCCA(bool enable)
 
 **Description**
 
-Enables the Clear Channel Assessment (CCA) that is used to indicate if the channel you are transmitting on is busy or free.
+Enables the Clear Channel Assessment (CCA) that is used to indicate if the channel you are transmitting on is busy or free. (Enabled by default through SetCCregs)
 
 **Parameters**
 
