@@ -16,6 +16,15 @@ unsigned char length
 
 Size of the data field
 
+**Example**
+
+```C++
+void rfPacketReceived(CCPACKET *packet){
+  if (packet->length > 1)
+  {   
+    Serial.print("Length: ");Serial.println(packet->length);
+  }
+```
 ***
 ## data
 
@@ -27,6 +36,17 @@ unsigned char data[CCPACKET_DATA_LEN]
 
 Data buffer. Up to 61 bytes per packet.
 
+**Example**
+
+```C++
+void rfPacketReceived(CCPACKET *packet){
+  if (packet->length > 1)
+  {   
+    Serial.print("Data0/destination: ");Serial.println(packet->data[0]);
+    Serial.print("Data1: ");Serial.println(packet->data[1]);
+  }
+```
+
 ***
 ## crc_ok
 
@@ -37,6 +57,16 @@ bool crc_ok
 **Description**
 
 Only for CCPACKETs received, crc_ok shows whether the packet passed the CRC filter or not
+
+**Example**
+
+```C++
+void rfPacketReceived(CCPACKET *packet){
+  if (packet->length > 1)
+  {   
+    Serial.print("Is CRC ok?(1/0): ");Serial.println(packet->crc_ok);
+  }
+```
 ***
 ## rssi
 
@@ -47,6 +77,16 @@ unsigned char rssi
 **Description**
 
 Received Strength Signal Indication level. Only for packets received.
+
+**Example**
+
+```C++
+void rfPacketReceived(CCPACKET *packet){
+  if (packet->length > 1)
+  {   
+    Serial.print("RSSI/Signal Strength: ");Serial.println(packet->rssi);
+  }
+```
 ***
 ## lqi
 
@@ -57,3 +97,13 @@ unsigned char lqi
 **Description**
 
 Link Quality Index. Only for packets received
+
+**Example**
+
+```C++
+void rfPacketReceived(CCPACKET *packet){
+  if (packet->length > 1)
+  {   
+    Serial.print("LQI/Link Quality: ");Serial.println(packet->lqi);
+  }
+```
