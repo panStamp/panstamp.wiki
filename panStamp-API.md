@@ -1,6 +1,6 @@
 This is the API containing all basic core and radio functions. **PANSTAMP** is the main class and an object of this class, called **panstamp**, is automatically instantiated by the IDE. We need to point out that this API, the PANSTAMP class and the panstamp object do not implement [SWAP](Simple%20Wireless%20Abstract%20Protocol) or any other wireless protocol. The following list shows the methods provided by this object:
 
-* [Core functions](#core-functions)
+[Core functions](#core-functions)
  * [init](#init)
  * [reset](#reset)
  * [rxOn](#rxon)
@@ -16,7 +16,8 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [getVcc](#getvcc)
  * [getTemp](#getTemp)
  * [getUID](#getuid)
-* [Radio functions](#radio-functions)
+
+[Radio functions](#radio-functions)
  * [radio.setCarrierFreq](#setcarrierfreq)
  * [radio.setChannel](#setchannel)
  * [radio.setSyncWord](#setsyncword)
