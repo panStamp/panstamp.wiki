@@ -16,6 +16,7 @@ Low power nodes usually follow this workflow:
 5. Back to 1
 
 The above workflow can be implemented in the arduino loop so that the process is repeated forever.
+Warning! Avoid using the delay() function within the ISR, this will render the workflow stuck. A fix should be on the way.
 
 # Available commands
 
