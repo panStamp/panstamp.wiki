@@ -1,6 +1,6 @@
 # Information memory flash segments aka EEPROM #
 
-The CC430 family of MCUs comes with an area of the flash that can store data permanently, similar to what EEPROM does in Arduino AVR. The CC430F5137 contains 512Kb of information memory segmented in 4 areas (Info A, Info B, Info C, Info D) of 128kB each. Their address spaces start from 001800h to 0019FFh.
+The CC430 family of MCUs comes with an area of the flash that can store data permanently, similar to what EEPROM does in Arduino AVR. The CC430F5137 contains 512 Bytes of information memory segmented in 4 areas (Info A, Info B, Info C, Info D) of 128B each. Their address spaces start from 001800h to 0019FFh.
 The way these addresses are accessed, written or erased is through the STORAGE API that panStamp provides. 
 
 An example code is as it follows:
