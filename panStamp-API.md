@@ -211,7 +211,7 @@ Specifies a named Interrupt Service Routine (ISR) to call when a wireless packet
 
 **Parameters**
 
-**funct** : callback function with the follosing prototype: void myISR([CCPACKET](CCPACKET) *packet), where _packet_ is the wireless packet received.
+**funct** : callback function with the following prototype: void myISR([CCPACKET](CCPACKET) *packet), where _packet_ is the wireless packet received.
 
 **Example**
 
