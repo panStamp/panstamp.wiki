@@ -28,6 +28,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [radio.enableCCA](#enablecca)
  * [radio.sendData](#senddata)
  * [radio.receiveData](#receivedata)
+ * [radio.setWorState](setWorState)
 
 [basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good examples showing the use of the panstamp API.
 
@@ -623,6 +624,25 @@ void setup()
   // Declare RF callback function
   panstamp.setPacketRxCallback(rfPacketReceived);
 }
+```
+***
+## setWorState
+
+```C++
+void setWorState(uint16_t millis)
+```
+
+**Description**
+
+Puts the CC1101 into Wake-on-radio state where the Rx polls a specified interval and wakes up the module to packets received. Particularly useful if the module is in permanent sleep state through panstamp.sleep() because the module won't wake up from sleep through packets received due to CC1101 being disabled in this scenario.
+
+**Parameters**
+
+**millis**: Sleeping interval in milliseconds. It must be between 12ms and 2000ms/2s.
+
+**Example**
+```C++
+panstamp.radio.setWorState(200); 
 ```
 ***
 # See also
