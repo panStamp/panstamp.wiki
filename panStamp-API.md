@@ -28,7 +28,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [radio.enableCCA](#enablecca)
  * [radio.sendData](#senddata)
  * [radio.receiveData](#receivedata)
- * [radio.setWorState](setWorState)
+ * [radio.setWorState](#setWorState)
 
 [basicradio](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicradio/basicradio.ino) and [basicbeacon](https://github.com/panStamp/panstamp/blob/master/arduino-1.5/sketches/basicbeacon/basicbeacon.ino) are good examples showing the use of the panstamp API.
 
