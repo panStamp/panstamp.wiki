@@ -40,7 +40,7 @@ void loop()
 }
 ```
 
-**Example (ctr)**
+**Example (w/ ctr cipher)**
 ```C++
 #include "HardwareSerial.h"
 #include "cc430aes.h"
