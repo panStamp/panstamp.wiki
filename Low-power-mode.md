@@ -2,6 +2,10 @@
 * [sleep with RTC calendar](#sleep-with-rtc-calendar)
 * [sleepSec](#sleepsec)
 * [goToSleep](#gotosleep)
+* [setPowerDownState](#setPowerDownState)
+* [setRxOffState](#setRxOffState)
+* [setWorState](#setWorState)
+
 
 # Introduction
 
@@ -119,5 +123,46 @@ void loop()
   swap.goToSleep();
   // The panStamp is now sleeping. It will wake up after txInterval seconds
   // ZZZZZZZZ....
+}
+```
+***
+
+## setPowerDownState
+
+This mode completely disables the CC1101 radio module, thus leveraging more power saving for the main MCU. Any radio signals coming will not be received and transmission may be delayed by a few milliseconds in order for the radio module to power on again. Disabling the CC1101 saves approx. 16mA which is the majority of the power consumed by the CC430. To wake the radio module back simply use "panstamp.radio.wakeUp()".
+
+Example:
+
+```C++
+void setup()
+{
+panstamp.radio.setPowerDownState();
+}
+```
+
+## setRxOffState
+
+While "panstamp.rxOff()" disables the receiving signals, it does not power down the receiving part of the CC1101. This mode accomplishes just that, powering down the reception. You may use this mode to enable better transmission latency instead of turning off all the radio module. This mode saves approx. 14.4mA. You can restore from this mode using "panstamp.radio.setRxOnState()".
+
+Example:
+
+```C++
+void setup()
+{
+panstamp.radio.setRxOffState();
+}
+```
+
+## setWorState
+
+Puts the CC1101 into Wake-on-radio state where the Rx polls a specified interval and wakes up the module to packets received. Particularly useful if the module is in permanent sleep state through panstamp.sleep() because the module won't wake up from sleep through packets received due to CC1101 being disabled in this scenario.
+
+**millis**: Sleeping interval in milliseconds. It must be between 12ms and 2000ms.
+
+Example:
+```C++
+void setup()
+{
+panstamp.radio.setWorState(200);
 }
 ```
