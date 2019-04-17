@@ -28,7 +28,7 @@ There are different ways to enter sleep mode from a panStamp:
 
 ## sleep with external pin interrupt (LPM4)
 
-This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever. The module can't be woken up from radio. A fix should be on the way.
+This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever. The module can't be woken up from radio. A fix should be on the way. Also remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12.
 
 Example:
 
