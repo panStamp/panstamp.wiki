@@ -20,7 +20,13 @@ Low power nodes usually follow this workflow:
 5. Back to 1
 
 The above workflow can be implemented in the arduino loop so that the process is repeated forever.
-Warning! Avoid using the delay() function within the ISR, this will render the workflow stuck. A fix should be on the way.
+
+Notes:
+- Avoid using the delay() function within the ISR as this will render the workflow stuck. A fix should be on the way. Use delayMicroseconds() instead.
+- Avoid using the Serial Monitor and its functions if you are going to use attachInterrupt() and sleep modes. Use your LED for debugging instead.
+- Remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12.
+- Always try using RISING, FALLING and CHANGE within the attachInterrupt() function.
+
 
 # Available commands
 
