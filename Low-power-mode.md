@@ -26,6 +26,7 @@ Notes:
 - Avoid using the Serial Monitor and its functions if you are going to use attachInterrupt() and sleep modes. Use your LED for debugging instead.
 - Remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12.
 - Always try using RISING, FALLING and CHANGE within the attachInterrupt() function.
+- Try using volatile variables for ISR related flags.
 
 
 # Available commands
