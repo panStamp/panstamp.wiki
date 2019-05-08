@@ -1,10 +1,10 @@
-* [sleep with external pin interrupt](#sleep-with-external-pin-interrupt)
-* [sleep with RTC calendar](#sleep-with-rtc-calendar)
-* [sleepSec](#sleepsec)
+* [sleep with external pin interrupt](#sleep-with-external-pin-interrupt-(LPM4))
+* [sleep with RTC calendar](#sleep-with-rtc-calendar-(LPM3))
+* [sleepSec](#sleepsec-(LPM3))
 * [goToSleep](#gotosleep)
 * [setPowerDownState](#setPowerDownState)
 * [setRxOffState](#setRxOffState)
-* [setWorState](#setWorState)
+* [setWorState](#setWorState-(LPM3))
 
 
 # Introduction
