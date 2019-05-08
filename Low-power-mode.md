@@ -162,13 +162,13 @@ panstamp.radio.setRxOffState();
 
 ## setWorState
 
-Puts the CC1101 into Wake-on-radio state where the Rx polls a specified interval and wakes up the module to packets received. Particularly useful if the module is in permanent sleep state through panstamp.sleep() because the module won't wake up from sleep through packets received due to CC1101 being disabled in this scenario.
+Puts the CC430 into Wake-on-radio state where the Rx polls a specified interval and wakes up the module to packets received. Particularly useful as it puts the CPU in a permanent sleep state (LPM3) while the RF module (CC1101) listens to packets then wakes the module only when required, thus saving more power.
 
 **millis**: Sleeping interval in milliseconds. It must be between 12ms and 2000ms.
 
 Example:
 ```C++
-void setup()
+void loop()
 {
 panstamp.radio.setWorState(200);
 }
