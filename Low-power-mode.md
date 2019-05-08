@@ -9,7 +9,7 @@
 
 # Introduction
 
-Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides multiple commands to make the nodes come in sleep mode. The MSP430 core found in NRG/CC430 supports 5 low-power modes (LPM0 to LPM4) with LPM4 being the lowest power consumption but also with most limitations.
+Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides multiple commands to make the nodes come in sleep mode. The MSP430 core found in NRG/CC430 supports 5 low-power modes (LPM0 to LPM4) with LPM4 being the lowest power consumption but also with most limitations (features, clocks and CPU will be disabled and may take up to 100ms to wake back to the main loop).
 
 Low power nodes usually follow this workflow:
 
