@@ -160,7 +160,7 @@ panstamp.radio.setRxOffState();
 }
 ```
 
-## setWorState
+## setWorState (LPM3)
 
 Puts the CC430 into Wake-on-radio state where the Rx polls a specified interval and wakes up the module to packets received. Particularly useful as it puts the CPU in a permanent sleep state (LPM3) while the RF module (CC1101) listens to packets then wakes the module only when required, thus saving more power.
 
