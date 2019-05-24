@@ -7,3 +7,4 @@ detachInterrupt(pin); //Stops the pin from being used as an interrupt vector.
 noInterrupts(); //Disables all interrupts (GIE) including the RF interrupt.
 interrupts(); //(Re)enables all interrupts (GIE) including the RF interrupt.
 ```
+Is important to note that the sleep() sleepSec() and delay() functions will all enable the interrupts (GIE) upon call.
