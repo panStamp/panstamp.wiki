@@ -9,7 +9,7 @@
 
 # Introduction
 
-Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides multiple commands to make the nodes come in sleep mode. The MSP430 core found in NRG/CC430 supports 5 low-power modes (LPM0 to LPM4) with LPM4 being the lowest power consumption but also with most limitations (features, clocks and CPU will be disabled and may take up to 100ms to wake back to the main loop).
+Battery-powered devices usually need to be put in sleep mode to save current. This is a crucial technique when you want your devices to last for years from simple battery packs. panStamp provides multiple commands to make the nodes come in sleep mode. The MSP430 core found in NRG/CC430 supports 5 low-power modes (LPM0/AM to LPM4) with LPM4 being the lowest power consumption but also with most limitations (features, clocks and CPU will be disabled and may take up to 100ms to wake back to the main loop).
 
 Low power nodes usually follow this workflow:
 
@@ -22,7 +22,7 @@ Low power nodes usually follow this workflow:
 The above workflow can be implemented in the arduino loop so that the process is repeated forever.
 
 Notes:
-- Avoid using the delay() function within the ISR as this will render the workflow stuck. To fix this you can add panstamp.wakeUp() and detachInterrupt() at the start of your ISR or use delayMicroseconds() instead.
+- Avoid using the delay() function within the ISR as this will render the workflow stuck. To fix this you can add panstamp.wakeUp() and detachInterrupt() at the start of your ISR or use delayMicroseconds() instead. This happens because the delay() function pushes the module in Active Mode and re-enables interrupts.
 - Avoid using the Serial Monitor and its functions if you are going to use attachInterrupt() and sleep modes. Use your LED for debugging instead.
 - Remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12, except for ACLK dependent features like timers.
 - Always try using RISING, FALLING and CHANGE within the attachInterrupt() function.
@@ -35,7 +35,7 @@ There are different ways to enter sleep mode from a panStamp:
 
 ## sleep with external pin interrupt (LPM4)
 
-This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever. The module can't be woken up from radio. A fix should be on the way. Also remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12.
+This command belongs to the global panstamp object and puts the module in sleep mode until a pin change interruption is detected. If no interrupt is enabled or detected, the module could stay in sleep mode forever. The module can't be woken up from radio but other interrupts are enabled. 
 
 Example:
 
@@ -99,7 +99,7 @@ void loop()
 
 ## sleepSec (LPM3)
 
-This command belongs to the global panstamp object as well and puts the module in sleep mode for the amount of seconds passed as argument. Even in the absence of a pin interrupt the module comes out from sleep once the sleeping interval has elapsed.
+This command belongs to the global panstamp object as well and puts the module in sleep mode for the amount of seconds passed as argument. Even in the absence of a pin interrupt the module comes out from sleep once the sleeping interval has elapsed. Interrupts are (re)enabled with this function.
 
 Example:
 
