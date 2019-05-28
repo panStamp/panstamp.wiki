@@ -27,6 +27,7 @@ Notes:
 - Remember that everything in the ISR function runs at 1Mhz instead of 12Mhz so any delayed timing must be divided by 12, except for ACLK dependent features like timers.
 - Always try using RISING, FALLING and CHANGE within the attachInterrupt() function.
 - Try using volatile variables for ISR related flags.
+- pinMode() changes and interrupts don't get on well together. detachInterrupt() before you swap a pin from input to output or vice-versa. 
 
 
 # Available commands
