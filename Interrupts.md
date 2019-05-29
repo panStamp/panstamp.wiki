@@ -7,4 +7,7 @@ detachInterrupt(pin); //Stops the pin from being used as an interrupt vector.
 noInterrupts(); //Disables all interrupts (GIE) including the RF interrupt.
 interrupts(); //(Re)enables all interrupts (GIE) including the RF interrupt.
 ```
-Is important to note that the sleep() sleepSec() and delay() functions will all enable the interrupts (GIE) upon call.
+Notes:
+- sleep(), sleepSec() and delay() functions will all enable the interrupts (GIE) upon call.
+- It is recommended to use detachInterrupt(pin) before you perform a pinMode() inside the loop.
+- The only pins that can be uninterruptible are pins P1.x to P2.x or 0 to 15.
