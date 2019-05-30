@@ -352,7 +352,7 @@ void getUID(uint8_t *buffer)
 
 **Description**
 
-Read Die Record from Device Descriptor memory and build UID.
+Read Die Record from Device Descriptor memory and build UID. The UID comprises of: 4B:waferID + 2B:dieYpos + 2B:dieXpos
 
 **Parameters**
 
@@ -374,7 +374,7 @@ Serial.print("Long UID: ");
 
 ```C++
 Serial.print(" Short UID: ");
-Serial.println(panstamp.core.getShortUID());
+Serial.println(panstamp.core.getShortUID()); //Last dieXpos byte 
 ```
 # Radio functions
 
