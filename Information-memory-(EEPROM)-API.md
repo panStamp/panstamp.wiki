@@ -22,7 +22,8 @@ Section can be of the following (from first to last section):
 `INFOMEM_SECTION_C`
 `INFOMEM_SECTION_B`
 `INFOMEM_SECTION_A`
-
+`DEFAULT_NVOLAT_SECTION`
+or any physical address like `0x1A0A` although this is better suited for reading only
 
 Position can be of the following:
 `0` to `127`
