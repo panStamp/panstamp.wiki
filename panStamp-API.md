@@ -240,7 +240,7 @@ void setHighTxPower(void)
 
 **Description**
 
-Configure the module to always transmit in high-power mode (~ +10dBm). This mode will provide longer communication distances but will increase the current consumed during transmissions.
+Configure the module to always transmit in high-power mode (~ +10dBm) by changing the PATABLE value. This mode will provide longer communication distances but will increase the current consumed during transmissions.
 
 **Parameters**
 
@@ -260,7 +260,7 @@ void setLowTxPower(void)
 
 **Description**
 
-Configure the module to always transmit in low-power mode (~ 0dBm). This mode provides shorter communication distances but guarantees a low current consumed during transmissions. This is the default Tx mode.
+Configure the module to always transmit in low-power mode (~ 0dBm) by changing the PATABLE value. This mode provides shorter communication distances but guarantees a low current consumed during transmissions. This is the default Tx mode.
 
 **Parameters**
 
