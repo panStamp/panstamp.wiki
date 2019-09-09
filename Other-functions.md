@@ -14,6 +14,8 @@ panstamp.core.setNormalMode(); //Revert from low power mode used in panstamp.wak
 panstamp.core.begin(); //Initialize CC430 core depending on Vcc, used in panstamp.init();
 enableWatchDog();
 disableWatchDog();
+sleep(); //milliseconds
+sleepSeconds(); //seconds
 
 //Radio functions
 panstamp.radio.init(uint8_t freq, uint8_t mode); //* @param mode Working mode (speed, ...) (0, MODE_LOW_SPEED, ...); * @param freq Carrier frequency (CFREQ_868,...)
