@@ -23,6 +23,7 @@ This is the API containing all basic core and radio functions. **PANSTAMP** is t
  * [radio.setSyncWord](#setsyncword)
  * [radio.setDevAddress](#setdevaddress)
  * [radio.setCCregs](#setccregs)
+ * [radio.setTxPowerAmp](#settxpoweramp)
  * [radio.disableAddressCheck](#disableaddresscheck)
  * [radio.enableAddressCheck](#enableaddresscheck)
  * [radio.enableCCA](#enablecca)
@@ -484,6 +485,25 @@ None
 
 ```C++
 panstamp.radio.setCCregs()
+```
+***
+## setTxPowerAmp
+
+```C++
+panstamp.radio.setTxPowerAmp(paLevel);
+```
+**Description**
+
+Set the Transmission Power Amplifier at a specific level. The default is 0x60 or [setLowTxPower](#setlowtxpower). Refer to the MCU's datasheet for optimal settings.
+
+**Parameters**
+
+None
+
+**Example**
+
+```C++
+panstamp.radio.setTxPowerAmp(0xC0); //for max Tx power
 ```
 ***
 ## disableAddressCheck
