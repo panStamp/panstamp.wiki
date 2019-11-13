@@ -498,7 +498,7 @@ Set the Transmission Power Amplifier at a specific level. The default is 0x60 or
 
 **Parameters**
 
-None
+**paLevel** : 1-byte Tx power level (1..255). Typical levels for 868Mhz on CC430F5137: 0x2D(-6dBm), 0x8D(0dBm), 0xC3(+10dBm), 0xC0(max.).
 
 **Example**
 
