@@ -14,7 +14,7 @@ unsigned char length
 
 **Description**
 
-Size of the data field
+Size of the data field.
 
 **Example**
 
@@ -56,7 +56,7 @@ bool crc_ok
 
 **Description**
 
-Only for CCPACKETs received, crc_ok shows whether the packet passed the CRC filter or not
+Only for CCPACKETs received, crc_ok shows whether the packet passed the CRC filter or not.
 
 **Example**
 
@@ -96,7 +96,7 @@ unsigned char lqi
 
 **Description**
 
-Link Quality Index. Only for packets received
+Link Quality Index. Only for packets received.
 
 **Example**
 
