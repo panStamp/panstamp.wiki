@@ -56,7 +56,7 @@ bool crc_ok
 
 **Description**
 
-Only for CCPACKETs received, crc_ok shows whether the packet passed the CRC filter or not.
+crc_ok shows whether the packet passed the CRC filter or not. Only for packets received.
 
 **Example**
 
@@ -76,7 +76,7 @@ unsigned char rssi
 
 **Description**
 
-Received Strength Signal Indication level. Only for packets received.
+Received Strength Signal Indication level. The RSSI value is an estimate of the signal power level in the chosen channel. This value is based on the current gain setting in the RX chain and the measured signal level in the channel. Only for packets received.
 
 **Example**
 
@@ -96,7 +96,8 @@ unsigned char lqi
 
 **Description**
 
-Link Quality Index. Only for packets received.
+The Link Quality Indicator estimates how easily a received signal can be
+demodulated. Calculated over the 64 symbols following the sync word. Only for packets received.
 
 **Example**
 
