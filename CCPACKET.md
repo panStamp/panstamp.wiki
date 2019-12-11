@@ -71,7 +71,7 @@ void rfPacketReceived(CCPACKET *packet){
 ## rssi
 
 ```C++
-unsigned char rssi
+signed char rssi
 ```
 
 **Description**
