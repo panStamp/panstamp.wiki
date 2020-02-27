@@ -301,7 +301,7 @@ uint16_t getVcc(void)
 
 **Description**
 
-Returns the voltage supply level (Vcc) in millivolts.
+Returns the voltage supply level (AVcc-Avss)/2 in millivolts. A12 can also be used instead.
 
 **Parameters**
 
