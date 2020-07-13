@@ -1,4 +1,4 @@
-RTC which stands for Real Time Clock is a set of instructions provided by CC430 which can control the internal timer used for timekeeping and logging purposes such as retrieving time & date based events (at 12:34 on 12-04-2017 something happened) as well as triggering alarms at specified time & dates. Such instructions are independent of the core CPU so low powered applications can benefit from this API. The following instructions can be used:
+RTC which stands for Real Time Clock is a set of instructions provided by CC430 which can control the internal timer used for timekeeping and logging purposes such as retrieving time & date based events (e.g. at 12:34 on 12-04-2017 something happened) as well as triggering alarms at specified time & dates. Such instructions are independent on the core CPU so low powered applications can benefit from this API. The following instructions can be used:
 
 ```C++
 RTCDATA rtcData; //Required to instantiate RTC object first
